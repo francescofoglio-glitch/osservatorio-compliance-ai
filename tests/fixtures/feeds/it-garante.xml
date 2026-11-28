@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- DATI DI PROVA: contenuti inventati per i test, non sono notizie reali. -->
+<rss version="2.0"><channel>
+<title>Garante (prova)</title>
+<item><title>Garante: linee di indirizzo sull'AI nei luoghi di lavoro</title><link>https://example.org/garante/ai-lavoro</link><pubDate>Thu, 26 Nov 2026 01:00:00 +0000</pubDate><description><![CDATA[<p>Il Garante indica cautele per i dati dei lavoratori.</p><script>alert('x')</script>]]></description></item>
+<item><title>Voce con link non sicuro</title><link>javascript:alert(1)</link><pubDate>Thu, 26 Nov 2026 01:00:00 +0000</pubDate><description><![CDATA[<p>Da scartare.</p>]]></description></item>
+</channel></rss>

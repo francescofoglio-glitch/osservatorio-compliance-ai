@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- DATI DI PROVA: contenuti inventati per i test, non sono notizie reali. -->
+<rss version="2.0"><channel>
+<title>Press releases (prova)</title>
+<item><title>Commission publishes guidance on high-risk AI classification</title><link>https://example.org/presscorner/guidance-high-risk?utm_source=rss</link><pubDate>Fri, 27 Nov 2026 10:00:00 +0000</pubDate><description><![CDATA[<p>La Commissione pubblica orientamenti sulla classificazione dei sistemi ad alto rischio.</p>]]></description></item>
+<item><title>Daily News 27 / 11 / 2026</title><link>https://example.org/presscorner/daily-news-27-11</link><pubDate>Fri, 27 Nov 2026 10:27:23 +0000</pubDate><description><![CDATA[<p>Notizie del giorno.</p>]]></description></item>
+<item><title>Commission fines platform under the digital rules</title><link>https://example.org/presscorner/fine-platform</link><pubDate>Thu, 26 Nov 2026 12:00:00 +0000</pubDate><description><![CDATA[<p>Sanzione a una piattaforma.</p>]]></description></item>
+</channel></rss>

@@ -1,0 +1,173 @@
+{
+  "mese": "2026-11",
+  "generato": "2026-11-28T09:00:00Z",
+  "prova": true,
+  "notizie": [
+    {
+      "id": "5de09bc7b1a38271",
+      "pubblicata": "2026-11-27T13:00:00Z",
+      "raccolta": "2026-11-28T09:00:00Z",
+      "titolo": "AI Act, commento agli orientamenti sull'alto rischio",
+      "sintesi": "Un commento italiano ricostruisce gli orientamenti della Commissione. Discute le conseguenze per le imprese.",
+      "perche_conta": "Offre una lettura per le imprese italiane, da confrontare con il documento ufficiale.",
+      "categoria": "regolazione",
+      "giurisdizioni": [
+        "UE",
+        "Italia"
+      ],
+      "tipo": "commento",
+      "fonti": [
+        {
+          "nome": "Agenda Digitale",
+          "url": "https://example.org/agenda/ai-act-alto-rischio"
+        },
+        {
+          "nome": "Commissione europea",
+          "url": "https://example.org/presscorner/guidance-high-risk"
+        }
+      ],
+      "impatto": {
+        "criteri": {
+          "giuridico": 2,
+          "soggetti": 3,
+          "urgenza": 2,
+          "fonte": 3,
+          "novita": 1
+        },
+        "livello": 4,
+        "nota": "Commento su atto ufficiale, con effetti per molte imprese."
+      },
+      "confidenza": "media",
+      "correlate": [
+        "42413c6a81f7a70f"
+      ],
+      "stato": "automatica",
+      "evidenza": false,
+      "nota": ""
+    },
+    {
+      "id": "42413c6a81f7a70f",
+      "pubblicata": "2026-11-27T10:00:00Z",
+      "raccolta": "2026-11-28T09:00:00Z",
+      "titolo": "La Commissione pubblica gli orientamenti sui sistemi di AI ad alto rischio",
+      "sintesi": "Gli orientamenti chiariscono come classificare i sistemi ad alto rischio. Servono a capire se un sistema rientra negli obblighi.",
+      "perche_conta": "Chi sviluppa o usa sistemi di AI può verificare se rientra tra quelli ad alto rischio.",
+      "categoria": "regolazione",
+      "giurisdizioni": [
+        "UE"
+      ],
+      "tipo": "ufficiale",
+      "fonti": [
+        {
+          "nome": "Commissione europea, sala stampa",
+          "url": "https://example.org/presscorner/guidance-high-risk?utm_source=rss"
+        }
+      ],
+      "impatto": {
+        "criteri": {
+          "giuridico": 2,
+          "soggetti": 3,
+          "urgenza": 1,
+          "fonte": 3,
+          "novita": 1
+        },
+        "livello": 4,
+        "nota": "Atto ufficiale che incide sulla classificazione per molte imprese."
+      },
+      "confidenza": "alta",
+      "correlate": [
+        "5de09bc7b1a38271"
+      ],
+      "stato": "automatica",
+      "evidenza": false,
+      "nota": "",
+      "azione": {
+        "testo": "Verificare la classificazione dei propri sistemi.",
+        "scadenza": "2 agosto 2026"
+      }
+    },
+    {
+      "id": "c8292f310f207465",
+      "pubblicata": "2026-11-26T12:00:00Z",
+      "raccolta": "2026-11-28T09:00:00Z",
+      "titolo": "Sanzione della Commissione a una piattaforma per violazioni delle regole digitali",
+      "sintesi": "La Commissione ha adottato una sanzione verso una piattaforma. Il comunicato descrive le violazioni contestate.",
+      "perche_conta": "Mostra come la Commissione applica le regole digitali e quali comportamenti sono sanzionati.",
+      "categoria": "giurisprudenza",
+      "giurisdizioni": [
+        "UE"
+      ],
+      "tipo": "ufficiale",
+      "fonti": [
+        {
+          "nome": "Commissione europea, sala stampa",
+          "url": "https://example.org/presscorner/fine-platform"
+        }
+      ],
+      "impatto": {
+        "criteri": {
+          "giuridico": 3,
+          "soggetti": 3,
+          "urgenza": 3,
+          "fonte": 3,
+          "novita": 3
+        },
+        "livello": 5,
+        "nota": "Provvedimento sanzionatorio ufficiale, con effetti ampi."
+      },
+      "confidenza": "alta",
+      "correlate": [],
+      "stato": "nascosta",
+      "evidenza": false,
+      "nota": "",
+      "da_verificare_prima": true
+    },
+    {
+      "id": "77c268262ecc238d",
+      "pubblicata": "2026-11-26T01:00:00Z",
+      "raccolta": "2026-11-28T09:00:00Z",
+      "titolo": "Il Garante indica le cautele per usare l'AI sui dati dei lavoratori",
+      "sintesi": "Il Garante descrive come trattare i dati dei dipendenti con strumenti di AI. Richiama informative e valutazioni d'impatto.",
+      "perche_conta": "Datori di lavoro e DPO devono rivedere informative e valutazioni d'impatto sugli strumenti di AI.",
+      "categoria": "lavoro",
+      "giurisdizioni": [
+        "Italia"
+      ],
+      "tipo": "ufficiale",
+      "fonti": [
+        {
+          "nome": "Garante per la protezione dei dati personali",
+          "url": "https://example.org/garante/ai-lavoro"
+        }
+      ],
+      "impatto": {
+        "criteri": {
+          "giuridico": 2,
+          "soggetti": 3,
+          "urgenza": 1,
+          "fonte": 3,
+          "novita": 1
+        },
+        "livello": 4,
+        "nota": "Indicazioni ufficiali per molti datori di lavoro, senza data."
+      },
+      "confidenza": "alta",
+      "correlate": [],
+      "stato": "automatica",
+      "evidenza": false,
+      "nota": "",
+      "azione": {
+        "testo": "Rivedere le informative ai lavoratori.",
+        "scadenza": ""
+      }
+    }
+  ],
+  "scartate": [
+    {
+      "id": "7e03b33375568212",
+      "url": "https://example.org/agenda/nota-colore",
+      "titolo": "Una riflessione generale sull'AI nelle imprese",
+      "motivo": "impatto 1 e confidenza bassa"
+    }
+  ]
+}

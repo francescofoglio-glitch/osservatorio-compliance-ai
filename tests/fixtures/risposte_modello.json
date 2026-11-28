@@ -1,0 +1,123 @@
+{
+  "_nota": "Dati di prova: risposte simulate del modello, non notizie reali.",
+  "risposte": {
+    "https://example.org/presscorner/guidance-high-risk": {
+      "pertinente": true,
+      "categoria": "regolazione",
+      "giurisdizioni": [
+        "UE"
+      ],
+      "titolo": "La Commissione pubblica gli orientamenti sui sistemi di AI ad alto rischio",
+      "sintesi": "Gli orientamenti chiariscono come classificare i sistemi ad alto rischio. Servono a capire se un sistema rientra negli obblighi.",
+      "perche_conta": "Chi sviluppa o usa sistemi di AI può verificare se rientra tra quelli ad alto rischio.",
+      "azione": {
+        "testo": "Verificare la classificazione dei propri sistemi.",
+        "scadenza": "2 agosto 2026"
+      },
+      "criteri": {
+        "giuridico": 2,
+        "soggetti": 3,
+        "urgenza": 1,
+        "fonte": 3,
+        "novita": 1
+      },
+      "nota_impatto": "Atto ufficiale che incide sulla classificazione per molte imprese.",
+      "confidenza": "alta",
+      "da_verificare_prima": false
+    },
+    "https://example.org/presscorner/fine-platform": {
+      "pertinente": true,
+      "categoria": "giurisprudenza",
+      "giurisdizioni": [
+        "UE"
+      ],
+      "titolo": "Sanzione della Commissione a una piattaforma per violazioni delle regole digitali",
+      "sintesi": "La Commissione ha adottato una sanzione verso una piattaforma. Il comunicato descrive le violazioni contestate.",
+      "perche_conta": "Mostra come la Commissione applica le regole digitali e quali comportamenti sono sanzionati.",
+      "criteri": {
+        "giuridico": 3,
+        "soggetti": 3,
+        "urgenza": 3,
+        "fonte": 3,
+        "novita": 3
+      },
+      "nota_impatto": "Provvedimento sanzionatorio ufficiale, con effetti ampi.",
+      "confidenza": "alta",
+      "da_verificare_prima": true
+    },
+    "https://example.org/garante/ai-lavoro": {
+      "pertinente": true,
+      "categoria": "lavoro",
+      "giurisdizioni": [
+        "Italia"
+      ],
+      "titolo": "Il Garante indica le cautele per usare l'AI sui dati dei lavoratori",
+      "sintesi": "Il Garante descrive come trattare i dati dei dipendenti con strumenti di AI. Richiama informative e valutazioni d'impatto.",
+      "perche_conta": "Datori di lavoro e DPO devono rivedere informative e valutazioni d'impatto sugli strumenti di AI.",
+      "azione": {
+        "testo": "Rivedere le informative ai lavoratori.",
+        "scadenza": ""
+      },
+      "criteri": {
+        "giuridico": 2,
+        "soggetti": 3,
+        "urgenza": 1,
+        "fonte": 3,
+        "novita": 1
+      },
+      "nota_impatto": "Indicazioni ufficiali per molti datori di lavoro, senza data.",
+      "confidenza": "alta",
+      "da_verificare_prima": false
+    },
+    "https://example.org/agenda/ai-act-alto-rischio": {
+      "pertinente": true,
+      "categoria": "regolazione",
+      "giurisdizioni": [
+        "UE",
+        "Italia"
+      ],
+      "titolo": "AI Act, commento agli orientamenti sull'alto rischio",
+      "sintesi": "Un commento italiano ricostruisce gli orientamenti della Commissione. Discute le conseguenze per le imprese.",
+      "perche_conta": "Offre una lettura per le imprese italiane, da confrontare con il documento ufficiale.",
+      "criteri": {
+        "giuridico": 2,
+        "soggetti": 3,
+        "urgenza": 2,
+        "fonte": 3,
+        "novita": 1
+      },
+      "nota_impatto": "Commento su atto ufficiale, con effetti per molte imprese.",
+      "confidenza": "media",
+      "rimanda_a_ufficiale": true,
+      "fonte_primaria": {
+        "nome": "Commissione europea",
+        "url": "https://example.org/presscorner/guidance-high-risk"
+      },
+      "da_verificare_prima": false,
+      "correlate_url": [
+        "https://example.org/presscorner/guidance-high-risk"
+      ]
+    },
+    "https://example.org/agenda/nota-colore": {
+      "pertinente": true,
+      "categoria": "imprese",
+      "giurisdizioni": [
+        "Internazionale"
+      ],
+      "titolo": "Una riflessione generale sull'AI nelle imprese",
+      "sintesi": "Un articolo di opinione senza riferimenti a norme o documenti. Non indica scadenze o obblighi.",
+      "perche_conta": "Non contiene indicazioni operative verificabili.",
+      "criteri": {
+        "giuridico": 0,
+        "soggetti": 1,
+        "urgenza": 0,
+        "fonte": 0,
+        "novita": 0
+      },
+      "nota_impatto": "Opinione senza fonte ufficiale né obblighi.",
+      "confidenza": "bassa",
+      "rimanda_a_ufficiale": false,
+      "da_verificare_prima": false
+    }
+  }
+}
