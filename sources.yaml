@@ -1,0 +1,95 @@
+# Fonti candidate per l'Osservatorio Compliance AI.
+# Nessuna fonte è attiva finché Claude Code non ha verificato per ciascuna:
+#   1) l'esistenza di un feed RSS/Atom o di un'API pubblica, altrimenti la pagina HTML delle novità;
+#   2) robots.txt e termini d'uso (riutilizzo di titoli, estratti, link);
+#   3) la frequenza di aggiornamento.
+# Annotare l'esito nei campi "verifica" e "accesso". Gli indirizzi sono le pagine principali: il feed va scoperto.
+
+versione: 1
+campi:
+  tipo: ufficiale | ricerca | commento | stampa
+  giurisdizione: UE | Italia | USA | Regno Unito | Internazionale
+  priorita: 1 = attivare per prima, 3 = in seguito
+
+# Equilibrio minimo da rispettare quando le fonti sono attive (controllo mensile automatico, con avviso se non rispettato):
+copertura_minima:
+  fonti_ue_istituzionali_o_nazionali_ue: 8
+  stampa_giornalistica: 8
+  commento_specializzato: 5
+  per_ogni_categoria_almeno_due_fonti_distinte: true
+  regola_stampa_e_commento: "rimandare al documento ufficiale quando esiste"
+
+fonti:
+  # Unione europea
+  - { id: ue-ai-act-servicedesk, nome: "AI Act Service Desk (Commissione europea)", url: "https://ai-act-service-desk.ec.europa.eu", lingua: it/en, giurisdizione: UE, tipo: ufficiale, categorie: [regolazione], priorita: 1, accesso: da_scoprire, verifica: da_fare }
+  - { id: ue-digital-strategy, nome: "Commissione europea, quadro normativo sull'AI", url: "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai", lingua: en, giurisdizione: UE, tipo: ufficiale, categorie: [regolazione, standard], priorita: 1, accesso: da_scoprire, verifica: da_fare }
+  - { id: ue-eurlex, nome: "EUR-Lex", url: "https://eur-lex.europa.eu", lingua: it/en, giurisdizione: UE, tipo: ufficiale, categorie: [regolazione], priorita: 1, accesso: da_scoprire, verifica: da_fare, note: "Cercare feed per atti e per procedure; filtrare per AI, protezione dei dati, piattaforme" }
+  - { id: ue-edpb, nome: "Comitato europeo per la protezione dei dati (EDPB)", url: "https://www.edpb.europa.eu", lingua: en, giurisdizione: UE, tipo: ufficiale, categorie: [privacy, giurisprudenza], priorita: 1, accesso: da_scoprire, verifica: da_fare }
+  - { id: ue-edps, nome: "Garante europeo della protezione dei dati (EDPS)", url: "https://www.edps.europa.eu", lingua: en, giurisdizione: UE, tipo: ufficiale, categorie: [privacy], priorita: 2, accesso: da_scoprire, verifica: da_fare }
+  - { id: ue-curia, nome: "Corte di giustizia dell'Unione europea", url: "https://curia.europa.eu", lingua: it/en, giurisdizione: UE, tipo: ufficiale, categorie: [giurisprudenza], priorita: 2, accesso: da_scoprire, verifica: da_fare, note: "Solo sentenze e conclusioni su protezione dei dati, AI, piattaforme, lavoro digitale" }
+
+  # Italia
+  - { id: it-garante, nome: "Garante per la protezione dei dati personali", url: "https://www.garanteprivacy.it", lingua: it, giurisdizione: Italia, tipo: ufficiale, categorie: [privacy, giurisprudenza], priorita: 1, accesso: da_scoprire, verifica: da_fare, note: "Newsletter, provvedimenti e comunicati" }
+  - { id: it-acn, nome: "Agenzia per la cybersicurezza nazionale", url: "https://www.acn.gov.it", lingua: it, giurisdizione: Italia, tipo: ufficiale, categorie: [sicurezza, regolazione], priorita: 1, accesso: da_scoprire, verifica: da_fare }
+  - { id: it-agid, nome: "Agenzia per l'Italia digitale", url: "https://www.agid.gov.it", lingua: it, giurisdizione: Italia, tipo: ufficiale, categorie: [regolazione, standard], priorita: 2, accesso: da_scoprire, verifica: da_fare }
+  - { id: it-gu, nome: "Gazzetta Ufficiale", url: "https://www.gazzettaufficiale.it", lingua: it, giurisdizione: Italia, tipo: ufficiale, categorie: [regolazione, lavoro], priorita: 1, accesso: da_scoprire, verifica: da_fare, note: "Filtrare atti su AI, dati personali, lavoro, responsabilità degli enti" }
+  - { id: it-lavoro, nome: "Ministero del Lavoro e delle Politiche sociali", url: "https://www.lavoro.gov.it", lingua: it, giurisdizione: Italia, tipo: ufficiale, categorie: [lavoro], priorita: 2, accesso: da_scoprire, verifica: da_fare }
+  - { id: it-accredia, nome: "Accredia", url: "https://www.accredia.it", lingua: it, giurisdizione: Italia, tipo: ufficiale, categorie: [standard], priorita: 2, accesso: da_scoprire, verifica: da_fare, note: "Circolari e avvisi su certificazioni e schemi di valutazione" }
+  - { id: it-uni, nome: "UNI", url: "https://www.uni.com", lingua: it, giurisdizione: Italia, tipo: ufficiale, categorie: [standard], priorita: 2, accesso: da_scoprire, verifica: da_fare }
+  - { id: it-italgiure, nome: "Corte di cassazione (Italgiure)", url: "https://www.italgiure.giustizia.it", lingua: it, giurisdizione: Italia, tipo: ufficiale, categorie: [giurisprudenza], priorita: 3, accesso: da_scoprire, verifica: da_fare }
+  - { id: it-gamm, nome: "Giustizia amministrativa (TAR e Consiglio di Stato)", url: "https://www.giustizia-amministrativa.it", lingua: it, giurisdizione: Italia, tipo: ufficiale, categorie: [giurisprudenza], priorita: 3, accesso: da_scoprire, verifica: da_fare }
+
+  # Altre giurisdizioni e organismi internazionali
+  - { id: uk-ico, nome: "Information Commissioner's Office (Regno Unito)", url: "https://ico.org.uk", lingua: en, giurisdizione: Regno Unito, tipo: ufficiale, categorie: [privacy], priorita: 2, accesso: da_scoprire, verifica: da_fare }
+  - { id: fr-cnil, nome: "CNIL (Francia)", url: "https://www.cnil.fr", lingua: fr/en, giurisdizione: UE, tipo: ufficiale, categorie: [privacy], priorita: 2, accesso: da_scoprire, verifica: da_fare }
+  - { id: us-nist, nome: "NIST", url: "https://www.nist.gov", lingua: en, giurisdizione: USA, tipo: ufficiale, categorie: [standard, etica], priorita: 2, accesso: da_scoprire, verifica: da_fare, note: "AI RMF e pubblicazioni correlate" }
+  - { id: us-ftc, nome: "Federal Trade Commission", url: "https://www.ftc.gov", lingua: en, giurisdizione: USA, tipo: ufficiale, categorie: [giurisprudenza, privacy], priorita: 3, accesso: da_scoprire, verifica: da_fare }
+  - { id: int-oecd, nome: "OECD.AI", url: "https://oecd.ai", lingua: en, giurisdizione: Internazionale, tipo: ufficiale, categorie: [etica, regolazione], priorita: 2, accesso: da_scoprire, verifica: da_fare }
+  - { id: int-coe, nome: "Consiglio d'Europa", url: "https://www.coe.int", lingua: en, giurisdizione: Internazionale, tipo: ufficiale, categorie: [etica, regolazione], priorita: 3, accesso: da_scoprire, verifica: da_fare }
+  - { id: int-unesco, nome: "UNESCO", url: "https://www.unesco.org", lingua: en, giurisdizione: Internazionale, tipo: ufficiale, categorie: [etica], priorita: 3, accesso: da_scoprire, verifica: da_fare }
+  - { id: int-iso, nome: "ISO", url: "https://www.iso.org", lingua: en, giurisdizione: Internazionale, tipo: ufficiale, categorie: [standard], priorita: 3, accesso: da_scoprire, verifica: da_fare }
+
+  # Commento specializzato in italiano (da usare solo se esiste un collegamento alla fonte primaria)
+  - { id: com-agendadigitale, nome: "Agenda Digitale", url: "https://www.agendadigitale.eu", lingua: it, giurisdizione: Italia, tipo: commento, categorie: [regolazione, lavoro, privacy], priorita: 1, accesso: da_scoprire, verifica: da_fare }
+  - { id: com-key4biz, nome: "Key4biz", url: "https://www.key4biz.it", lingua: it, giurisdizione: Italia, tipo: commento, categorie: [regolazione, privacy], priorita: 2, accesso: da_scoprire, verifica: da_fare }
+  - { id: com-dirittobancario, nome: "Diritto Bancario", url: "https://www.dirittobancario.it", lingua: it, giurisdizione: Italia, tipo: commento, categorie: [regolazione], priorita: 2, accesso: da_scoprire, verifica: da_fare }
+  - { id: com-adapt, nome: "Bollettino ADAPT", url: "https://www.bollettinoadapt.it", lingua: it, giurisdizione: Italia, tipo: commento, categorie: [lavoro], priorita: 2, accesso: da_scoprire, verifica: da_fare }
+  - { id: com-studiocataldi, nome: "Studio Cataldi", url: "https://www.studiocataldi.it", lingua: it, giurisdizione: Italia, tipo: commento, categorie: [giurisprudenza, regolazione], priorita: 3, accesso: da_scoprire, verifica: da_fare }
+  - { id: com-puntosicuro, nome: "PuntoSicuro", url: "https://www.puntosicuro.it", lingua: it, giurisdizione: Italia, tipo: commento, categorie: [lavoro, sicurezza], priorita: 3, accesso: da_scoprire, verifica: da_fare }
+
+  # Ricerca e impatto sulle imprese (selezione molto restrittiva: solo studi con dati su lavoro, rischi e governance)
+  - { id: ric-ainow, nome: "AI Now Institute", url: "https://ainowinstitute.org", lingua: en, giurisdizione: Internazionale, tipo: ricerca, categorie: [etica, imprese], priorita: 3, accesso: da_scoprire, verifica: da_fare }
+  - { id: ric-aisi, nome: "UK AI Security Institute", url: "https://www.aisi.gov.uk", lingua: en, giurisdizione: Regno Unito, tipo: ricerca, categorie: [sicurezza, etica], priorita: 3, accesso: da_scoprire, verifica: da_fare }
+
+  # Unione europea: altre istituzioni e agenzie (aggiunte)
+  - { id: ue-presscorner, nome: "Commissione europea, sala stampa", url: "https://ec.europa.eu/commission/presscorner", lingua: it/en, giurisdizione: UE, tipo: ufficiale, categorie: [regolazione, privacy], priorita: 1, accesso: da_scoprire, verifica: da_fare, note: "Comunicati su AI, dati, piattaforme, lavoro digitale" }
+  - { id: ue-parlamento, nome: "Parlamento europeo", url: "https://www.europarl.europa.eu", lingua: it/en, giurisdizione: UE, tipo: ufficiale, categorie: [regolazione], priorita: 2, accesso: da_scoprire, verifica: da_fare, note: "Anche l'Osservatorio legislativo per seguire gli iter" }
+  - { id: ue-consiglio, nome: "Consiglio dell'Unione europea", url: "https://www.consilium.europa.eu", lingua: it/en, giurisdizione: UE, tipo: ufficiale, categorie: [regolazione], priorita: 2, accesso: da_scoprire, verifica: da_fare }
+  - { id: ue-enisa, nome: "ENISA", url: "https://www.enisa.europa.eu", lingua: en, giurisdizione: UE, tipo: ufficiale, categorie: [sicurezza], priorita: 2, accesso: da_scoprire, verifica: da_fare }
+  - { id: ue-fra, nome: "Agenzia dell'Unione europea per i diritti fondamentali (FRA)", url: "https://fra.europa.eu", lingua: en, giurisdizione: UE, tipo: ufficiale, categorie: [etica, regolazione], priorita: 3, accesso: da_scoprire, verifica: da_fare }
+
+  # Autorità nazionali di protezione dei dati in Europa (aggiunte)
+  - { id: ie-dpc, nome: "Data Protection Commission (Irlanda)", url: "https://www.dataprotection.ie", lingua: en, giurisdizione: UE, tipo: ufficiale, categorie: [privacy, giurisprudenza], priorita: 2, accesso: da_scoprire, verifica: da_fare, note: "Autorità capofila per molte grandi piattaforme" }
+  - { id: es-aepd, nome: "AEPD (Spagna)", url: "https://www.aepd.es", lingua: es/en, giurisdizione: UE, tipo: ufficiale, categorie: [privacy], priorita: 3, accesso: da_scoprire, verifica: da_fare }
+  - { id: nl-ap, nome: "Autoriteit Persoonsgegevens (Paesi Bassi)", url: "https://www.autoriteitpersoonsgegevens.nl", lingua: nl/en, giurisdizione: UE, tipo: ufficiale, categorie: [privacy], priorita: 3, accesso: da_scoprire, verifica: da_fare }
+  - { id: de-bfdi, nome: "BfDI (Germania)", url: "https://www.bfdi.bund.de", lingua: de/en, giurisdizione: UE, tipo: ufficiale, categorie: [privacy], priorita: 3, accesso: da_scoprire, verifica: da_fare }
+
+  # Stampa giornalistica affidabile (aggiunte). Per tutte: usare titolo, breve sintesi originale e link; mai testo copiato. Verificare i termini sul riutilizzo.
+  - { id: st-euractiv, nome: "Euractiv", url: "https://www.euractiv.com", lingua: en, giurisdizione: UE, tipo: stampa, categorie: [regolazione, privacy, etica], priorita: 1, accesso: da_scoprire, verifica: da_fare, note: "Politiche digitali dell'UE; alcune sezioni a pagamento: solo titolo e link" }
+  - { id: st-politico-eu, nome: "Politico Europe", url: "https://www.politico.eu", lingua: en, giurisdizione: UE, tipo: stampa, categorie: [regolazione, etica], priorita: 2, accesso: da_scoprire, verifica: da_fare, note: "Sezioni a pagamento: solo titolo e link" }
+  - { id: st-euronews, nome: "Euronews", url: "https://www.euronews.com", lingua: en/it, giurisdizione: UE, tipo: stampa, categorie: [regolazione, imprese], priorita: 3, accesso: da_scoprire, verifica: da_fare }
+  - { id: st-reuters, nome: "Reuters, sezione tecnologia", url: "https://www.reuters.com/technology", lingua: en, giurisdizione: Internazionale, tipo: stampa, categorie: [regolazione, giurisprudenza, imprese], priorita: 2, accesso: da_scoprire, verifica: da_fare, note: "Termini d'uso restrittivi: solo titolo e link" }
+  - { id: st-guardian, nome: "The Guardian, sezione tecnologia", url: "https://www.theguardian.com/technology", lingua: en, giurisdizione: Regno Unito, tipo: stampa, categorie: [etica, privacy, imprese], priorita: 3, accesso: da_scoprire, verifica: da_fare }
+  - { id: st-mit-tr, nome: "MIT Technology Review", url: "https://www.technologyreview.com", lingua: en, giurisdizione: Internazionale, tipo: stampa, categorie: [etica, imprese], priorita: 3, accesso: da_scoprire, verifica: da_fare }
+  - { id: st-sole24, nome: "Il Sole 24 Ore", url: "https://www.ilsole24ore.com", lingua: it, giurisdizione: Italia, tipo: stampa, categorie: [regolazione, lavoro, imprese], priorita: 2, accesso: da_scoprire, verifica: da_fare, note: "Molti articoli a pagamento: solo titolo e link" }
+  - { id: st-cyber360, nome: "Cybersecurity360", url: "https://www.cybersecurity360.it", lingua: it, giurisdizione: Italia, tipo: stampa, categorie: [sicurezza, privacy, regolazione], priorita: 2, accesso: da_scoprire, verifica: da_fare }
+  - { id: st-wired-it, nome: "Wired Italia", url: "https://www.wired.it", lingua: it, giurisdizione: Italia, tipo: stampa, categorie: [etica, imprese], priorita: 3, accesso: da_scoprire, verifica: da_fare }
+
+  # Commento specializzato e osservatori sui diritti digitali (aggiunte)
+  - { id: com-iapp, nome: "IAPP, notizie", url: "https://iapp.org/news", lingua: en, giurisdizione: Internazionale, tipo: commento, categorie: [privacy, regolazione, giurisprudenza], priorita: 1, accesso: da_scoprire, verifica: da_fare, note: "Riferimento per i professionisti della privacy; alcune parti riservate ai soci" }
+  - { id: com-lexology, nome: "Lexology", url: "https://www.lexology.com", lingua: en, giurisdizione: Internazionale, tipo: commento, categorie: [regolazione, giurisprudenza, lavoro], priorita: 3, accesso: da_scoprire, verifica: da_fare, note: "Aggrega commenti di studi legali: verificare i termini" }
+  - { id: com-altalex, nome: "Altalex", url: "https://www.altalex.com", lingua: it, giurisdizione: Italia, tipo: commento, categorie: [giurisprudenza, regolazione], priorita: 2, accesso: da_scoprire, verifica: da_fare }
+  - { id: com-federprivacy, nome: "Federprivacy", url: "https://www.federprivacy.org", lingua: it, giurisdizione: Italia, tipo: commento, categorie: [privacy], priorita: 2, accesso: da_scoprire, verifica: da_fare }
+  - { id: com-techpolicy, nome: "Tech Policy Press", url: "https://www.techpolicy.press", lingua: en, giurisdizione: Internazionale, tipo: commento, categorie: [etica, regolazione], priorita: 3, accesso: da_scoprire, verifica: da_fare }
+  - { id: com-algorithmwatch, nome: "AlgorithmWatch", url: "https://algorithmwatch.org", lingua: en, giurisdizione: UE, tipo: ricerca, categorie: [etica, lavoro], priorita: 2, accesso: da_scoprire, verifica: da_fare, note: "Organizzazione di ricerca e advocacy: segnalare sempre il tipo" }
+  - { id: com-edri, nome: "European Digital Rights (EDRi)", url: "https://edri.org", lingua: en, giurisdizione: UE, tipo: commento, categorie: [privacy, regolazione], priorita: 3, accesso: da_scoprire, verifica: da_fare, note: "Organizzazione di advocacy: segnalare sempre che è una posizione di parte" }

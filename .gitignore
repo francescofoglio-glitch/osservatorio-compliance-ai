@@ -1,0 +1,46 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Variabili d'ambiente e segreti
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+id_rsa*
+id_ed25519*
+secrets/
+secrets.*
+credentials*
+*.password
+*.passwords
+passwords*
+.npmrc
+.netrc
+
+# Cartelle e file temporanei
+tmp/
+temp/
+.tmp/
+*.tmp
+*.temp
+*.swp
+*.bak
+*~
+.cache/
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+build/
+*.log
+
+# Claude Code (impostazioni locali)
+.claude/settings.local.json

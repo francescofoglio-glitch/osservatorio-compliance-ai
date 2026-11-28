@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Osservatorio Compliance AI: prototipo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+  --bg:#F7F8FA; --surface:#FFFFFF; --ink:#16212B; --muted:#56636F; --line:#D9E0E7;
+  --navy:#1B4B7A; --navy-soft:#E6EEF6; --on-navy:#FFFFFF;
+  --amber:#8A5200; --amber-soft:#FFF0D2; --ok:#1E6B45; --ok-soft:#E3F3EA; --focus:#1B4B7A;
+  --i1:#8A97A3; --i2:#5F7F9E; --i3:#1B4B7A; --i4:#B26A00; --i5:#B3261E;
+  --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --bg:#0F1720; --surface:#16212C; --ink:#E8EDF2; --muted:#9FACB9; --line:#2A3745;
+    --navy:#8DBDEE; --navy-soft:#1C2C3D; --on-navy:#0F1720;
+    --amber:#F0B35A; --amber-soft:#35280F; --ok:#6CCB9B; --ok-soft:#133022; --focus:#8DBDEE;
+    --i1:#7C8996; --i2:#7EA3C6; --i3:#8DBDEE; --i4:#F0B35A; --i5:#FF8A80;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#0F1720; --surface:#16212C; --ink:#E8EDF2; --muted:#9FACB9; --line:#2A3745;
+  --navy:#8DBDEE; --navy-soft:#1C2C3D; --on-navy:#0F1720;
+  --amber:#F0B35A; --amber-soft:#35280F; --ok:#6CCB9B; --ok-soft:#133022; --focus:#8DBDEE;
+  --i1:#7C8996; --i2:#7EA3C6; --i3:#8DBDEE; --i4:#F0B35A; --i5:#FF8A80;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 var(--sans);-webkit-text-size-adjust:100%}
+a{color:var(--navy)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px 56px}
+.demo{background:var(--amber-soft);color:var(--ink);border-bottom:1px solid var(--line);font-size:14px;padding:10px 20px;text-align:center}
+.demo strong{color:var(--amber)}
+header.top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;padding:36px 0 20px}
+h1{font:600 clamp(28px,4vw,40px)/1.15 var(--serif);margin:0;letter-spacing:-.01em}
+.sub{margin:8px 0 0;color:var(--muted);max-width:56ch}
+.tools{display:flex;gap:8px;flex-wrap:wrap}
+.btn{font:500 14px var(--sans);background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:8px 12px;cursor:pointer;min-height:40px}
+.btn:hover{border-color:var(--navy)}
+.btn[aria-pressed="true"],.btn.on{background:var(--navy);color:var(--on-navy);border-color:var(--navy)}
+.btn.primary{background:var(--navy);color:var(--on-navy);border-color:var(--navy)}
+.btn[disabled]{opacity:.7;cursor:progress}
+.how{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 20px;margin-bottom:20px;display:none}
+.how.open{display:block}
+.how h2{font:600 18px var(--serif);margin:0 0 6px}
+.how p{margin:6px 0;max-width:72ch}
+.layout{display:grid;grid-template-columns:276px minmax(0,1fr);gap:32px;align-items:start}
+@media (max-width:860px){.layout{grid-template-columns:1fr}}
+aside.filters{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto;padding-right:2px}
+.ftoggle{display:none}
+@media (max-width:860px){aside.filters{position:static;max-height:none;overflow:visible}.fbody{display:none}.fbody.open{display:block}.ftoggle{display:inline-flex;margin-bottom:12px}}
+.side-card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:0 0 12px}
+.side-card h2{font:600 14px var(--sans);margin:0 0 10px}
+.side-card fieldset{border:0;padding:0;margin:0}
+.side-card legend{font:600 14px var(--sans);padding:0;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font:500 13px var(--sans);background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:5px 11px;cursor:pointer;min-height:32px}
+.chip[aria-pressed="true"]{background:var(--navy);color:var(--on-navy);border-color:var(--navy)}
+.chip small{opacity:.7;margin-left:4px}
+.catlist{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.catlist button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:8px;font:500 14px var(--sans);text-align:left;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:8px 10px;cursor:pointer;min-height:38px}
+.catlist button[aria-pressed="true"]{background:var(--navy);color:var(--on-navy);border-color:var(--navy)}
+.catlist .n{font-weight:600;font-size:13px;opacity:.85}
+input[type=search],select{width:100%;font:400 15px var(--sans);padding:9px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);min-height:40px}
+.lbl{display:block;font:600 14px var(--sans);margin-bottom:8px}
+.seg{display:flex;gap:6px}
+.seg .chip{flex:1;text-align:center;border-radius:8px}
+.check{display:flex;gap:8px;align-items:flex-start;font-size:14px;margin:8px 0;color:var(--ink)}
+.check input{margin-top:3px;width:16px;height:16px}
+.check span.h{display:block;color:var(--muted);font-size:12.5px}
+.status{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;color:var(--muted);font-size:14px;margin:0 0 14px}
+.toast{min-height:22px;font-size:14px;color:var(--ok);margin:-6px 0 10px}
+h2.day{font:600 15px var(--sans);color:var(--muted);margin:26px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+h2.day:first-of-type{margin-top:0}
+.urgent{margin:0 0 28px}
+.urgent h2{font:600 20px var(--serif);margin:0 0 10px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:0 0 14px}
+.card.hl{border-left:5px solid var(--amber)}
+.meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13px;color:var(--muted);margin-bottom:6px}
+.tag{border-radius:6px;padding:2px 8px;font-weight:500;font-size:12.5px;border:1px solid var(--line);color:var(--ink);background:var(--bg)}
+.tag.src-uff{background:var(--navy);color:var(--on-navy);border-color:var(--navy)}
+.tag.new{background:var(--amber-soft);color:var(--amber);border-color:var(--amber)}
+.impwrap{position:relative;display:inline-flex;margin-left:auto}
+.imp{display:inline-flex;align-items:center;gap:8px;font:600 13px var(--sans);color:var(--ic);background:none;border:0;padding:4px 6px;border-radius:6px;cursor:help}
+.imp:hover{background:var(--bg)}
+.imp .lab{font-weight:500;color:var(--muted)}
+.tip{display:none;position:absolute;z-index:20;bottom:calc(100% + 8px);right:0;width:min(230px,78vw);background:var(--ink);color:var(--bg);font:400 13px/1.45 var(--sans);padding:10px 12px;border-radius:8px;text-align:left;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.tip b{display:block;margin-bottom:4px}
+.tip::after{content:"";position:absolute;top:100%;right:18px;border:6px solid transparent;border-top-color:var(--ink)}
+.impwrap:hover .tip,.impwrap:focus-within .tip,.impwrap.show .tip{display:block}
+.tipwrap{position:relative;display:inline-flex;vertical-align:middle;margin-left:8px}
+.info{width:20px;height:20px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--muted);font:600 12px/1 var(--sans);cursor:help;padding:0}
+.tipwrap .tip{right:auto;left:-6px;font-weight:400}
+.tipwrap .tip::after{right:auto;left:14px}
+.tipwrap:hover .tip,.tipwrap:focus-within .tip,.tipwrap.show .tip{display:block}
+.imp .bars{display:inline-flex;gap:2px;align-items:flex-end}
+.imp .bars i{display:block;width:6px;border-radius:2px;background:var(--line)}
+.imp .bars i:nth-child(1){height:8px}.imp .bars i:nth-child(2){height:11px}.imp .bars i:nth-child(3){height:14px}.imp .bars i:nth-child(4){height:17px}.imp .bars i:nth-child(5){height:20px}
+.imp .bars i.on{background:var(--ic)}
+.l1{--ic:var(--i1)}.l2{--ic:var(--i2)}.l3{--ic:var(--i3)}.l4{--ic:var(--i4)}.l5{--ic:var(--i5)}
+.card h3{font:600 20px/1.3 var(--serif);margin:4px 0 8px}
+.card h3 a{color:var(--ink);text-decoration:none}
+.card h3 a:hover{text-decoration:underline}
+.card p{margin:0 0 10px;max-width:70ch}
+.why{border-left:3px solid var(--navy);padding:2px 0 2px 12px;margin:10px 0}
+.why b{display:block;font-size:13px;color:var(--navy);margin-bottom:2px}
+.todo{background:var(--amber-soft);border-radius:8px;padding:8px 12px;margin:10px 0;font-size:14.5px}
+.todo b{color:var(--amber)}
+.foot{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:13.5px;margin-top:10px}
+.foot .ver{color:var(--ok);background:var(--ok-soft);border-radius:6px;padding:2px 8px;font-weight:500}
+.foot .ai{color:var(--muted)}
+.linkbtn{font:500 13.5px var(--sans);background:none;border:0;color:var(--navy);cursor:pointer;padding:4px 0;text-decoration:underline}
+.related,.impbox{margin:10px 0 0;padding:10px 14px;background:var(--bg);border-radius:8px;font-size:14px}
+.related ul{margin:6px 0 0;padding-left:18px}
+.impbox p{margin:0 0 8px;max-width:68ch}
+.crit{display:grid;grid-template-columns:minmax(150px,210px) 74px 1fr;gap:6px 12px;align-items:center;margin:0}
+.crit dt{font-weight:500}
+.crit dd{margin:0}
+.crit .seg4{display:inline-flex;gap:2px}
+.crit .seg4 i{width:16px;height:8px;border-radius:2px;background:var(--line)}
+.crit .seg4 i.on{background:var(--ic)}
+.crit .v{color:var(--muted);font-size:12.5px}
+@media (max-width:560px){.crit{grid-template-columns:1fr auto}.crit .v{grid-column:1 / -1;margin-bottom:6px}}
+.empty{padding:36px 8px;text-align:center;color:var(--muted)}
+.empty b{display:block;color:var(--ink);font:600 18px var(--serif);margin-bottom:6px}
+footer.legal{margin-top:36px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:13.5px;max-width:80ch}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+</head>
+<body>
+<div class="demo" role="note"><strong>Prototipo con dati dimostrativi.</strong> I titoli richiamano fonti reali, ma date, giudizi, impatti e sintesi sono di esempio: non usarlo come fonte. Le schede senza link sono modelli.</div>
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1>Osservatorio Compliance AI</h1>
+      <p class="sub">Le novità su governance, privacy, giurisprudenza, lavoro e impatto sulle imprese, selezionate per chi si occupa di compliance ogni giorno.</p>
+    </div>
+    <div class="tools">
+      <button class="btn primary" id="bUpd" type="button">Aggiorna</button>
+      <button class="btn" id="bHow" aria-expanded="false" aria-controls="how">Come funziona</button>
+      <button class="btn" id="bTheme" aria-pressed="false">Modo scuro</button>
+    </div>
+  </header>
+
+  <section class="how" id="how" aria-label="Come funziona">
+    <h2>Come funziona</h2>
+    <p>Ogni giorno vengono raccolte in automatico le pubblicazioni di istituzioni europee e nazionali, autorità, organismi di normazione, testate giornalistiche e riviste specializzate. Un modello di AI le classifica e ne scrive una sintesi in poche righe, con un campo “Perché conta” e, quando esiste, una scadenza o un’azione.</p>
+    <p><b>Impatto.</b> È una stima automatica, da 1 a 5, di quanto una notizia conta per chi lavora in compliance. Il modello valuta cinque criteri (effetto giuridico, soggetti coinvolti, urgenza o scadenze, autorevolezza della fonte, novità) e il livello finale si calcola con pesi fissi. Serve a decidere che cosa leggere per prima, non è un parere legale. Apri “Perché questo impatto” in ogni scheda per vedere i cinque punteggi.</p>
+    <p>Le schede contrassegnate come <b>Verificata</b> sono state lette dall’autore rispetto alla fonte. Le altre sono sintesi automatiche: prima di usarle in un parere o in una decisione, consulta sempre la fonte primaria linkata.</p>
+    <p>Il pulsante <b>Aggiorna</b> ricarica i dati più recenti senza ricaricare la pagina. Le tue preferenze restano solo in questo browser e non vengono inviate a nessuno.</p>
+  </section>
+
+  <div class="layout">
+    <aside class="filters" aria-label="Filtri">
+      <button class="btn ftoggle" id="bFilt" aria-expanded="false" aria-controls="fbody">Filtri</button>
+      <div class="fbody" id="fbody">
+        <div class="side-card"><label for="q" class="sr">Cerca</label><input type="search" id="q" placeholder="Cerca per parola, norma o fonte"></div>
+        <section class="side-card" aria-labelledby="tCat"><h2 id="tCat">Categoria</h2><ul class="catlist" id="fCat"></ul></section>
+        <section class="side-card" aria-labelledby="tImp"><h2 id="tImp">Impatto<span class="tipwrap"><button type="button" class="info" data-tip aria-label="Che cos’è l’impatto" aria-describedby="tipSide">i</button><span class="tip" role="tooltip" id="tipSide"><b>Che cos’è l’impatto</b><span id="tipSideTxt"></span></span></span></h2>
+          <span class="lbl" id="lImp">Impatto minimo</span>
+          <div class="seg" role="group" aria-labelledby="lImp" id="fImp"></div>
+          <label for="ord" class="lbl" style="margin-top:12px">Ordina per</label>
+          <select id="ord"><option value="data">Più recenti</option><option value="impatto">Impatto più alto</option></select>
+        </section>
+        <section class="side-card"><fieldset><legend>Giurisdizione</legend><div class="chips" id="fGiu"></div></fieldset></section>
+        <section class="side-card"><fieldset><legend>Tipo di fonte</legend><div class="chips" id="fTipo"></div></fieldset></section>
+        <section class="side-card"><label for="per" class="lbl">Periodo</label>
+          <select id="per"><option value="7">Ultimi 7 giorni</option><option value="30">Ultimi 30 giorni</option><option value="0" selected>Sempre</option></select></section>
+        <section class="side-card">
+          <label class="check"><input type="checkbox" id="oVer"><span>Solo schede verificate</span></label>
+          <label class="check"><input type="checkbox" id="oSal"><span>Solo le mie salvate <b id="nSal">0</b></span></label>
+          <label class="check"><input type="checkbox" id="oRicorda"><span>Ricorda i miei filtri<span class="h">Salvati solo in questo browser. Togliendo la spunta si cancellano.</span></span></label>
+          <label class="check"><input type="checkbox" id="oNuove"><span>Segnala le novità dalla mia ultima visita<span class="h">Salvo solo l’ora dell’ultima visita, in questo browser.</span></span></label>
+          <button class="btn" id="bReset" type="button" style="margin-top:6px">Azzera i filtri</button>
+        </section>
+      </div>
+    </aside>
+
+    <main id="main">
+      <div class="status"><span id="count"></span><span id="upd"></span></div>
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
+      <section class="urgent" id="urgent" aria-label="Da non perdere nelle ultime 48 ore"></section>
+      <div id="feed"></div>
+    </main>
+  </div>
+
+  <footer class="legal">
+    Informazione di orientamento, non consulenza legale. Le sintesi e gli impatti sono generati con AI e rivisti a campione: la fonte primaria resta l’unico riferimento affidabile. Per segnalare un errore o chiedere una correzione, scrivi all’indirizzo indicato nella pagina di contatto del sito.
+  </footer>
+</div>
+
+<script>
+(function(){
+  var CAT = {regolazione:"Regolazione", privacy:"Privacy e protezione dei dati", giur:"Giurisprudenza e provvedimenti", lavoro:"Lavoro e HR", etica:"Etica e governance", sicurezza:"Sicurezza e incidenti", imprese:"Impatto sulle imprese", standard:"Standard e certificazioni"};
+  var TIPO = {uff:"Fonte ufficiale", ric:"Ricerca", com:"Commento", stampa:"Stampa"};
+  var GIU = ["UE","Italia","USA","Regno Unito","Internazionale"];
+  var IMPLAB = ["","Marginale","Da monitorare","Rilevante","Alto","Critico"];
+  var CRIT = [["giu","Effetto giuridico",.30],["amb","Soggetti coinvolti",.25],["urg","Urgenza o scadenze",.20],["fon","Autorevolezza della fonte",.15],["nov","Novità",.10]];
+  var CRITDESC = ["nessuno","limitato","significativo","forte"];
+  var H = 3600000;
+  function livello(c){ var x=0; CRIT.forEach(function(k){ x += k[2]*(c[k[0]]/3); }); return x<.2?1:x<.4?2:x<.6?3:x<.8?4:5; }
+  // crit: punteggi 0-3 assegnati dal modello; il livello lo calcola il codice con pesi fissi
+  var NEWS = [
+   {id:"a1", ore:20, brk:true, cat:"regolazione", giu:["UE"], tipo:"uff", ver:true, crit:{giu:3,amb:3,urg:1,fon:3,nov:3}, impNote:"Cambia il calendario dell’AI Act per tutti i sistemi ad alto rischio, ma le scadenze sono lontane.",
+    titolo:"Digital Omnibus: nuove date per l’alto rischio, 2 dicembre 2027 per l’Allegato III e 2 agosto 2028 per l’Allegato I",
+    sint:"Il Regolamento (UE) 2026/1744 modifica il calendario di applicazione dell’AI Act per i sistemi ad alto rischio. Cambia anche la formulazione dell’articolo 4 sull’alfabetizzazione in materia di AI.",
+    perche:"Il tempo in più non è una pausa: serve a mappare i sistemi e a classificarli, perché obblighi e responsabilità dei ruoli restano quelli.",
+    az:{t:"Aggiornare il piano di adeguamento con le nuove date", s:"2 dicembre 2027"}, fonti:[{n:"EUR-Lex",u:"https://eur-lex.europa.eu/eli/reg/2026/1744/oj/ita"},{n:"Key4biz",u:"https://www.key4biz.it/ai-act-pubblicate-in-gazzetta-ufficiale-ue-le-modifiche-del-digital-omnibus/582570/"}], corr:["a2"]},
+   {id:"a2", ore:70, cat:"regolazione", giu:["UE"], tipo:"uff", ver:true, crit:{giu:2,amb:2,urg:1,fon:3,nov:2}, impNote:"Riguarda i fornitori di sistemi ad alto rischio e fissa una data per gli orientamenti, non per gli obblighi.",
+    titolo:"Articolo 72: orientamenti e modello di piano di monitoraggio post-commercializzazione entro il 2 settembre 2027",
+    sint:"Il piano di monitoraggio fa parte della documentazione tecnica dei sistemi ad alto rischio. La Commissione adotta orientamenti, compreso un modello di piano, entro il 2 settembre 2027.",
+    perche:"Non esiste più un modello obbligatorio uguale per tutti: conviene impostare il piano ora e adattarlo quando escono gli orientamenti.",
+    az:{t:"Prevedere il piano nella documentazione tecnica (Allegato IV)", s:""}, fonti:[{n:"AI Act Service Desk",u:"https://ai-act-service-desk.ec.europa.eu/it/ai-act/article-72"}], corr:["a1"]},
+   {id:"b1", ore:30, brk:true, cat:"lavoro", giu:["Italia"], tipo:"com", ver:true, crit:{giu:3,amb:2,urg:1,fon:2,nov:3}, impNote:"Ha effetti diretti su chiunque usi AI nelle risorse umane in Italia, con nullità delle decisioni non conformi.",
+    titolo:"Lavoro e AI: la decisione finale su assunzione, valutazione e licenziamento spetta a una persona",
+    sint:"Il D.Lgs. 179/2026 stabilisce che le decisioni finali sul rapporto di lavoro non possono basarsi solo su trattamenti automatizzati e prevede informativa ai lavoratori e nullità delle decisioni prese in violazione.",
+    perche:"Chi usa strumenti AI nelle risorse umane deve poter dimostrare che la persona che firma ha potere effettivo e autonomo di decidere, non una semplice firma di conferma.",
+    az:{t:"Verificare processi HR e informative ai lavoratori", s:""}, fonti:[{n:"Bollettino ADAPT",u:"https://www.bollettinoadapt.it/nuove-regole-per-ia-e-lavoro-prime-note-sul-decreto-legislativo-n-179-2026/"},{n:"Agenda Digitale",u:"https://www.agendadigitale.eu/industria-5-0/lai-puo-licenziare-le-nuove-regole-per-lavoratori-e-imprese/"}], note:"Fonte primaria da collegare: Gazzetta Ufficiale", corr:["b2"]},
+   {id:"b2", ore:190, cat:"regolazione", giu:["Italia"], tipo:"stampa", ver:false, crit:{giu:3,amb:2,urg:1,fon:1,nov:2}, impNote:"Nuovi reati presupposto per gli enti, ma solo per i casi indicati dalla norma.",
+    titolo:"Responsabilità degli enti: dal 30 settembre nuovi reati legati all’uso illecito dell’AI",
+    sint:"Il D.Lgs. 160/2026 introduce nel D.Lgs. 231/2001 l’articolo 25-vicies, con reati presupposto collegati all’uso di sistemi di AI.",
+    perche:"I rischi da AI entrano nel modello organizzativo e nel dialogo con l’organismo di vigilanza, ma non per ogni violazione dell’AI Act.",
+    az:null, fonti:[{n:"Fisco e Tasse",u:"https://www.fiscoetasse.com/new-rassegna-stampa/4501-intelligenza-artificiale-e-responsabilita-231-le-regole-dal-30-settembre.html"}], corr:["b1"]},
+   {id:"c1", ore:240, cat:"imprese", giu:["Internazionale"], tipo:"ric", ver:false, crit:{giu:0,amb:2,urg:0,fon:2,nov:2}, impNote:"Utile come contesto: nessun obbligo nuovo e campione ristretto.",
+    titolo:"Anthropic intervista 58 aziende: poche perdite di posti, ma meno assunzioni e ruoli riorganizzati",
+    sint:"Lo studio raccoglie esperienze di aziende che usano l’AI nel lavoro quotidiano e descrive un cambiamento più nei ruoli che nei numeri degli organici.",
+    perche:"Utile per valutare l’impatto sul personale, con il limite di un campione ristretto e di un autore che è anche fornitore.",
+    az:null, fonti:[{n:"Anthropic",u:"https://www.anthropic.com/research/working-with-ai"}], corr:[]},
+   {id:"c2", ore:260, cat:"etica", giu:["Internazionale"], tipo:"ric", ver:false, crit:{giu:0,amb:1,urg:0,fon:2,nov:2}, impNote:"Alimenta il dibattito sulla supervisione umana, senza effetti diretti sulle imprese.",
+    titolo:"Apollo Research: i laboratori di frontiera affidano agli agenti interni anche le decisioni della ricerca AI",
+    sint:"Il rapporto descrive il passaggio graduale dal codice alla revisione fino alle decisioni di ricerca, e le implicazioni per la supervisione umana.",
+    perche:"Alimenta il tema centrale dell’oversight: chi decide e chi risponde quando le decisioni passano agli agenti.",
+    az:null, fonti:[{n:"Apollo Research",u:"https://www.apolloresearch.ai/governance/handoff-at-frontier-ai-companies"}], corr:[]},
+   {id:"d1", ore:100, cat:"privacy", giu:["UE"], tipo:"uff", ver:false, esempio:true, crit:{giu:2,amb:2,urg:1,fon:3,nov:2}, impNote:"Modello: un parere di un’autorità ha peso alto per chi tratta dati con sistemi simili.",
+    titolo:"Scheda di esempio: parere di un’autorità di protezione dei dati su un sistema di AI generativa",
+    sint:"Modello di scheda: due frasi che dicono che cosa ha deciso l’autorità, su quale base giuridica e per quali trattamenti.",
+    perche:"Qui compare la conseguenza pratica per un titolare del trattamento o un DPO.",
+    az:{t:"Qui compare l’azione richiesta, se il testo la prevede", s:"data indicata dalla fonte"}, fonti:[], corr:[]},
+   {id:"d2", ore:150, cat:"giur", giu:["Italia"], tipo:"uff", ver:false, esempio:true, crit:{giu:2,amb:1,urg:0,fon:3,nov:2}, impNote:"Modello: una sentenza fissa un principio, ma vale per il caso deciso.",
+    titolo:"Scheda di esempio: sentenza su responsabilità per l’uso di strumenti AI in un contesto professionale",
+    sint:"Modello di scheda: organo giudicante, principio affermato e limiti della decisione, senza anticipare conclusioni che il testo non contiene.",
+    perche:"Qui compare l’effetto su prassi, contratti o polizze.", az:null, fonti:[], corr:[]},
+   {id:"d3", ore:310, cat:"sicurezza", giu:["UE","Internazionale"], tipo:"com", ver:false, esempio:true, crit:{giu:1,amb:2,urg:2,fon:1,nov:3}, impNote:"Modello: un incidente può far scattare obblighi di notifica, ma la fonte è un commento.",
+    titolo:"Scheda di esempio: incidente di sicurezza che coinvolge un modello o un fornitore di AI",
+    sint:"Modello di scheda: che cosa è successo, quali dati o servizi sono coinvolti, quali obblighi di notifica possono scattare.",
+    perche:"Qui compare il collegamento con NIS2, GDPR o clausole contrattuali con i fornitori.",
+    az:{t:"Qui compare l’eventuale obbligo di notifica", s:""}, fonti:[], corr:[]},
+   {id:"d4", ore:400, cat:"standard", giu:["Internazionale"], tipo:"uff", ver:false, esempio:true, crit:{giu:1,amb:2,urg:0,fon:3,nov:2}, impNote:"Modello: una norma tecnica è volontaria, ma orienta certificazioni e acquisti.",
+    titolo:"Scheda di esempio: pubblicazione o aggiornamento di una norma tecnica sull’AI",
+    sint:"Modello di scheda: ente, ambito della norma e rapporto con il quadro normativo, senza attribuirle effetti giuridici che non ha.",
+    perche:"Qui compare il valore pratico per certificazioni, audit e acquisti.", az:null, fonti:[], corr:[]},
+   {id:"d5", ore:55, cat:"lavoro", giu:["UE"], tipo:"stampa", ver:false, esempio:true, crit:{giu:0,amb:2,urg:0,fon:1,nov:3}, impNote:"Modello: un’inchiesta giornalistica segnala un rischio, ma non crea obblighi.",
+    titolo:"Scheda di esempio: inchiesta di una testata europea su un sistema di AI usato nelle assunzioni",
+    sint:"Modello di scheda: che cosa ha rilevato l’inchiesta, quali aziende o autorità cita e quali documenti ufficiali la sostengono.",
+    perche:"Qui compare il rischio reputazionale o regolatorio per chi usa strumenti simili.", az:null, fonti:[], corr:[]}
+  ];
+  var PENDING = [
+   {id:"p1", ore:1, cat:"etica", giu:["UE"], tipo:"stampa", ver:false, esempio:true, crit:{giu:1,amb:2,urg:0,fon:1,nov:3}, impNote:"Modello: una notizia appena arrivata dopo l’ultimo aggiornamento.",
+    titolo:"Scheda di esempio: nuova notizia arrivata dopo l’ultimo aggiornamento",
+    sint:"Modello di scheda che mostra come compare una notizia raccolta dopo il caricamento della pagina, con l’etichetta “Nuova”.",
+    perche:"Con “Aggiorna” non serve ricaricare la pagina per vedere le ultime schede.", az:null, fonti:[], corr:[]}
+  ];
+  var byId = {};
+  function prep(n){ n.t = Date.now() - n.ore*H; n.imp = livello(n.crit); byId[n.id] = n; }
+  NEWS.forEach(prep);
+
+  function st(k,v){ try{ if(v===undefined){ var r=localStorage.getItem(k); return r?JSON.parse(r):null; } if(v===null) localStorage.removeItem(k); else localStorage.setItem(k,JSON.stringify(v)); }catch(e){ return null; } }
+  var S = {cat:[],giu:[],tipo:[],per:"0",q:"",ver:false,sal:false,imp:0,ord:"data"};
+  var saved = st("oca-saved")||[]; var lastVisit = st("oca-visit"); var ricorda = !!st("oca-ric"); var nuove = !!st("oca-nuove");
+  var fresh = {}; var root = document.documentElement;
+  function $(id){ return document.getElementById(id); }
+  function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];}); }
+
+  function counts(){
+    var c={cat:{},giu:{},tipo:{}};
+    NEWS.forEach(function(n){ c.cat[n.cat]=(c.cat[n.cat]||0)+1; c.tipo[n.tipo]=(c.tipo[n.tipo]||0)+1; n.giu.forEach(function(g){ c.giu[g]=(c.giu[g]||0)+1; }); });
+    return c;
+  }
+  function buildSide(){
+    var C = counts();
+    $("fCat").innerHTML = Object.keys(CAT).map(function(k){ return '<li><button type="button" data-k="cat" data-v="'+k+'" aria-pressed="false"><span>'+CAT[k]+'</span><span class="n">'+(C.cat[k]||0)+'</span></button></li>'; }).join("");
+    $("fGiu").innerHTML = GIU.map(function(g){ return '<button type="button" class="chip" data-k="giu" data-v="'+g+'" aria-pressed="false">'+g+'<small>'+(C.giu[g]||0)+'</small></button>'; }).join("");
+    $("fTipo").innerHTML = Object.keys(TIPO).map(function(k){ return '<button type="button" class="chip" data-k="tipo" data-v="'+k+'" aria-pressed="false">'+TIPO[k]+'<small>'+(C.tipo[k]||0)+'</small></button>'; }).join("");
+    $("fImp").innerHTML = [[0,"Tutti"],[3,"3 o più"],[4,"4 o più"],[5,"Critico"]].map(function(p){ return '<button type="button" class="chip" data-imp="'+p[0]+'" aria-pressed="false">'+p[1]+'</button>'; }).join("");
+  }
+  buildSide();
+
+  var fmtD = new Intl.DateTimeFormat("it-IT",{day:"numeric",month:"short"});
+  var fmtL = new Intl.DateTimeFormat("it-IT",{weekday:"long",day:"numeric",month:"long"});
+  var fmtH = new Intl.DateTimeFormat("it-IT",{hour:"2-digit",minute:"2-digit"});
+  function dayKey(t){ var d=new Date(t); return d.getFullYear()+"-"+d.getMonth()+"-"+d.getDate(); }
+
+  function match(n){
+    if(S.cat.length && S.cat.indexOf(n.cat)<0) return false;
+    if(S.tipo.length && S.tipo.indexOf(n.tipo)<0) return false;
+    if(S.giu.length && !n.giu.some(function(g){return S.giu.indexOf(g)>=0;})) return false;
+    if(S.imp && n.imp < S.imp) return false;
+    if(S.per!=="0" && n.ore > parseInt(S.per,10)*24) return false;
+    if(S.ver && !n.ver) return false;
+    if(S.sal && saved.indexOf(n.id)<0) return false;
+    if(S.q){ var hay=(n.titolo+" "+n.sint+" "+n.perche+" "+n.fonti.map(function(f){return f.n;}).join(" ")).toLowerCase(); if(hay.indexOf(S.q.toLowerCase())<0) return false; }
+    return true;
+  }
+  var TIPTXT = "Stima automatica, da 1 a 5, di quanto conta per chi lavora in compliance. Non è un parere legale.";
+  $("tipSideTxt").textContent = TIPTXT;
+  function meter(n){
+    var b=""; for(var i=1;i<=5;i++) b+='<i'+(i<=n.imp?' class="on"':'')+'></i>';
+    return '<span class="impwrap l'+n.imp+'"><button type="button" class="imp" data-tip aria-describedby="tip-'+n.id+'" aria-label="Impatto '+IMPLAB[n.imp].toLowerCase()+', '+n.imp+' su 5"><span class="lab">Impatto</span><span class="bars" aria-hidden="true">'+b+'</span>'+IMPLAB[n.imp]+'</button><span class="tip" role="tooltip" id="tip-'+n.id+'"><b>Impatto '+n.imp+' su 5: '+IMPLAB[n.imp].toLowerCase()+'</b>'+TIPTXT+'</span></span>';
+  }
+  function impBox(n){
+    var h='<div class="impbox l'+n.imp+'" id="ib-'+n.id+'" hidden><p><b>Impatto '+n.imp+' su 5, '+IMPLAB[n.imp].toLowerCase()+'.</b> '+esc(n.impNote)+'</p><dl class="crit">';
+    CRIT.forEach(function(k){ var v=n.crit[k[0]], s=""; for(var i=1;i<=3;i++) s+='<i'+(i<=v?' class="on"':'')+'></i>'; h+='<dt>'+k[1]+'</dt><dd><span class="seg4" aria-hidden="true">'+s+'</span></dd><dd class="v">'+v+' su 3, '+CRITDESC[v]+' (peso '+Math.round(k[2]*100)+'%)</dd>'; });
+    return h+'</dl></div>';
+  }
+  function card(n, hl){
+    var isNew = fresh[n.id] || (nuove && lastVisit && n.t > lastVisit);
+    var h = '<article class="card'+(hl?' hl':'')+'" id="n-'+n.id+'">';
+    h += '<div class="meta"><span>'+fmtD.format(n.t)+'</span><span class="tag">'+CAT[n.cat]+'</span>';
+    n.giu.forEach(function(g){ h+='<span class="tag" title="Giurisdizione">'+g+'</span>'; });
+    h += '<span class="tag'+(n.tipo==="uff"?' src-uff':'')+'">'+TIPO[n.tipo]+'</span>';
+    if(isNew) h += '<span class="tag new">Nuova</span>';
+    h += meter(n)+'</div>';
+    h += '<h3>'+(n.fonti.length?'<a href="'+esc(n.fonti[0].u)+'" target="_blank" rel="noopener">'+esc(n.titolo)+'</a>':esc(n.titolo))+'</h3>';
+    h += '<p>'+esc(n.sint)+'</p>';
+    h += '<div class="why"><b>Perché conta</b>'+esc(n.perche)+'</div>';
+    if(n.az) h += '<div class="todo"><b>Da fare.</b> '+esc(n.az.t)+(n.az.s?'. <b>Scadenza di riferimento:</b> '+esc(n.az.s):'')+'</div>';
+    h += '<div class="foot">';
+    if(n.ver) h += '<span class="ver">Verificata sulla fonte</span>'; else h += '<span class="ai">Sintesi generata con AI, non ancora verificata</span>';
+    if(n.fonti.length){ h += '<span>Fonti: '+n.fonti.map(function(f){return '<a href="'+esc(f.u)+'" target="_blank" rel="noopener">'+esc(f.n)+'</a>';}).join(", ")+'</span>'; } else { h += '<span class="ai">Link alla fonte primaria: qui</span>'; }
+    if(n.note) h += '<span class="ai">'+esc(n.note)+'</span>';
+    h += '<button type="button" class="linkbtn" data-imp-open="'+n.id+'" aria-expanded="false">Perché questo impatto</button>';
+    h += '<button type="button" class="linkbtn" data-save="'+n.id+'" aria-pressed="'+(saved.indexOf(n.id)>=0)+'">'+(saved.indexOf(n.id)>=0?'Salvata':'Salva')+'</button>';
+    if(n.corr.length) h += '<button type="button" class="linkbtn" data-rel="'+n.id+'" aria-expanded="false">'+n.corr.length+(n.corr.length===1?' notizia correlata':' notizie correlate')+'</button>';
+    h += '</div>'+impBox(n);
+    if(n.corr.length){ h += '<div class="related" id="rel-'+n.id+'" hidden><b>Correlate</b><ul>'+n.corr.map(function(id){ var m=byId[id]; return m?'<li><a href="#n-'+m.id+'">'+esc(m.titolo)+'</a> ('+fmtD.format(m.t)+')</li>':''; }).join("")+'</ul></div>'; }
+    return h+'</article>';
+  }
+  function render(){
+    var list = NEWS.filter(match);
+    list.sort(S.ord==="impatto" ? function(a,b){return b.imp-a.imp || b.t-a.t;} : function(a,b){return b.t-a.t;});
+    var urg = list.filter(function(n){return n.brk && n.ore<=48;});
+    $("urgent").innerHTML = urg.length ? '<h2>Da non perdere nelle ultime 48 ore</h2>'+urg.map(function(n){return card(n,true);}).join("") : "";
+    var rest = list.filter(function(n){return urg.indexOf(n)<0;});
+    var html="", cur="";
+    rest.forEach(function(n){ if(S.ord!=="impatto"){ var k=dayKey(n.t); if(k!==cur){ cur=k; html+='<h2 class="day">'+fmtL.format(n.t)+'</h2>'; } } html+=card(n,false); });
+    if(!list.length) html='<div class="empty"><b>Nessuna notizia con questi filtri</b>Prova ad allargare il periodo, abbassare l’impatto minimo o togliere un filtro.</div>';
+    $("feed").innerHTML = html;
+    $("count").textContent = "Mostrate "+list.length+" notizie su "+NEWS.length;
+    $("nSal").textContent = saved.length;
+    document.querySelectorAll("[data-k]").forEach(function(b){ b.setAttribute("aria-pressed", S[b.dataset.k].indexOf(b.dataset.v)>=0); });
+    document.querySelectorAll("[data-imp]").forEach(function(b){ b.setAttribute("aria-pressed", String(parseInt(b.dataset.imp,10)===S.imp)); });
+    if(ricorda) st("oca-filt", S);
+  }
+  document.addEventListener("click",function(e){
+    var b=e.target.closest("button"); if(!b) return;
+    if(b.dataset.k){ var arr=S[b.dataset.k], i=arr.indexOf(b.dataset.v); if(i<0) arr.push(b.dataset.v); else arr.splice(i,1); render(); }
+    else if(b.dataset.imp!==undefined){ S.imp=parseInt(b.dataset.imp,10); render(); }
+    else if(b.dataset.save){ var id=b.dataset.save, j=saved.indexOf(id); if(j<0) saved.push(id); else saved.splice(j,1); st("oca-saved",saved); render(); }
+    else if(b.dataset.rel){ var el=$("rel-"+b.dataset.rel); el.hidden=!el.hidden; b.setAttribute("aria-expanded", String(!el.hidden)); }
+    else if(b.dataset.impOpen){ var bx=$("ib-"+b.dataset.impOpen); bx.hidden=!bx.hidden; b.setAttribute("aria-expanded", String(!bx.hidden)); }
+  });
+  document.addEventListener("click",function(e){
+    var t=e.target.closest("[data-tip]");
+    document.querySelectorAll(".impwrap.show,.tipwrap.show").forEach(function(w){ if(!t || !w.contains(t)) w.classList.remove("show"); });
+    if(t){ var w=t.closest(".impwrap,.tipwrap"); if(w) w.classList.toggle("show"); }
+  });
+  document.addEventListener("keydown",function(e){
+    if(e.key==="Escape"){ document.querySelectorAll(".impwrap.show,.tipwrap.show").forEach(function(w){ w.classList.remove("show"); }); var a=document.activeElement; if(a && a.hasAttribute && a.hasAttribute("data-tip")) a.blur(); }
+  });
+  $("q").addEventListener("input",function(){ S.q=this.value.trim(); render(); });
+  $("per").addEventListener("change",function(){ S.per=this.value; render(); });
+  $("ord").addEventListener("change",function(){ S.ord=this.value; render(); });
+  $("oVer").addEventListener("change",function(){ S.ver=this.checked; render(); });
+  $("oSal").addEventListener("change",function(){ S.sal=this.checked; render(); });
+  $("oRicorda").addEventListener("change",function(){ ricorda=this.checked; if(ricorda){ st("oca-ric",true); st("oca-filt",S); } else { st("oca-ric",null); st("oca-filt",null); } });
+  $("oNuove").addEventListener("change",function(){ nuove=this.checked; if(nuove){ st("oca-nuove",true); } else { st("oca-nuove",null); st("oca-visit",null); lastVisit=null; } render(); });
+  $("bReset").addEventListener("click",function(){ S={cat:[],giu:[],tipo:[],per:"0",q:"",ver:false,sal:false,imp:0,ord:"data"}; $("q").value=""; $("per").value="0"; $("ord").value="data"; $("oVer").checked=false; $("oSal").checked=false; render(); });
+  $("bHow").addEventListener("click",function(){ var o=$("how").classList.toggle("open"); this.setAttribute("aria-expanded",String(o)); });
+  $("bFilt").addEventListener("click",function(){ var o=$("fbody").classList.toggle("open"); this.setAttribute("aria-expanded",String(o)); });
+
+  function stamp(){ $("upd").textContent = "Dati aggiornati alle "+fmtH.format(new Date()); }
+  $("bUpd").addEventListener("click",function(){
+    var b=this; b.disabled=true; b.setAttribute("aria-busy","true"); b.textContent="Aggiornamento in corso"; $("toast").textContent="";
+    // in produzione: fetch("data/latest.json", {cache:"no-cache"}) e confronto degli id
+    setTimeout(function(){
+      var msg;
+      if(PENDING.length){ var n=PENDING.shift(); prep(n); fresh[n.id]=true; NEWS.push(n); buildSide(); msg="1 nuova notizia."; }
+      else { msg="Nessuna novità dall’ultimo aggiornamento."; }
+      stamp(); render(); $("toast").textContent=msg;
+      b.disabled=false; b.removeAttribute("aria-busy"); b.textContent="Aggiorna";
+    }, 800);
+  });
+
+  function setTheme(t){ if(t){ root.setAttribute("data-theme",t); } $("bTheme").setAttribute("aria-pressed", String(t==="dark")); }
+  var th = st("oca-theme"); if(th){ setTheme(th); } else if(window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches){ $("bTheme").setAttribute("aria-pressed","true"); }
+  $("bTheme").addEventListener("click",function(){ var dark = this.getAttribute("aria-pressed")!=="true"; setTheme(dark?"dark":"light"); st("oca-theme",dark?"dark":"light"); });
+
+  if(ricorda){ var f=st("oca-filt"); if(f){ S=f; if(S.imp===undefined) S.imp=0; if(!S.ord) S.ord="data"; $("q").value=S.q||""; $("per").value=S.per||"0"; $("ord").value=S.ord; $("oVer").checked=!!S.ver; $("oSal").checked=!!S.sal; } }
+  $("oRicorda").checked=ricorda; $("oNuove").checked=nuove;
+  stamp(); render();
+  if(nuove){ st("oca-visit", Date.now()); }
+})();
+</script>
+</body>
+</html>
