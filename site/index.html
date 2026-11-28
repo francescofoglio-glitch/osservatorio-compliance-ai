@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Osservatorio Compliance AI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="demo" id="demo" role="note" hidden><strong>Dati di prova.</strong> Le schede sono esempi per provare il sito: non usarle come fonte.</div>
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1>Osservatorio Compliance AI</h1>
+      <p class="sub">Le novità su governance, privacy, giurisprudenza, lavoro e impatto sulle imprese, selezionate per chi si occupa di compliance ogni giorno.</p>
+    </div>
+    <div class="tools">
+      <button class="btn primary" id="bUpd" type="button">Aggiorna</button>
+      <button class="btn" id="bHow" aria-expanded="false" aria-controls="how">Come funziona</button>
+      <button class="btn" id="bTheme" aria-pressed="false">Modo scuro</button>
+    </div>
+  </header>
+
+  <section class="how" id="how" aria-label="Come funziona">
+    <h2>Come funziona</h2>
+    <p>Ogni giorno vengono raccolte in automatico le pubblicazioni di istituzioni europee e nazionali, autorità, organismi di normazione, testate giornalistiche e riviste specializzate. Un modello di AI le classifica e ne scrive una sintesi in poche righe, con un campo “Perché conta” e, quando esiste, una scadenza o un’azione.</p>
+    <p><b>Impatto.</b> È una stima automatica, da 1 a 5, di quanto una notizia conta per chi lavora in compliance. Il modello valuta cinque criteri (effetto giuridico, soggetti coinvolti, urgenza o scadenze, autorevolezza della fonte, novità) e il livello finale si calcola con pesi fissi. Serve a decidere che cosa leggere per prima, non è un parere legale. Apri “Perché questo impatto” in ogni scheda per vedere i cinque punteggi.</p>
+    <p>Le schede contrassegnate come <b>Verificata</b> sono state lette dall’autore rispetto alla fonte. Le altre sono sintesi automatiche: prima di usarle in un parere o in una decisione, consulta sempre la fonte primaria linkata.</p>
+    <p>Il pulsante <b>Aggiorna</b> ricarica i dati più recenti senza ricaricare la pagina. Le tue preferenze restano solo in questo browser e non vengono inviate a nessuno.</p>
+  </section>
+
+  <div class="layout">
+    <aside class="filters" aria-label="Filtri">
+      <button class="btn ftoggle" id="bFilt" aria-expanded="false" aria-controls="fbody">Filtri</button>
+      <div class="fbody" id="fbody">
+        <div class="side-card"><label for="q" class="sr">Cerca</label><input type="search" id="q" placeholder="Cerca per parola, norma o fonte"></div>
+        <section class="side-card" aria-labelledby="tCat"><h2 id="tCat">Categoria</h2><ul class="catlist" id="fCat"></ul></section>
+        <section class="side-card" aria-labelledby="tImp"><h2 id="tImp">Impatto<span class="tipwrap"><button type="button" class="info" data-tip aria-label="Che cos’è l’impatto" aria-describedby="tipSide">i</button><span class="tip" role="tooltip" id="tipSide"><b>Che cos’è l’impatto</b><span id="tipSideTxt"></span></span></span></h2>
+          <span class="lbl" id="lImp">Impatto minimo</span>
+          <div class="seg" role="group" aria-labelledby="lImp" id="fImp"></div>
+          <label for="ord" class="lbl" style="margin-top:12px">Ordina per</label>
+          <select id="ord"><option value="data">Più recenti</option><option value="impatto">Impatto più alto</option></select>
+        </section>
+        <section class="side-card"><fieldset><legend>Giurisdizione</legend><div class="chips" id="fGiu"></div></fieldset></section>
+        <section class="side-card"><fieldset><legend>Tipo di fonte</legend><div class="chips" id="fTipo"></div></fieldset></section>
+        <section class="side-card"><label for="per" class="lbl">Periodo</label>
+          <select id="per"><option value="7">Ultimi 7 giorni</option><option value="30">Ultimi 30 giorni</option><option value="0" selected>Sempre</option></select></section>
+        <section class="side-card">
+          <label class="check"><input type="checkbox" id="oVer"><span>Solo schede verificate</span></label>
+          <label class="check"><input type="checkbox" id="oSal"><span>Solo le mie salvate <b id="nSal">0</b></span></label>
+          <label class="check"><input type="checkbox" id="oRicorda"><span>Ricorda i miei filtri<span class="h">Salvati solo in questo browser. Togliendo la spunta si cancellano.</span></span></label>
+          <label class="check"><input type="checkbox" id="oNuove"><span>Segnala le novità dalla mia ultima visita<span class="h">Salvo solo l’ora dell’ultima visita, in questo browser.</span></span></label>
+          <button class="btn" id="bReset" type="button" style="margin-top:6px">Azzera i filtri</button>
+        </section>
+      </div>
+    </aside>
+
+    <main id="main">
+      <div class="status"><span id="count"></span><span id="upd"></span></div>
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
+      <section class="urgent" id="urgent" aria-label="Da non perdere nelle ultime 48 ore"></section>
+      <div id="feed"></div>
+      <div class="more" id="more" hidden><button class="btn" id="bMore" type="button">Mostra altre notizie</button></div>
+    </main>
+  </div>
+
+  <footer class="legal">
+    Informazione di orientamento, non consulenza legale. Le sintesi e gli impatti sono generati con AI e rivisti a campione: la fonte primaria resta l’unico riferimento affidabile. Per segnalare un errore o chiedere una correzione, scrivi all’indirizzo indicato nella pagina di contatto del sito.
+  </footer>
+</div>
+<noscript><p style="padding:20px;text-align:center">Per vedere le notizie serve JavaScript. Non usiamo cookie né strumenti di tracciamento.</p></noscript>
+<script src="app.js"></script>
+</body>
+</html>

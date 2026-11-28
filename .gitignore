@@ -44,3 +44,4 @@ build/
 
 # Claude Code (impostazioni locali)
 .claude/settings.local.json
+.claude/launch.json
