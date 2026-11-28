@@ -37,7 +37,7 @@ def scrivi(cartella, risultato, ora_iso, prova=False):
     )
 
     per_mese = {}
-    for n in risultato["notizie"]:
+    for n in risultato.get("archivio", risultato["notizie"]):
         per_mese.setdefault(n["pubblicata"][:7], {"notizie": [], "scartate": []})["notizie"].append(n)
     mese_corrente = ora_iso[:7]
     per_mese.setdefault(mese_corrente, {"notizie": [], "scartate": []})["scartate"] = risultato["scartate"]
@@ -46,8 +46,8 @@ def scrivi(cartella, risultato, ora_iso, prova=False):
         percorso = cartella / "news" / f"{mese}.json"
         notizie = {n["id"]: n for n in contenuto["notizie"]}
         scartate = {s["id"]: s for s in contenuto["scartate"]}
-        if not prova and percorso.exists():  # in esecuzione reale si unisce all'archivio esistente
-            esistente = json.loads(percorso.read_text(encoding="utf-8"))
+        esistente = json.loads(percorso.read_text(encoding="utf-8")) if percorso.exists() else {}
+        if not prova and esistente and not esistente.get("prova"):  # in esecuzione reale si unisce all'archivio; i dati di prova no
             notizie = {**{n["id"]: n for n in esistente.get("notizie", [])}, **notizie}
             scartate = {**{s["id"]: s for s in esistente.get("scartate", [])}, **scartate}
         _scrivi_json(

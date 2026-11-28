@@ -4,14 +4,21 @@ In fase 1 esiste solo `ModelloProva`, che non chiama nessun servizio: legge
 risposte simulate da tests/fixtures/risposte_modello.json. La fase 2 aggiunge
 l'implementazione con le API Anthropic, con la stessa interfaccia:
 
-    prefiltro(voce)  -> {"pertinente": bool, "categoria": str | None}
-    classifica(voce) -> dict con i campi descritti in notizie.costruisci_notizia
+    prefiltro_lotto(voci)           -> lista di {"pertinente": bool, "categoria": str | None}
+    classifica(voce, errori=None)   -> dict con i campi descritti in notizie.costruisci_notizia
+
+Le due implementazioni sollevano ErroreModello se la risposta non è utilizzabile
+e costi.BudgetEsaurito se la chiamata supererebbe il tetto di spesa.
 """
 
 import json
 from pathlib import Path
 
 from .deduplica import url_canonico
+
+
+class ErroreModello(Exception):
+    """Risposta del modello non utilizzabile (rifiuto, troncata, non conforme)."""
 
 
 class ModelloProva:
@@ -31,6 +38,9 @@ class ModelloProva:
             return {"pertinente": False, "categoria": None}
         return {"pertinente": True, "categoria": r.get("categoria")}
 
-    def classifica(self, voce):
+    def prefiltro_lotto(self, voci):
+        return [self.prefiltro(v) for v in voci]
+
+    def classifica(self, voce, errori=None):
         r = self._risposta(voce)
         return dict(r) if r else None

@@ -7,11 +7,21 @@ budget:
   margine_picchi: 0.10         # quota del tetto tenuta di riserva
   stima_prima_della_chiamata: true
 
+modelli:
+  prefiltro: "claude-haiku-5-5"   # prefiltro, più notizie per chiamata
+  sintesi: "claude-sonnet-5-5"    # sintesi e punteggi di impatto
+  effort_prefiltro: "low"
+  effort_sintesi: "low"
+  lotto_prefiltro: 10
+  max_token_prefiltro: 700
+  max_token_sintesi: 2500
+
 raccolta:
   user_agent: "OsservatorioComplianceAI/0.1 (bot di lettura feed pubblici; contatto: info@francescofoglio.com)"
   timeout_secondi: 20
   pausa_tra_richieste_secondi: 2
   max_voci_per_fonte: 50
+  giorni_max: 30               # si ignorano le voci più vecchie
 
 pulizia:
   lunghezza_max_testo: 4000

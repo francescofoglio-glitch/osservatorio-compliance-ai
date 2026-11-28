@@ -2,6 +2,6 @@
 <!-- DATI DI PROVA: contenuti inventati per i test, non sono notizie reali. -->
 <rss version="2.0"><channel>
 <title>Agenda Digitale (prova)</title>
-<item><title>AI Act, gli orientamenti sull'alto rischio: cosa cambia per le imprese</title><link>https://example.org/agenda/ai-act-alto-rischio</link><pubDate>Fri, 27 Nov 2026 13:00:00 +0000</pubDate><description><![CDATA[<p>Commento sugli orientamenti della Commissione.</p>]]></description></item>
+<item><title>AI Act, gli orientamenti sull'alto rischio: cosa cambia per le imprese</title><link>https://example.org/agenda/ai-act-alto-rischio</link><pubDate>Fri, 27 Nov 2026 13:00:00 +0000</pubDate><description><![CDATA[<p>Commento sugli <a href="https://example.org/presscorner/guidance-high-risk">orientamenti della Commissione</a>.</p>]]></description></item>
 <item><title>Una nota di colore sul mondo dell'AI</title><link>https://example.org/agenda/nota-colore</link><pubDate>Fri, 27 Nov 2026 14:00:00 +0000</pubDate><description><![CDATA[<p>Poco rilevante.</p>]]></description></item>
 </channel></rss>

@@ -5,6 +5,8 @@ regole su azione e confidenza e il blocco delle notizie delicate sono
 applicati qui, nel codice.
 """
 
+from urllib.parse import urlsplit
+
 from . import impatto, schema
 from .pulizia import valida_url
 
@@ -15,8 +17,15 @@ def costruisci_notizia(voce, risposta):
     """Restituisce (notizia, errori). `notizia` è None se la risposta non è valida."""
     fonti = [{"nome": voce["fonte_nome"], "url": voce["url"]}]
     primaria = risposta.get("fonte_primaria")
-    if primaria and valida_url(primaria.get("url", "")):
-        fonti.append({"nome": primaria["nome"], "url": valida_url(primaria["url"])})
+    url_primaria = valida_url(primaria.get("url", "")) if primaria else None
+    # La fonte primaria deve essere un link presente nel testo raccolto: mai un URL inventato.
+    if url_primaria and "collegamenti" in voce and url_primaria not in voce["collegamenti"]:
+        url_primaria = None
+    if url_primaria and url_primaria != voce["url"]:
+        nome = primaria.get("nome") or urlsplit(url_primaria).hostname
+        fonti.append({"nome": nome, "url": url_primaria})
+    else:
+        primaria = None
 
     try:
         calcolo = impatto.calcola(
@@ -55,8 +64,17 @@ def costruisci_notizia(voce, risposta):
     if azione and confidenza != "bassa":
         notizia["azione"] = {"testo": azione["testo"], "scadenza": azione.get("scadenza", "")}
 
-    # Sezione 11, punto 4: notizie delicate nascoste finché l'autore non le verifica.
-    if risposta.get("da_verificare_prima") or calcolo["livello"] == 5:
+    # Sezione 11, punto 4: notizie delicate nascoste finché l'autore non le verifica:
+    # sentenze, provvedimenti sanzionatori, norme appena pubblicate, impatto Critico,
+    # stampa o commento che attribuiscono un obbligo di legge.
+    delicata = (
+        risposta.get("delicata")
+        or risposta.get("da_verificare_prima")
+        or notizia["categoria"] == "giurisprudenza"
+        or calcolo["livello"] == 5
+        or (voce["tipo"] in impatto.TIPI_SENZA_FONTE_PRIMARIA and risposta.get("attribuisce_obbligo"))
+    )
+    if delicata:
         notizia["da_verificare_prima"] = True
         notizia["stato"] = "nascosta"
 

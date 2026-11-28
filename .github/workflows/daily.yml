@@ -1,0 +1,99 @@
+name: Pipeline giornaliera
+
+# Ogni giorno raccoglie, classifica e pubblica. Si può lanciare a mano
+# (workflow_dispatch) e riparte quando l'autore modifica data/overrides.yaml.
+on:
+  schedule:
+    - cron: "17 5 * * *"   # 05:17 UTC, ogni giorno
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["data/overrides.yaml"]
+
+concurrency:
+  group: pipeline
+  cancel-in-progress: false
+
+jobs:
+  pipeline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Installa le dipendenze
+        run: pip install -r requirements.txt
+
+      - name: Test
+        run: python -m pytest -q
+
+      - name: Pipeline (raccolta, modelli, tetto di spesa)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python -m pipeline
+
+      - name: Controlli (schema e trattini lunghi)
+        run: python -m pipeline.controlli
+
+      - name: Build del sito
+        run: python -m pipeline.build
+
+      - name: Salva i dati nel repository
+        run: |
+          git config user.name "osservatorio-bot"
+          git config user.email "osservatorio-bot@users.noreply.github.com"
+          git add data site/data
+          if git diff --cached --quiet; then
+            echo "Nessun cambiamento nei dati."
+          else
+            git commit -m "Aggiorna i dati del $(date -u +%Y-%m-%d)"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  pubblica:
+    needs: pipeline
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+
+  segnala-errore:
+    needs: [pipeline, pubblica]
+    if: ${{ always() && (needs.pipeline.result == 'failure' || needs.pubblica.result == 'failure') }}
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const esecuzione = `${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`;
+            const corpo = `La pipeline giornaliera non è andata a buon fine. Dettagli: ${esecuzione}`;
+            const { data: aperte } = await github.rest.issues.listForRepo({
+              ...context.repo, state: 'open', labels: 'pipeline',
+            });
+            if (aperte.length > 0) {
+              await github.rest.issues.createComment({ ...context.repo, issue_number: aperte[0].number, body: corpo });
+            } else {
+              await github.rest.issues.create({
+                ...context.repo, title: 'La pipeline giornaliera è fallita', body: corpo, labels: ['pipeline'],
+              });
+            }

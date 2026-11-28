@@ -86,7 +86,8 @@ def test_esecuzione_ripetuta_da_lo_stesso_risultato(tmp_path, senza_rete):
     assert (a / "latest.json").read_text(encoding="utf-8") == (b / "latest.json").read_text(encoding="utf-8")
 
 
-def test_modalita_reale_non_disponibile(capsys):
+def test_modalita_reale_senza_chiave(capsys, monkeypatch):
+    monkeypatch.delenv("ANTHROPIC_API_KEY", raising=False)
     assert principale(["--ora", ORA]) == 2
 
 

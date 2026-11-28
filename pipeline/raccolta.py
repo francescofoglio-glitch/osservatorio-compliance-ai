@@ -17,6 +17,8 @@ from urllib.parse import urlsplit
 import feedparser
 import yaml
 
+from html.parser import HTMLParser
+
 from .pulizia import pulisci_testo, pulisci_titolo, valida_url
 
 DIMENSIONE_MAX_RISPOSTA = 5 * 1024 * 1024
@@ -73,6 +75,37 @@ def robots_consente(url, user_agent, scarica_fn):
     return parser.can_fetch(user_agent, url)
 
 
+class _Collegamenti(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.url = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "a":
+            href = dict(attrs).get("href")
+            if href:
+                self.url.append(href)
+
+
+def collegamenti(html_grezzo, url_voce, massimo=8):
+    """URL validi presenti nel testo del feed, diversi da quello della voce.
+
+    Servono a collegare una notizia di stampa o di commento al documento
+    ufficiale: il modello può scegliere solo tra questi, mai inventare un link.
+    """
+    parser = _Collegamenti()
+    try:
+        parser.feed(str(html_grezzo or ""))
+    except Exception:
+        return []
+    visti = []
+    for u in parser.url:
+        valido = valida_url(u)
+        if valido and valido != url_voce and valido not in visti:
+            visti.append(valido)
+    return visti[:massimo]
+
+
 def _data_iso(voce):
     t = voce.get("published_parsed") or voce.get("updated_parsed")
     if not t:
@@ -102,6 +135,7 @@ def voci_da_feed(contenuto, fonte, ora_iso, max_voci=50):
                 "pubblicata": _data_iso(v) or ora_iso,
                 "raccolta": ora_iso,
                 "testo": testo,
+                "collegamenti": collegamenti(v.get("summary", "") or v.get("description", ""), url),
             }
         )
     return voci
