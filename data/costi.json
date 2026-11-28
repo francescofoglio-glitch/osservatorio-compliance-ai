@@ -1,0 +1,7 @@
+{
+  "versione": 1,
+  "valuta": "EUR",
+  "budget_mensile": 10.0,
+  "tetto_giornaliero": 0.33,
+  "consumo": []
+}

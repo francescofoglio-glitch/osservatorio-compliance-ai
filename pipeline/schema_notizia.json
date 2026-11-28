@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "notizia.schema.json",
+  "title": "Notizia dell'Osservatorio Compliance AI",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id", "pubblicata", "raccolta", "titolo", "sintesi", "perche_conta",
+    "categoria", "giurisdizioni", "tipo", "fonti", "impatto", "confidenza",
+    "correlate", "stato", "evidenza"
+  ],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[0-9a-f]{16,64}$" },
+    "pubblicata": { "type": "string", "format": "date-time" },
+    "raccolta": { "type": "string", "format": "date-time" },
+    "titolo": { "type": "string", "minLength": 1, "maxLength": 110 },
+    "sintesi": { "type": "string", "minLength": 1, "maxLength": 320 },
+    "perche_conta": { "type": "string", "minLength": 1, "maxLength": 220 },
+    "azione": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["testo"],
+      "properties": {
+        "testo": { "type": "string", "minLength": 1, "maxLength": 300 },
+        "scadenza": { "type": "string", "maxLength": 120 }
+      }
+    },
+    "categoria": {
+      "enum": ["regolazione", "privacy", "giurisprudenza", "lavoro", "etica", "sicurezza", "imprese", "standard"]
+    },
+    "giurisdizioni": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "enum": ["UE", "Italia", "USA", "Regno Unito", "Internazionale"] }
+    },
+    "tipo": { "enum": ["ufficiale", "ricerca", "commento", "stampa"] },
+    "fonti": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["nome", "url"],
+        "properties": {
+          "nome": { "type": "string", "minLength": 1, "maxLength": 120 },
+          "url": { "type": "string", "pattern": "^https?://", "maxLength": 2048 }
+        }
+      }
+    },
+    "impatto": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["criteri", "livello", "nota"],
+      "properties": {
+        "criteri": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["giuridico", "soggetti", "urgenza", "fonte", "novita"],
+          "properties": {
+            "giuridico": { "type": "integer", "minimum": 0, "maximum": 3 },
+            "soggetti": { "type": "integer", "minimum": 0, "maximum": 3 },
+            "urgenza": { "type": "integer", "minimum": 0, "maximum": 3 },
+            "fonte": { "type": "integer", "minimum": 0, "maximum": 3 },
+            "novita": { "type": "integer", "minimum": 0, "maximum": 3 }
+          }
+        },
+        "livello": { "type": "integer", "minimum": 1, "maximum": 5 },
+        "nota": { "type": "string", "minLength": 1, "maxLength": 160 }
+      }
+    },
+    "confidenza": { "enum": ["alta", "media", "bassa"] },
+    "correlate": { "type": "array", "items": { "type": "string" } },
+    "stato": { "enum": ["automatica", "verificata", "nascosta"] },
+    "evidenza": { "type": "boolean" },
+    "nota": { "type": "string", "maxLength": 500 },
+    "da_verificare_prima": { "type": "boolean" }
+  }
+}

@@ -1,0 +1,16 @@
+# Override manuali (CLAUDE.md, sezione 6). La pipeline li applica a ogni
+# esecuzione e non li sovrascrive mai. Modificabile dall'interfaccia web di GitHub.
+#
+# Per ogni id di notizia si possono impostare:
+#   stato: verificata | nascosta
+#   evidenza: true            # sezione "Da non perdere nelle ultime 48 ore"
+#   nota: "testo"
+#   titolo / sintesi / perche_conta / azione / correlate: correzioni
+#   correzione: { data: "AAAA-MM-GG", motivo: "..." }   # compare nella pagina "Correzioni"
+#
+# Esempio:
+#   3f2a9c1d5e7b8a60:
+#     stato: verificata
+#     evidenza: true
+versione: 1
+notizie: {}

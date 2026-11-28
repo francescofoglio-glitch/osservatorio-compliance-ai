@@ -1,0 +1,25 @@
+# Configurazione della pipeline (CLAUDE.md, sezioni 4 e 11).
+versione: 1
+
+budget:
+  mensile_eur: 10.0            # credito prepagato, senza ricarica automatica
+  tetto_giornaliero_eur: 0.33  # circa un trentesimo del mese, configurabile
+  margine_picchi: 0.10         # quota del tetto tenuta di riserva
+  stima_prima_della_chiamata: true
+
+fonti:
+  priorita_attive: [1]         # all'inizio solo le fonti di priorità 1
+
+raccolta:
+  # Da completare con l'indirizzo pubblico del progetto quando l'autore lo conferma.
+  user_agent: "OsservatorioComplianceAI/0.1 (bot di lettura feed pubblici)"
+  timeout_secondi: 20
+  pausa_tra_richieste_secondi: 2
+  max_voci_per_fonte: 50
+
+pulizia:
+  lunghezza_max_testo: 4000
+  lunghezza_max_titolo: 300
+
+contatti:
+  correzioni: "info@francescofoglio.com"
