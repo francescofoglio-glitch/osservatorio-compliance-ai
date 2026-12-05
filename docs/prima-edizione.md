@@ -89,3 +89,41 @@ Il regime transitorio dell’AI Act fissa al 2 dicembre 2026 il termine per adeg
 Sintesi generata con AI, non ancora verificata.
 
 [Regolamento (UE) 2026/1744, modifica dell’articolo 111](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R1744) · [Calendario di dicembre della Commissione europea](https://ec.europa.eu/commission/presscorner/api/files/attachment/883233/Entry%20into%20force%20or%20application%20of%20EU%20legislation%20-%20Key%20milestones%20%281%20-%2031%20December%29%20.pdf)
+
+## AI Act, consultazione sul modello per valutare l’impatto sui diritti fondamentali
+
+16 novembre 2026 | Regolazione | UE | Fonte ufficiale
+
+La Commissione europea ha aperto una consultazione sulla bozza di questionario per la valutazione d’impatto sui diritti fondamentali (FRIA). Il modello riguarda chi utilizza sistemi IA ad alto rischio nei casi previsti dall’articolo 27 dell’AI Act.
+
+**Perché conta.** Chi prepara una FRIA può esaminare le domande proposte dall’AI Office e confrontarle con le informazioni già disponibili sul proprio sistema e con quelle del fornitore.
+
+**Termine indicato dalla fonte.** La consultazione pubblica sulla bozza accetta osservazioni fino al “15 January 2027”.
+
+Sintesi generata con AI, non ancora verificata.
+
+[Consultazione della Commissione e bozza del questionario](https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act)
+
+## Selezione automatizzata del personale, l’EDPB annuncia controlli coordinati nel 2027
+
+11 novembre 2026 | Privacy | UE | Fonte ufficiale
+
+L’EDPB ha scelto la selezione automatizzata dei candidati, compresi gli strumenti basati sull’IA, per l’azione coordinata del 2027. Le autorità partecipanti si concentreranno sul diritto a non subire decisioni interamente automatizzate e sul connesso diritto di accesso.
+
+**Perché conta.** Per HR e DPO, il programma indica quali aspetti saranno al centro dei controlli, dal ruolo dello screening automatico nella decisione alla gestione delle richieste di accesso.
+
+Sintesi generata con AI, non ancora verificata.
+
+[Annuncio ufficiale EDPB](https://www.edpb.europa.eu/news/edpb-adopts-statement-on-review-of-the-republic-of-korea-adequacy-processor-bcr_en)
+
+## L’EDPB adotta le linee guida definitive sul legittimo interesse
+
+10 novembre 2026 | Privacy | UE | Fonte ufficiale
+
+L’EDPB ha adottato la versione definitiva delle linee guida sull’articolo 6, paragrafo 1, lettera f), del GDPR. Per lo sviluppo e l’impiego di modelli di IA, il testo rimanda anche al parere 28/2024 dedicato al tema.
+
+**Perché conta.** Per il DPO che valuta il legittimo interesse in un progetto di IA, le linee guida generali forniscono il quadro per esaminare interesse, necessità del trattamento e bilanciamento con i diritti delle persone.
+
+Sintesi generata con AI, non ancora verificata.
+
+[Linee guida EDPB 1/2024, versione 2.0](https://www.edpb.europa.eu/system/files/2026-11/edpb_guidelines_202401_legitimateinterest_v2_en.pdf)
