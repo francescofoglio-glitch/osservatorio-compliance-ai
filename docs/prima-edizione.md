@@ -23,3 +23,41 @@ Lo UK AI Security Institute ha valutato un sistema di monitoraggio precedentemen
 Sintesi generata con AI, non ancora verificata.
 
 [Pubblicazione scientifica](https://arxiv.org/abs/2611.34934) · [Presentazione degli autori](https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading)
+
+## AgID adotta le linee guida per l’IA nella pubblica amministrazione
+
+9 novembre 2026 | Regolazione | Italia | Fonte ufficiale | Da verificare prima della pubblicazione
+
+La determinazione AgID n. 169 adotta le linee guida per l’IA nella PA. Il testo organizza l’adozione in un ciclo che parte dalla pianificazione e comprende attuazione, monitoraggio e miglioramento. Il comunicato di adozione è apparso in Gazzetta Ufficiale il 16 novembre.
+
+**Perché conta.** Per chi coordina progetti di IA nella PA, le linee guida collegano la strategia dell’ente alla gestione dei rischi, alle valutazioni d’impatto e alla documentazione dei sistemi.
+
+**Azione indicata dalla fonte.** Il paragrafo 4.1 prescrive alla PA di definire una strategia IA coerente con il proprio contesto e con la propria missione.
+
+Sintesi generata con AI, non ancora verificata.
+
+[Linee guida AgID](https://www.agid.gov.it/sites/agid/files/2026-11/Linee_guida_Adozione_IA_nella_PA.pdf) · [Determinazione n. 169](https://trasparenza.agid.gov.it/download/10401.html) · [Avviso in Gazzetta Ufficiale](https://www.gazzettaufficiale.it/eli/id/2026/11/16/26A05983/sg)
+
+## IA e lavoro, approvate la strategia triennale e le linee guida aggiornate
+
+4 dicembre 2026 | Lavoro | Italia | Fonte ufficiale
+
+Il Ministero del Lavoro ha comunicato che il Comitato dell’Osservatorio ha approvato il 27 novembre la strategia per il triennio 2027-2029 e l’aggiornamento delle linee guida. Tra le proposte c’è la formazione prima dell’avvio dei sistemi che cambiano le mansioni.
+
+**Perché conta.** Per HR e compliance, i documenti collegano l’introduzione dell’IA al confronto sulle mansioni, alla formazione e alla possibilità di verificare le valutazioni delle prestazioni assistite da un sistema.
+
+Sintesi generata con AI, non ancora verificata.
+
+[Strategia 2027-2029](https://www.lavoro.gov.it/ministro-e-ministero/strategia-per-governare-e-accompagnare-uso-dell-intelligenza-artificiale-nel-mondo-del-lavoro-2027-2029) · [Linee guida aggiornate](https://lavoro.gov.it/ministro-e-ministero/linee-guida-per-implementazione-dell-ia-nel-mondo-del-lavoro) · [Comunicazione del Ministero](https://www.lavoro.gov.it/notizie/pagine/intelligenza-artificiale-e-lavoro-approvate-la-strategia-2027-2029-e-le-linee-guida)
+
+## Le autorità privacy discutono la protezione dei dati negli agenti AI e nelle scuole
+
+27 novembre 2026 | Privacy | Internazionale | Fonte ufficiale
+
+Nelle sessioni di novembre la Global Privacy Assembly ha adottato quattro risoluzioni. Il Garante italiano segnala, tra i temi trattati, la supervisione umana degli agenti AI e la tutela dei dati di chi studia quando le scuole impiegano sistemi di IA.
+
+**Perché conta.** Per DPO e fornitori, il resoconto indica due punti da considerare nelle valutazioni dei sistemi: chi può intervenire sulle azioni di un agente e quali dati degli studenti sono necessari.
+
+Sintesi generata con AI, non ancora verificata.
+
+[Resoconto del Garante, newsletter del 27 novembre 2026, consultata il 5 dicembre 2026](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10324489)
