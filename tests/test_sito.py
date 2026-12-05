@@ -12,7 +12,7 @@ SITO = Path("site")
 def test_pagina_ha_lingua_e_collega_css_e_js():
     html = (SITO / "index.html").read_text(encoding="utf-8")
     assert '<html lang="it">' in html
-    assert re.search(r'href="style\.css(?:\?v=\d+)?"', html) and 'src="app.js"' in html
+    assert re.search(r'href="style\.css(?:\?v=\d+)?"', html) and re.search(r'src="app\.js(?:\?v=\d+)?"', html)
     assert (SITO / "style.css").exists() and (SITO / "app.js").exists()
 
 

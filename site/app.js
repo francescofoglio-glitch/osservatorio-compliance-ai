@@ -185,3 +185,18 @@
     $("count").textContent="";
   }).then(function(){ if(nuove){ st("oca-visit", Date.now()); } });
 })();
+
+(function () {
+  const toggle = document.getElementById("siteMenuToggle");
+  const navigation = document.getElementById("siteNavigation");
+  toggle.closest("header").setAttribute("data-menu-ready", "");
+  toggle.addEventListener("click", function () {
+    toggle.setAttribute("aria-expanded", String(toggle.getAttribute("aria-expanded") !== "true"));
+  });
+  navigation.addEventListener("keydown", function (event) {
+    if (event.key === "Escape" && toggle.getAttribute("aria-expanded") === "true" && toggle.offsetWidth) {
+      toggle.setAttribute("aria-expanded", "false");
+      toggle.focus();
+    }
+  });
+}());
