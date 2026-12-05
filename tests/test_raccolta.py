@@ -91,7 +91,7 @@ def test_scarica_rifiuta_url_non_sicuri():
 
 def test_carica_fonti_solo_attive_con_feed():
     fonti = raccolta.carica_fonti("sources.yaml")
-    assert 5 <= len(fonti) <= 8
+    assert "fr-cnil" in {f["id"] for f in fonti}
     assert all(f["attiva"] is True and f["feed"].startswith("https://") for f in fonti)
     ids = {f["id"] for f in fonti}
     assert not ids & {"it-acn", "st-euractiv", "com-iapp"}  # scartate

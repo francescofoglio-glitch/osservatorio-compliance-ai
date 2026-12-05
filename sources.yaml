@@ -41,7 +41,7 @@ fonti:
 
   # Altre giurisdizioni e organismi internazionali
   - { id: uk-ico, nome: "Information Commissioner's Office (Regno Unito)", url: "https://ico.org.uk", lingua: en, giurisdizione: Regno Unito, tipo: ufficiale, categorie: [privacy], priorita: 2, accesso: da_scoprire, verifica: da_fare }
-  - { id: fr-cnil, nome: "CNIL (Francia)", url: "https://www.cnil.fr", lingua: fr/en, giurisdizione: UE, tipo: ufficiale, categorie: [privacy], priorita: 2, accesso: da_scoprire, verifica: da_fare }
+  - { id: fr-cnil, nome: "CNIL (Francia)", url: "https://www.cnil.fr", lingua: fr/en, giurisdizione: UE, tipo: ufficiale, categorie: [privacy], priorita: 2, accesso: feed_rss, verifica: ok, attiva: true, verificata_il: "2026-12-05", feed: "https://www.cnil.fr/fr/rss.xml", robots: "Feed pubblico consentito", termini: "Licence ouverte salvo eccezioni: attribuzione, link alla licenza e data del contenuto. https://www.cnil.fr/fr/mentions-legales" }
   - { id: us-nist, nome: "NIST", url: "https://www.nist.gov", lingua: en, giurisdizione: USA, tipo: ufficiale, categorie: [standard, etica], priorita: 2, accesso: da_scoprire, verifica: da_fare, note: "AI RMF e pubblicazioni correlate" }
   - { id: us-ftc, nome: "Federal Trade Commission", url: "https://www.ftc.gov", lingua: en, giurisdizione: USA, tipo: ufficiale, categorie: [giurisprudenza, privacy], priorita: 3, accesso: da_scoprire, verifica: da_fare }
   - { id: int-oecd, nome: "OECD.AI", url: "https://oecd.ai", lingua: en, giurisdizione: Internazionale, tipo: ufficiale, categorie: [etica, regolazione], priorita: 2, accesso: da_scoprire, verifica: da_fare }
@@ -59,7 +59,7 @@ fonti:
 
   # Ricerca e impatto sulle imprese (selezione molto restrittiva: solo studi con dati su lavoro, rischi e governance)
   - { id: ric-ainow, nome: "AI Now Institute", url: "https://ainowinstitute.org", lingua: en, giurisdizione: Internazionale, tipo: ricerca, categorie: [etica, imprese], priorita: 3, accesso: da_scoprire, verifica: da_fare }
-  - { id: ric-aisi, nome: "UK AI Security Institute", url: "https://www.aisi.gov.uk", lingua: en, giurisdizione: Regno Unito, tipo: ricerca, categorie: [sicurezza, etica], priorita: 3, accesso: da_scoprire, verifica: da_fare }
+  - { id: ric-aisi, nome: "UK AI Security Institute", url: "https://www.aisi.gov.uk", lingua: en, giurisdizione: Regno Unito, tipo: ricerca, categorie: [sicurezza, etica], priorita: 3, accesso: manuale, attiva: false, verifica: parziale, note: "Blog pubblico, RSS provato non disponibile. Condizioni di riuso da chiarire." }
 
   # Unione europea: altre istituzioni e agenzie (aggiunte)
   - { id: ue-presscorner, nome: "Commissione europea, sala stampa", url: "https://ec.europa.eu/commission/presscorner", lingua: it/en, giurisdizione: UE, tipo: ufficiale, categorie: [regolazione, privacy], priorita: 1, accesso: feed_rss, verifica: ok, attiva: true, verificata_il: "2026-11-28", feed: "https://ec.europa.eu/commission/presscorner/api/rss", robots: "consentito: nessun divieto per il percorso del feed", termini: "riuso consentito con licenza CC BY 4.0 (decisione 2011/833/UE), con citazione della fonte e indicazione delle modifiche", esito: "Feed attivo, 10 voci in due giorni, titolo e breve descrizione. Contiene anche comunicati non pertinenti (concorrenza, discorsi): il prefiltro li scarta.", note: "Comunicati su AI, dati, piattaforme, lavoro digitale" }
