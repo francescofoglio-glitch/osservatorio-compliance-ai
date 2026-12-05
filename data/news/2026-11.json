@@ -1,173 +1,320 @@
 {
   "mese": "2026-11",
-  "generato": "2026-11-28T09:00:00Z",
-  "prova": true,
+  "generato": "2026-12-05T14:22:39Z",
+  "prova": false,
   "notizie": [
     {
-      "id": "5de09bc7b1a38271",
-      "pubblicata": "2026-11-27T13:00:00Z",
-      "raccolta": "2026-11-28T09:00:00Z",
-      "titolo": "AI Act, commento agli orientamenti sull'alto rischio",
-      "sintesi": "Un commento italiano ricostruisce gli orientamenti della Commissione. Discute le conseguenze per le imprese.",
-      "perche_conta": "Offre una lettura per le imprese italiane, da confrontare con il documento ufficiale.",
-      "categoria": "regolazione",
-      "giurisdizioni": [
-        "UE",
-        "Italia"
-      ],
-      "tipo": "commento",
-      "fonti": [
-        {
-          "nome": "Agenda Digitale",
-          "url": "https://example.org/agenda/ai-act-alto-rischio"
-        },
-        {
-          "nome": "Commissione europea",
-          "url": "https://example.org/presscorner/guidance-high-risk"
-        }
-      ],
-      "impatto": {
-        "criteri": {
-          "giuridico": 2,
-          "soggetti": 3,
-          "urgenza": 2,
-          "fonte": 3,
-          "novita": 1
-        },
-        "livello": 4,
-        "nota": "Commento su atto ufficiale, con effetti per molte imprese."
-      },
-      "confidenza": "media",
-      "correlate": [
-        "42413c6a81f7a70f"
-      ],
-      "stato": "automatica",
-      "evidenza": false,
-      "nota": ""
-    },
-    {
-      "id": "42413c6a81f7a70f",
-      "pubblicata": "2026-11-27T10:00:00Z",
-      "raccolta": "2026-11-28T09:00:00Z",
-      "titolo": "La Commissione pubblica gli orientamenti sui sistemi di AI ad alto rischio",
-      "sintesi": "Gli orientamenti chiariscono come classificare i sistemi ad alto rischio. Servono a capire se un sistema rientra negli obblighi.",
-      "perche_conta": "Chi sviluppa o usa sistemi di AI può verificare se rientra tra quelli ad alto rischio.",
-      "categoria": "regolazione",
+      "id": "6c7d91c96aae2b4d",
+      "pubblicata": "2026-11-27T00:00:00Z",
+      "raccolta": "2026-12-05T14:22:39Z",
+      "titolo": "Francia, una guida per l’uso dell’IA nelle strutture sanitarie",
+      "sintesi": "CNIL e Haute Autorité de santé hanno pubblicato undici schede per chi acquista e utilizza sistemi di IA nelle cure. Coprono anche l’informazione ai pazienti, la supervisione umana e la tracciabilità dei risultati.",
+      "perche_conta": "Per un DPO sanitario, la guida collega i diritti dei pazienti a scelte concrete lungo la vita del sistema, dal contratto con il fornitore alla dismissione.",
+      "categoria": "privacy",
       "giurisdizioni": [
         "UE"
       ],
       "tipo": "ufficiale",
       "fonti": [
         {
-          "nome": "Commissione europea, sala stampa",
-          "url": "https://example.org/presscorner/guidance-high-risk?utm_source=rss"
+          "nome": "Guida CNIL e HAS",
+          "url": "https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf"
+        },
+        {
+          "nome": "Presentazione CNIL del 27 novembre 2026",
+          "url": "https://www.cnil.fr/fr/ia-en-soins-guide-has-cnil"
+        },
+        {
+          "nome": "Licence ouverte",
+          "url": "https://alliance.numerique.gouv.fr/licence-ouverte-open-licence/"
         }
       ],
       "impatto": {
         "criteri": {
-          "giuridico": 2,
-          "soggetti": 3,
-          "urgenza": 1,
+          "giuridico": 1,
+          "soggetti": 2,
+          "urgenza": 0,
           "fonte": 3,
-          "novita": 1
+          "novita": 2
         },
-        "livello": 4,
-        "nota": "Atto ufficiale che incide sulla classificazione per molte imprese."
+        "livello": 3,
+        "nota": "Guida ufficiale per strutture sanitarie e professionisti."
+      },
+      "confidenza": "alta",
+      "correlate": [],
+      "stato": "automatica",
+      "evidenza": false
+    },
+    {
+      "id": "a445efc34c815f8b",
+      "pubblicata": "2026-11-27T00:00:00Z",
+      "raccolta": "2026-12-05T14:22:39Z",
+      "titolo": "Le autorità privacy discutono la protezione dei dati negli agenti AI e nelle scuole",
+      "sintesi": "A novembre la Global Privacy Assembly ha adottato risoluzioni sull’IA agentica e sull’IA nell’istruzione. Per gli agenti il Garante richiama la supervisione umana. Per le scuole, il testo invita a chiarire responsabilità e tutele dei dati dei minori.",
+      "perche_conta": "Per DPO e fornitori, il resoconto indica due punti da considerare nelle valutazioni dei sistemi: chi può intervenire sulle azioni di un agente e quali dati degli studenti sono necessari.",
+      "categoria": "privacy",
+      "giurisdizioni": [
+        "Internazionale"
+      ],
+      "tipo": "ufficiale",
+      "fonti": [
+        {
+          "nome": "Risoluzione sull’IA nell’istruzione",
+          "url": "https://globalprivacyassembly.com/wp-content/uploads/2026/12/DEWG-GPA-Re%CC%81solution-sur-lAI-dans-le-secteur-de-le%CC%81ducation-FRA.pdf"
+        },
+        {
+          "nome": "Resoconto del Garante, newsletter del 27 novembre 2026, consultata il 5 dicembre 2026",
+          "url": "https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10324489"
+        }
+      ],
+      "impatto": {
+        "criteri": {
+          "giuridico": 1,
+          "soggetti": 2,
+          "urgenza": 0,
+          "fonte": 3,
+          "novita": 2
+        },
+        "livello": 3,
+        "nota": "Risoluzione e resoconto di autorità per la tutela dei dati."
+      },
+      "confidenza": "media",
+      "correlate": [],
+      "stato": "automatica",
+      "evidenza": false
+    },
+    {
+      "id": "0235fed3ac396eff",
+      "pubblicata": "2026-11-23T00:00:00Z",
+      "raccolta": "2026-12-05T14:22:39Z",
+      "titolo": "Sicurezza degli agenti AI, il risultato del monitor dipende dal test",
+      "sintesi": "Lo UK AI Security Institute ha valutato un sistema di monitoraggio precedentemente usato in produzione. Nei test, la quota di azioni dannose riuscite sfuggite allo stesso monitor variava dallo 0,2% al 23% secondo il metodo usato per costruire gli esempi.",
+      "perche_conta": "Per chi valuta un fornitore, il tasso dichiarato di mancata rilevazione è interpretabile solo conoscendo gli scenari di prova. Lo studio lascia aperta la questione di quanto rappresentino l’uso reale.",
+      "categoria": "sicurezza",
+      "giurisdizioni": [
+        "Regno Unito"
+      ],
+      "tipo": "ricerca",
+      "fonti": [
+        {
+          "nome": "Pubblicazione scientifica",
+          "url": "https://arxiv.org/abs/2611.34934"
+        },
+        {
+          "nome": "Presentazione degli autori",
+          "url": "https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading"
+        }
+      ],
+      "impatto": {
+        "criteri": {
+          "giuridico": 0,
+          "soggetti": 2,
+          "urgenza": 0,
+          "fonte": 2,
+          "novita": 2
+        },
+        "livello": 2,
+        "nota": "Studio originale sui limiti delle valutazioni di sicurezza."
       },
       "confidenza": "alta",
       "correlate": [
-        "5de09bc7b1a38271"
+        "8091f67ef5bd96cb"
       ],
       "stato": "automatica",
-      "evidenza": false,
-      "nota": "",
-      "azione": {
-        "testo": "Verificare la classificazione dei propri sistemi.",
-        "scadenza": "2 agosto 2026"
-      }
+      "evidenza": false
     },
     {
-      "id": "c8292f310f207465",
-      "pubblicata": "2026-11-26T12:00:00Z",
-      "raccolta": "2026-11-28T09:00:00Z",
-      "titolo": "Sanzione della Commissione a una piattaforma per violazioni delle regole digitali",
-      "sintesi": "La Commissione ha adottato una sanzione verso una piattaforma. Il comunicato descrive le violazioni contestate.",
-      "perche_conta": "Mostra come la Commissione applica le regole digitali e quali comportamenti sono sanzionati.",
-      "categoria": "giurisprudenza",
+      "id": "eed16efef20781d9",
+      "pubblicata": "2026-11-20T00:00:00Z",
+      "raccolta": "2026-12-05T14:22:39Z",
+      "titolo": "Il Comitato europeo per l’IA approva nuove regole di funzionamento",
+      "sintesi": "Il Comitato europeo per l’IA ha approvato nuove regole di funzionamento nella riunione del 18 novembre. La presidenza sarà eletta per due anni. Gli Stati membri hanno inoltre condiviso esperienze sull’attuazione dell’AI Act, tra cui gli spazi di sperimentazione e la vigilanza del mercato.",
+      "perche_conta": "Chi segue l’attuazione dell’AI Act in più Stati può usare i resoconti del Comitato per seguire il coordinamento su sperimentazione e vigilanza nazionale.",
+      "categoria": "regolazione",
       "giurisdizioni": [
         "UE"
       ],
       "tipo": "ufficiale",
       "fonti": [
         {
-          "nome": "Commissione europea, sala stampa",
-          "url": "https://example.org/presscorner/fine-platform"
+          "nome": "Resoconto ufficiale della decima riunione",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/ai-board-holds-its-tenth-meeting"
+        }
+      ],
+      "impatto": {
+        "criteri": {
+          "giuridico": 0,
+          "soggetti": 1,
+          "urgenza": 0,
+          "fonte": 3,
+          "novita": 2
+        },
+        "livello": 2,
+        "nota": "Aggiornamento istituzionale sulla governance europea dell’IA."
+      },
+      "confidenza": "alta",
+      "correlate": [],
+      "stato": "automatica",
+      "evidenza": false
+    },
+    {
+      "id": "067b9c017b980a78",
+      "pubblicata": "2026-11-16T00:00:00Z",
+      "raccolta": "2026-12-05T14:22:39Z",
+      "titolo": "AI Act, consultazione sul modello per valutare l’impatto sui diritti fondamentali",
+      "sintesi": "La Commissione europea ha aperto una consultazione sulla bozza di questionario per la valutazione d’impatto sui diritti fondamentali (FRIA). Il modello riguarda chi utilizza sistemi IA ad alto rischio nei casi previsti dall’articolo 27 dell’AI Act.",
+      "perche_conta": "Chi prepara una FRIA può esaminare le domande proposte dall’AI Office e confrontarle con le informazioni già disponibili sul proprio sistema e con quelle del fornitore.",
+      "categoria": "regolazione",
+      "giurisdizioni": [
+        "UE"
+      ],
+      "tipo": "ufficiale",
+      "fonti": [
+        {
+          "nome": "Consultazione della Commissione e bozza del questionario",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act"
+        }
+      ],
+      "impatto": {
+        "criteri": {
+          "giuridico": 1,
+          "soggetti": 2,
+          "urgenza": 2,
+          "fonte": 3,
+          "novita": 2
+        },
+        "livello": 4,
+        "nota": "Consultazione europea con un termine per le osservazioni."
+      },
+      "confidenza": "alta",
+      "correlate": [
+        "7687f66bcf3b9fdc"
+      ],
+      "stato": "automatica",
+      "evidenza": false,
+      "azione": {
+        "testo": "Inviare eventuali osservazioni sulla bozza di questionario.",
+        "scadenza": "15 January 2027"
+      }
+    },
+    {
+      "id": "9e0389fd5d625e03",
+      "pubblicata": "2026-11-11T00:00:00Z",
+      "raccolta": "2026-12-05T14:22:39Z",
+      "titolo": "Selezione automatizzata del personale, l’EDPB annuncia controlli coordinati nel 2027",
+      "sintesi": "L’EDPB ha scelto la selezione automatizzata dei candidati, compresi gli strumenti basati sull’IA, per l’azione coordinata del 2027. Le autorità partecipanti si concentreranno sul diritto a non subire decisioni interamente automatizzate e sul connesso diritto di accesso.",
+      "perche_conta": "Per HR e DPO, il programma indica quali aspetti saranno al centro dei controlli, dal ruolo dello screening automatico nella decisione alla gestione delle richieste di accesso.",
+      "categoria": "privacy",
+      "giurisdizioni": [
+        "UE"
+      ],
+      "tipo": "ufficiale",
+      "fonti": [
+        {
+          "nome": "Annuncio ufficiale EDPB",
+          "url": "https://www.edpb.europa.eu/news/edpb-adopts-statement-on-review-of-the-republic-of-korea-adequacy-processor-bcr_en"
+        }
+      ],
+      "impatto": {
+        "criteri": {
+          "giuridico": 1,
+          "soggetti": 2,
+          "urgenza": 0,
+          "fonte": 3,
+          "novita": 2
+        },
+        "livello": 3,
+        "nota": "Priorità ufficiale per i controlli sulla selezione del personale."
+      },
+      "confidenza": "alta",
+      "correlate": [
+        "201ec500a3020d5e"
+      ],
+      "stato": "automatica",
+      "evidenza": false
+    },
+    {
+      "id": "55fba6737800155a",
+      "pubblicata": "2026-11-10T00:00:00Z",
+      "raccolta": "2026-12-05T14:22:39Z",
+      "titolo": "L’EDPB adotta le linee guida definitive sul legittimo interesse",
+      "sintesi": "L’EDPB ha adottato la versione definitiva delle linee guida sull’articolo 6, paragrafo 1, lettera f), del GDPR. Per lo sviluppo e l’impiego di modelli di IA, il testo rimanda anche al parere 28/2024 dedicato al tema.",
+      "perche_conta": "Per il DPO che valuta il legittimo interesse in un progetto di IA, le linee guida generali forniscono il quadro per esaminare interesse, necessità del trattamento e bilanciamento con i diritti delle persone.",
+      "categoria": "privacy",
+      "giurisdizioni": [
+        "UE"
+      ],
+      "tipo": "ufficiale",
+      "fonti": [
+        {
+          "nome": "Linee guida EDPB 1/2024, versione 2.0",
+          "url": "https://www.edpb.europa.eu/system/files/2026-11/edpb_guidelines_202401_legitimateinterest_v2_en.pdf"
+        }
+      ],
+      "impatto": {
+        "criteri": {
+          "giuridico": 1,
+          "soggetti": 3,
+          "urgenza": 0,
+          "fonte": 3,
+          "novita": 2
+        },
+        "livello": 3,
+        "nota": "Orientamento definitivo sulla base giuridica del trattamento."
+      },
+      "confidenza": "alta",
+      "correlate": [],
+      "stato": "automatica",
+      "evidenza": false
+    },
+    {
+      "id": "7687f66bcf3b9fdc",
+      "pubblicata": "2026-11-09T00:00:00Z",
+      "raccolta": "2026-12-05T14:22:39Z",
+      "titolo": "AgID adotta le linee guida per l’IA nella pubblica amministrazione",
+      "sintesi": "La determinazione AgID n. 169 adotta le linee guida per l’IA nella PA. Il testo organizza l’adozione in un ciclo che parte dalla pianificazione e comprende attuazione, monitoraggio e miglioramento. Il comunicato di adozione è apparso in Gazzetta Ufficiale il 16 novembre.",
+      "perche_conta": "Per chi coordina progetti di IA nella PA, le linee guida collegano la strategia dell’ente alla gestione dei rischi, alle valutazioni d’impatto e alla documentazione dei sistemi.",
+      "categoria": "regolazione",
+      "giurisdizioni": [
+        "Italia"
+      ],
+      "tipo": "ufficiale",
+      "fonti": [
+        {
+          "nome": "Linee guida AgID",
+          "url": "https://www.agid.gov.it/sites/agid/files/2026-11/Linee_guida_Adozione_IA_nella_PA.pdf"
+        },
+        {
+          "nome": "Determinazione n. 169",
+          "url": "https://trasparenza.agid.gov.it/download/10401.html"
+        },
+        {
+          "nome": "Avviso in Gazzetta Ufficiale",
+          "url": "https://www.gazzettaufficiale.it/eli/id/2026/11/16/26A05983/sg"
         }
       ],
       "impatto": {
         "criteri": {
           "giuridico": 3,
           "soggetti": 3,
-          "urgenza": 3,
+          "urgenza": 0,
           "fonte": 3,
           "novita": 3
         },
         "livello": 5,
-        "nota": "Provvedimento sanzionatorio ufficiale, con effetti ampi."
+        "nota": "Linee guida ufficiali per le amministrazioni italiane."
       },
       "confidenza": "alta",
-      "correlate": [],
+      "correlate": [
+        "067b9c017b980a78"
+      ],
       "stato": "nascosta",
       "evidenza": false,
-      "nota": "",
-      "da_verificare_prima": true
-    },
-    {
-      "id": "77c268262ecc238d",
-      "pubblicata": "2026-11-26T01:00:00Z",
-      "raccolta": "2026-11-28T09:00:00Z",
-      "titolo": "Il Garante indica le cautele per usare l'AI sui dati dei lavoratori",
-      "sintesi": "Il Garante descrive come trattare i dati dei dipendenti con strumenti di AI. Richiama informative e valutazioni d'impatto.",
-      "perche_conta": "Datori di lavoro e DPO devono rivedere informative e valutazioni d'impatto sugli strumenti di AI.",
-      "categoria": "lavoro",
-      "giurisdizioni": [
-        "Italia"
-      ],
-      "tipo": "ufficiale",
-      "fonti": [
-        {
-          "nome": "Garante per la protezione dei dati personali",
-          "url": "https://example.org/garante/ai-lavoro"
-        }
-      ],
-      "impatto": {
-        "criteri": {
-          "giuridico": 2,
-          "soggetti": 3,
-          "urgenza": 1,
-          "fonte": 3,
-          "novita": 1
-        },
-        "livello": 4,
-        "nota": "Indicazioni ufficiali per molti datori di lavoro, senza data."
-      },
-      "confidenza": "alta",
-      "correlate": [],
-      "stato": "automatica",
-      "evidenza": false,
-      "nota": "",
+      "da_verificare_prima": true,
       "azione": {
-        "testo": "Rivedere le informative ai lavoratori.",
-        "scadenza": ""
+        "testo": "Definire una strategia IA coerente con il contesto e la missione della PA."
       }
     }
   ],
-  "scartate": [
-    {
-      "id": "7e03b33375568212",
-      "url": "https://example.org/agenda/nota-colore",
-      "titolo": "Una riflessione generale sull'AI nelle imprese",
-      "motivo": "impatto 1 e confidenza bassa"
-    }
-  ]
+  "scartate": []
 }

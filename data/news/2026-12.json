@@ -1,0 +1,203 @@
+{
+  "mese": "2026-12",
+  "generato": "2026-12-05T14:22:39Z",
+  "prova": false,
+  "notizie": [
+    {
+      "id": "201ec500a3020d5e",
+      "pubblicata": "2026-12-04T00:00:00Z",
+      "raccolta": "2026-12-05T14:22:39Z",
+      "titolo": "IA e lavoro, approvate la strategia triennale e le linee guida aggiornate",
+      "sintesi": "Il Ministero del Lavoro ha comunicato che il Comitato dell’Osservatorio ha approvato il 27 novembre la strategia per il triennio 2027-2029 e l’aggiornamento delle linee guida. Tra le proposte c’è la formazione prima dell’avvio dei sistemi che cambiano le mansioni.",
+      "perche_conta": "Per HR e compliance, i documenti collegano l’introduzione dell’IA al confronto sulle mansioni, alla formazione e alla possibilità di verificare le valutazioni delle prestazioni assistite da un sistema.",
+      "categoria": "lavoro",
+      "giurisdizioni": [
+        "Italia"
+      ],
+      "tipo": "ufficiale",
+      "fonti": [
+        {
+          "nome": "Strategia 2027-2029",
+          "url": "https://www.lavoro.gov.it/ministro-e-ministero/strategia-per-governare-e-accompagnare-uso-dell-intelligenza-artificiale-nel-mondo-del-lavoro-2027-2029"
+        },
+        {
+          "nome": "Linee guida aggiornate",
+          "url": "https://lavoro.gov.it/ministro-e-ministero/linee-guida-per-implementazione-dell-ia-nel-mondo-del-lavoro"
+        },
+        {
+          "nome": "Comunicazione del Ministero",
+          "url": "https://www.lavoro.gov.it/notizie/pagine/intelligenza-artificiale-e-lavoro-approvate-la-strategia-2027-2029-e-le-linee-guida"
+        }
+      ],
+      "impatto": {
+        "criteri": {
+          "giuridico": 1,
+          "soggetti": 3,
+          "urgenza": 0,
+          "fonte": 3,
+          "novita": 2
+        },
+        "livello": 3,
+        "nota": "Documenti istituzionali sulla diffusione dell’IA nel lavoro."
+      },
+      "confidenza": "alta",
+      "correlate": [
+        "9e0389fd5d625e03"
+      ],
+      "stato": "automatica",
+      "evidenza": false
+    },
+    {
+      "id": "8091f67ef5bd96cb",
+      "pubblicata": "2026-12-02T00:00:00Z",
+      "raccolta": "2026-12-05T14:22:39Z",
+      "titolo": "AISI, il monitoraggio degli agenti è solo una parte della supervisione",
+      "sintesi": "Lo UK AI Security Institute ha pubblicato due contributi sui limiti del monitoraggio dei sistemi avanzati. Distingue il controllo durante l’uso dalle verifiche prima della messa in servizio e dalle indagini successive a un incidente.",
+      "perche_conta": "In un audit, un risultato sul monitoraggio durante l’uso copre solo una parte della supervisione. Il quadro AISI aiuta a individuare quali evidenze mancano prima e dopo la messa in servizio.",
+      "categoria": "sicurezza",
+      "giurisdizioni": [
+        "Regno Unito"
+      ],
+      "tipo": "ricerca",
+      "fonti": [
+        {
+          "nome": "Analisi AISI",
+          "url": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor"
+        },
+        {
+          "nome": "Quadro tecnico AISI",
+          "url": "https://www.aisi.gov.uk/blog/technical-primer-the-monitorability-of-frontier-ai-systems"
+        }
+      ],
+      "impatto": {
+        "criteri": {
+          "giuridico": 0,
+          "soggetti": 2,
+          "urgenza": 0,
+          "fonte": 2,
+          "novita": 2
+        },
+        "livello": 2,
+        "nota": "Ricerca originale sull’affidabilità della supervisione dei sistemi."
+      },
+      "confidenza": "alta",
+      "correlate": [
+        "0235fed3ac396eff"
+      ],
+      "stato": "automatica",
+      "evidenza": false
+    },
+    {
+      "id": "7d26e3244b0c5fcf",
+      "pubblicata": "2026-12-02T00:00:00Z",
+      "raccolta": "2026-12-05T14:22:39Z",
+      "titolo": "Contenuti sintetici, scadenza UE per i sistemi già sul mercato",
+      "sintesi": "Il regime transitorio dell’AI Act fissa al 2 dicembre 2026 il termine per adeguare all’articolo 50, paragrafo 2, i sistemi che generano contenuti sintetici immessi sul mercato prima del 2 agosto 2026. La disposizione riguarda i fornitori di sistemi che generano audio, immagini, video o testo.",
+      "perche_conta": "Per chi gestisce la conformità di un prodotto generativo, il termine riguarda anche i sistemi già commercializzati prima del 2 agosto e rende rilevante la data di immissione sul mercato.",
+      "categoria": "regolazione",
+      "giurisdizioni": [
+        "UE"
+      ],
+      "tipo": "ufficiale",
+      "fonti": [
+        {
+          "nome": "Regolamento (UE) 2026/1744, modifica dell’articolo 111",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R1744"
+        },
+        {
+          "nome": "Calendario di dicembre della Commissione europea",
+          "url": "https://ec.europa.eu/commission/presscorner/api/files/attachment/883233/Entry%20into%20force%20or%20application%20of%20EU%20legislation%20-%20Key%20milestones%20%281%20-%2031%20December%29%20.pdf"
+        }
+      ],
+      "impatto": {
+        "criteri": {
+          "giuridico": 3,
+          "soggetti": 3,
+          "urgenza": 3,
+          "fonte": 3,
+          "novita": 2
+        },
+        "livello": 5,
+        "nota": "Termine di adeguamento previsto da un regolamento UE."
+      },
+      "confidenza": "alta",
+      "correlate": [],
+      "stato": "nascosta",
+      "evidenza": false,
+      "da_verificare_prima": true,
+      "azione": {
+        "testo": "Adeguare i sistemi interessati ai requisiti di marcatura e rilevabilità dell’articolo 50, paragrafo 2.",
+        "scadenza": "2 December 2026"
+      }
+    },
+    {
+      "id": "e77912f7b6ecab11",
+      "pubblicata": "2026-12-02T00:00:00Z",
+      "raccolta": "2026-12-05T14:22:39Z",
+      "titolo": "AI Act, la Commissione riepiloga a chi rivolgersi per una segnalazione",
+      "sintesi": "La Commissione ha aggiornato il quadro sulla vigilanza dell’AI Act, distinguendo le competenze di AI Office, autorità nazionali e Garante europeo. La pagina raccoglie i canali per reclami, segnalazioni professionali e reclami dei fornitori che integrano modelli di IA per finalità generali.",
+      "perche_conta": "Per chi gestisce una segnalazione, il soggetto competente dipende dal sistema, da chi lo fornisce e dal contesto in cui è usato. Il riepilogo aiuta a individuare il canale pertinente.",
+      "categoria": "regolazione",
+      "giurisdizioni": [
+        "UE"
+      ],
+      "tipo": "ufficiale",
+      "fonti": [
+        {
+          "nome": "Quadro di vigilanza e canali ufficiali",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act"
+        }
+      ],
+      "impatto": {
+        "criteri": {
+          "giuridico": 1,
+          "soggetti": 2,
+          "urgenza": 0,
+          "fonte": 3,
+          "novita": 1
+        },
+        "livello": 3,
+        "nota": "Riepilogo istituzionale dei canali di vigilanza."
+      },
+      "confidenza": "alta",
+      "correlate": [],
+      "stato": "automatica",
+      "evidenza": false
+    },
+    {
+      "id": "e328c9d8425c771b",
+      "pubblicata": "2026-12-02T00:00:00Z",
+      "raccolta": "2026-12-05T14:22:39Z",
+      "titolo": "AgID dedica un webinar all’IA e all’accessibilità digitale",
+      "sintesi": "AgID ha annunciato per il 9 dicembre un webinar su opportunità, limiti e conformità nell’uso dell’IA per l’accessibilità digitale. Il programma comprende un caso della pubblica amministrazione e richiama lo standard europeo di accessibilità per prodotti e servizi informatici.",
+      "perche_conta": "Per chi progetta o verifica servizi accessibili, il programma mette a confronto l’uso dell’IA in un progetto pubblico e il quadro tecnico di riferimento.",
+      "categoria": "standard",
+      "giurisdizioni": [
+        "Italia"
+      ],
+      "tipo": "ufficiale",
+      "fonti": [
+        {
+          "nome": "Programma e iscrizione AgID",
+          "url": "https://www.agid.gov.it/it/notizie/intelligenza-artificiale-e-accessibilita-digitale-il-nuovo-webinar-agid-il-9-dicembre"
+        }
+      ],
+      "impatto": {
+        "criteri": {
+          "giuridico": 0,
+          "soggetti": 1,
+          "urgenza": 0,
+          "fonte": 3,
+          "novita": 1
+        },
+        "livello": 2,
+        "nota": "Formazione AgID sull’accessibilità dei servizi digitali."
+      },
+      "confidenza": "alta",
+      "correlate": [],
+      "stato": "automatica",
+      "evidenza": false
+    }
+  ],
+  "scartate": []
+}
