@@ -61,3 +61,31 @@ Nelle sessioni di novembre la Global Privacy Assembly ha adottato quattro risolu
 Sintesi generata con AI, non ancora verificata.
 
 [Resoconto del Garante, newsletter del 27 novembre 2026, consultata il 5 dicembre 2026](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10324489)
+
+## AISI, il monitoraggio degli agenti è solo una parte della supervisione
+
+2 dicembre 2026 | Sicurezza | Regno Unito | Ricerca
+
+Lo UK AI Security Institute ha pubblicato due contributi sui limiti del monitoraggio dei sistemi avanzati. Distingue il controllo durante l’uso dalle verifiche prima della messa in servizio e dalle indagini successive a un incidente.
+
+**Perché conta.** In un audit, un risultato sul monitoraggio durante l’uso copre solo una parte della supervisione. Il quadro AISI aiuta a individuare quali evidenze mancano prima e dopo la messa in servizio.
+
+Sintesi generata con AI, non ancora verificata.
+
+[Analisi AISI](https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor) · [Quadro tecnico AISI](https://www.aisi.gov.uk/blog/technical-primer-the-monitorability-of-frontier-ai-systems)
+
+**Correlata.** La scheda sui test del 23 novembre esamina quanto cambia il risultato di una singola valutazione. Questa scheda riguarda le diverse fasi della supervisione.
+
+## Contenuti sintetici, scadenza UE per i sistemi già sul mercato
+
+2 dicembre 2026 | Regolazione | UE | Fonte ufficiale | Da verificare prima della pubblicazione
+
+Il regime transitorio dell’AI Act fissa al 2 dicembre 2026 il termine per adeguare all’articolo 50, paragrafo 2, i sistemi che generano contenuti sintetici immessi sul mercato prima del 2 agosto 2026. La disposizione riguarda i fornitori di sistemi che generano audio, immagini, video o testo.
+
+**Perché conta.** Per chi gestisce la conformità di un prodotto generativo, il termine riguarda anche i sistemi già commercializzati prima del 2 agosto e rende rilevante la data di immissione sul mercato.
+
+**Azione indicata dalla fonte.** Adeguare i sistemi interessati ai requisiti di marcatura e rilevabilità dell’articolo 50, paragrafo 2. Termine indicato nel testo inglese: “2 December 2026”.
+
+Sintesi generata con AI, non ancora verificata.
+
+[Regolamento (UE) 2026/1744, modifica dell’articolo 111](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R1744) · [Calendario di dicembre della Commissione europea](https://ec.europa.eu/commission/presscorner/api/files/attachment/883233/Entry%20into%20force%20or%20application%20of%20EU%20legislation%20-%20Key%20milestones%20%281%20-%2031%20December%29%20.pdf)
