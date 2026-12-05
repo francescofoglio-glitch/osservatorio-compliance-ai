@@ -54,13 +54,13 @@ Sintesi generata con AI, non ancora verificata.
 
 27 novembre 2026 | Privacy | Internazionale | Fonte ufficiale
 
-Nelle sessioni di novembre la Global Privacy Assembly ha adottato quattro risoluzioni. Il Garante italiano segnala, tra i temi trattati, la supervisione umana degli agenti AI e la tutela dei dati di chi studia quando le scuole impiegano sistemi di IA.
+A novembre la Global Privacy Assembly ha adottato risoluzioni sull’IA agentica e sull’IA nell’istruzione. Per gli agenti il Garante richiama la supervisione umana. Per le scuole, il testo invita a chiarire responsabilità e tutele dei dati dei minori.
 
 **Perché conta.** Per DPO e fornitori, il resoconto indica due punti da considerare nelle valutazioni dei sistemi: chi può intervenire sulle azioni di un agente e quali dati degli studenti sono necessari.
 
 Sintesi generata con AI, non ancora verificata.
 
-[Resoconto del Garante, newsletter del 27 novembre 2026, consultata il 5 dicembre 2026](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10324489)
+[Risoluzione sull’IA nell’istruzione](https://globalprivacyassembly.com/wp-content/uploads/2026/12/DEWG-GPA-Re%CC%81solution-sur-lAI-dans-le-secteur-de-le%CC%81ducation-FRA.pdf) · [Resoconto del Garante, newsletter del 27 novembre 2026, consultata il 5 dicembre 2026](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10324489)
 
 ## AISI, il monitoraggio degli agenti è solo una parte della supervisione
 
@@ -127,3 +127,39 @@ L’EDPB ha adottato la versione definitiva delle linee guida sull’articolo 6,
 Sintesi generata con AI, non ancora verificata.
 
 [Linee guida EDPB 1/2024, versione 2.0](https://www.edpb.europa.eu/system/files/2026-11/edpb_guidelines_202401_legitimateinterest_v2_en.pdf)
+
+## AI Act, la Commissione riepiloga a chi rivolgersi per una segnalazione
+
+2 dicembre 2026 | Regolazione | UE | Fonte ufficiale
+
+La Commissione ha aggiornato il quadro sulla vigilanza dell’AI Act, distinguendo le competenze di AI Office, autorità nazionali e Garante europeo. La pagina raccoglie i canali per reclami, segnalazioni professionali e reclami dei fornitori che integrano modelli di IA per finalità generali.
+
+**Perché conta.** Per chi gestisce una segnalazione, il soggetto competente dipende dal sistema, da chi lo fornisce e dal contesto in cui è usato. Il riepilogo aiuta a individuare il canale pertinente.
+
+Sintesi generata con AI, non ancora verificata.
+
+[Quadro di vigilanza e canali ufficiali](https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act)
+
+## Il Comitato europeo per l’IA approva nuove regole di funzionamento
+
+20 novembre 2026 | Regolazione | UE | Fonte ufficiale
+
+Il Comitato europeo per l’IA ha approvato nuove regole di funzionamento nella riunione del 18 novembre. La presidenza sarà eletta per due anni. Gli Stati membri hanno inoltre condiviso esperienze sull’attuazione dell’AI Act, tra cui gli spazi di sperimentazione e la vigilanza del mercato.
+
+**Perché conta.** Chi segue l’attuazione dell’AI Act in più Stati può usare i resoconti del Comitato per seguire il coordinamento su sperimentazione e vigilanza nazionale.
+
+Sintesi generata con AI, non ancora verificata.
+
+[Resoconto ufficiale della decima riunione](https://digital-strategy.ec.europa.eu/en/news/ai-board-holds-its-tenth-meeting)
+
+## AgID dedica un webinar all’IA e all’accessibilità digitale
+
+2 dicembre 2026 | Standard | Italia | Fonte ufficiale
+
+AgID ha annunciato per il 9 dicembre un webinar su opportunità, limiti e conformità nell’uso dell’IA per l’accessibilità digitale. Il programma comprende un caso della pubblica amministrazione e richiama lo standard europeo di accessibilità per prodotti e servizi informatici.
+
+**Perché conta.** Per chi progetta o verifica servizi accessibili, il programma mette a confronto l’uso dell’IA in un progetto pubblico e il quadro tecnico di riferimento.
+
+Sintesi generata con AI, non ancora verificata.
+
+[Programma e iscrizione AgID](https://www.agid.gov.it/it/notizie/intelligenza-artificiale-e-accessibilita-digitale-il-nuovo-webinar-agid-il-9-dicembre)
