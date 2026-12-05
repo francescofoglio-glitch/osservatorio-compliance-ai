@@ -176,7 +176,7 @@
           "url": "https://www.cnil.fr/fr/ia-en-soins-guide-has-cnil"
         },
         {
-          "nome": "Licence ouverte",
+          "nome": "Licenza aperta",
           "url": "https://alliance.numerique.gouv.fr/licence-ouverte-open-licence/"
         }
       ],
@@ -322,7 +322,7 @@
       "tipo": "ufficiale",
       "fonti": [
         {
-          "nome": "Consultazione della Commissione e bozza del questionario",
+          "nome": "Consultazione pubblica della Commissione europea e bozza del questionario",
           "url": "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act"
         }
       ],
@@ -344,7 +344,7 @@
       "stato": "automatica",
       "evidenza": false,
       "azione": {
-        "testo": "Inviare eventuali osservazioni sulla bozza di questionario.",
+        "testo": "La Commissione europea invita chi è interessato a inviare osservazioni sulla bozza di questionario. La partecipazione è facoltativa.",
         "scadenza": "15 January 2027"
       }
     },

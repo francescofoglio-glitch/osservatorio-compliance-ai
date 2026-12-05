@@ -10,7 +10,7 @@ CNIL e Haute Autorité de santé hanno pubblicato undici schede per chi acquista
 
 Sintesi generata con AI, non ancora verificata.
 
-[Guida CNIL e HAS](https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf) · [Presentazione CNIL del 27 novembre 2026](https://www.cnil.fr/fr/ia-en-soins-guide-has-cnil) · [Licence ouverte](https://alliance.numerique.gouv.fr/licence-ouverte-open-licence/)
+[Guida CNIL e HAS](https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf) · [Presentazione CNIL del 27 novembre 2026](https://www.cnil.fr/fr/ia-en-soins-guide-has-cnil) · [Licenza aperta](https://alliance.numerique.gouv.fr/licence-ouverte-open-licence/)
 
 ## Sicurezza degli agenti AI, il risultato del monitor dipende dal test
 
@@ -84,7 +84,7 @@ Il regime transitorio dell’AI Act fissa al 2 dicembre 2026 il termine per adeg
 
 **Perché conta.** Per chi gestisce la conformità di un prodotto generativo, il termine riguarda anche i sistemi già commercializzati prima del 2 agosto e rende rilevante la data di immissione sul mercato.
 
-**Azione indicata dalla fonte.** Adeguare i sistemi interessati ai requisiti di marcatura e rilevabilità dell’articolo 50, paragrafo 2. Termine indicato nel testo inglese: “2 December 2026”.
+**Azione indicata dalla fonte.** Adeguare i sistemi interessati ai requisiti di marcatura e rilevabilità dell’articolo 50, paragrafo 2. Termine indicato dalla fonte: 2 dicembre 2026.
 
 Sintesi generata con AI, non ancora verificata.
 
@@ -98,7 +98,7 @@ La Commissione europea ha aperto una consultazione sulla bozza di questionario p
 
 **Perché conta.** Chi prepara una FRIA può esaminare le domande proposte dall’AI Office e confrontarle con le informazioni già disponibili sul proprio sistema e con quelle del fornitore.
 
-**Termine indicato dalla fonte.** La consultazione pubblica sulla bozza accetta osservazioni fino al “15 January 2027”.
+**Indicazione dalla fonte.** La Commissione europea invita chi è interessato a inviare osservazioni sulla bozza di questionario. La partecipazione è facoltativa. Il termine per inviarle è il 15 gennaio 2027.
 
 Sintesi generata con AI, non ancora verificata.
 

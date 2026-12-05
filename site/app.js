@@ -40,6 +40,18 @@
   var fmtD = new Intl.DateTimeFormat("it-IT",{day:"numeric",month:"short"});
   var fmtL = new Intl.DateTimeFormat("it-IT",{weekday:"long",day:"numeric",month:"long"});
   var fmtH = new Intl.DateTimeFormat("it-IT",{hour:"2-digit",minute:"2-digit"});
+  var mesiDelleFonti = {
+    january:"gennaio", february:"febbraio", march:"marzo", april:"aprile",
+    may:"maggio", june:"giugno", july:"luglio", august:"agosto",
+    september:"settembre", october:"ottobre", november:"novembre", december:"dicembre"
+  };
+  function dataItaliana(testo){
+    // L’archivio conserva la data originale. La scheda mostra i mesi in italiano.
+    return testo.replace(/\b(\d{1,2})\s+([a-z]+)\s+(\d{4})\b/gi, function(data, giorno, mese, anno){
+      var nome = mesiDelleFonti[mese.toLowerCase()];
+      return typeof nome === "string" ? giorno+" "+nome+" "+anno : data;
+    });
+  }
   function dayKey(t){ var d=new Date(t); return d.getFullYear()+"-"+d.getMonth()+"-"+d.getDate(); }
 
   function match(n){
@@ -77,7 +89,11 @@
     h += '<h3><a href="'+esc(safeUrl(n.fonti[0].url))+'" target="_blank" rel="noopener">'+esc(n.titolo)+'</a></h3>';
     h += '<p>'+esc(n.sintesi)+'</p>';
     h += '<div class="why"><b>Perché conta</b>'+esc(n.perche_conta)+'</div>';
-    if(n.azione) h += '<div class="todo"><b>Da fare.</b> '+esc(n.azione.testo)+(n.azione.scadenza?'. <b>Scadenza di riferimento:</b> '+esc(n.azione.scadenza):'')+'</div>';
+    if(n.azione){
+      h += '<div class="todo"><div><b>Indicazione dalla fonte.</b> '+esc(n.azione.testo)+'</div>';
+      if(n.azione.scadenza) h += '<div><b>Termine indicato dalla fonte:</b> '+esc(dataItaliana(n.azione.scadenza))+'</div>';
+      h += '</div>';
+    }
     h += '<div class="foot">';
     if(verificata) h += '<span class="ver">Verificata sulla fonte</span>'; else h += '<span class="ai">Sintesi generata con AI, non ancora verificata</span>';
     h += '<span>Fonti: '+n.fonti.map(function(f){return '<a href="'+esc(safeUrl(f.url))+'" target="_blank" rel="noopener">'+esc(f.nome)+'</a>';}).join(", ")+'</span>';
