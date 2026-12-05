@@ -132,3 +132,10 @@ footer.legal{margin-top:36px;padding-top:16px;border-top:1px solid var(--line);c
 .err{color:var(--i5)}
 .more{display:flex;justify-content:center;margin:8px 0 0}
 
+
+.site-header{background:var(--surface);border-bottom:1px solid var(--line)}
+.site-header-inner{max-width:1120px;margin:auto;padding:10px 20px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:4px 20px}
+.site-brand{font-weight:600;color:var(--ink);padding:8px 0}
+.site-menu{display:flex;flex-wrap:wrap;gap:0 12px;list-style:none;padding:0;margin:0;font-size:.875rem}
+.site-menu a{display:inline-flex;align-items:center;min-height:44px}
+.site-menu [aria-current="page"]{font-weight:600}

@@ -19,6 +19,9 @@ def test_pagina_ha_lingua_e_collega_css_e_js():
 def test_solo_google_fonts_come_risorsa_esterna():
     for nome in ("index.html", "style.css", "app.js"):
         testo = (SITO / nome).read_text(encoding="utf-8")
+        if nome == "index.html":
+            # I link di navigazione si aprono solo su richiesta del lettore.
+            testo = re.sub(r'<a\b[^>]*>', '', testo)
         esterni = set(re.findall(r"https?://([^/\"')\s]+)", testo))
         assert esterni <= {"fonts.googleapis.com", "fonts.gstatic.com"}, (nome, esterni)
 
