@@ -19,7 +19,7 @@
   function st(k,v){ try{ if(v===undefined){ var r=localStorage.getItem(k); return r?JSON.parse(r):null; } if(v===null) localStorage.removeItem(k); else localStorage.setItem(k,JSON.stringify(v)); }catch(e){ return null; } }
   var S = {cat:[],giu:[],tipo:[],per:"0",q:"",ver:false,sal:false,imp:0,ord:"data"};
   var saved = st("oca-saved")||[]; var lastVisit = st("oca-visit"); var ricorda = !!st("oca-ric"); var nuove = !!st("oca-nuove");
-  var fresh = {}; var root = document.documentElement;
+  var fresh = {};
   function $(id){ return document.getElementById(id); }
   function esc(s){ return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];}); }
   function safeUrl(u){ return /^https?:\/\//i.test(u) ? u : "#"; }
@@ -188,9 +188,6 @@
     });
   });
 
-  function setTheme(t){ if(t){ root.setAttribute("data-theme",t); } $("bTheme").setAttribute("aria-pressed", String(t==="dark")); }
-  var th = st("oca-theme"); if(th){ setTheme(th); } else if(window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches){ $("bTheme").setAttribute("aria-pressed","true"); }
-  $("bTheme").addEventListener("click",function(){ var dark = this.getAttribute("aria-pressed")!=="true"; setTheme(dark?"dark":"light"); st("oca-theme",dark?"dark":"light"); });
 
   if(ricorda){ var f=st("oca-filt"); if(f){ S=f; if(S.imp===undefined) S.imp=0; if(!S.ord) S.ord="data"; $("q").value=S.q||""; $("per").value=S.per||"0"; $("ord").value=S.ord; $("oVer").checked=!!S.ver; $("oSal").checked=!!S.sal; } }
   $("oRicorda").checked=ricorda; $("oNuove").checked=nuove;

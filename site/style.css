@@ -10,22 +10,6 @@
   --serif:Georgia,"Iowan Old Style","Palatino Linotype","Times New Roman",serif;
   --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
 }
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){
-    color-scheme:dark;
-    --bg:#0F1720; --surface:#16212C; --ink:#E8EDF2; --muted:#9FACB9; --line:#2A3745;
-    --navy:#8DBDEE; --navy-soft:#1C2C3D; --on-navy:#0F1720;
-    --amber:#F0B35A; --amber-soft:#35280F; --ok:#6CCB9B; --ok-soft:#133022; --focus:#8DBDEE;
-    --i1:#7C8996; --i2:#7EA3C6; --i3:#8DBDEE; --i4:#F0B35A; --i5:#FF8A80;
-  }
-}
-:root[data-theme="dark"]{
-  color-scheme:dark;
-  --bg:#0F1720; --surface:#16212C; --ink:#E8EDF2; --muted:#9FACB9; --line:#2A3745;
-  --navy:#8DBDEE; --navy-soft:#1C2C3D; --on-navy:#0F1720;
-  --amber:#F0B35A; --amber-soft:#35280F; --ok:#6CCB9B; --ok-soft:#133022; --focus:#8DBDEE;
-  --i1:#7C8996; --i2:#7EA3C6; --i3:#8DBDEE; --i4:#F0B35A; --i5:#FF8A80;
-}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 *,*::before,*::after{box-sizing:inherit}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 var(--sans);-webkit-text-size-adjust:100%}
