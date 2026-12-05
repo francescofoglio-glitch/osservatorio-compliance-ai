@@ -7,12 +7,15 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <header class="site-header">
   <div class="site-header-inner">
-    <a class="site-brand" href="https://www.francescofoglio.com/">Francesco Foglio</a>
+    <a class="site-brand" href="https://www.francescofoglio.com/" aria-label="Francesco Foglio, vai alla home">
+      <svg width="34" height="34" viewBox="0 0 38 38" aria-hidden="true"><rect x="1" y="1" width="36" height="36" rx="7" fill="var(--accent)"/><path d="M19 8 L29 12 V20 C29 25.5 24.8 29.6 19 31 C13.2 29.6 9 25.5 9 20 V12 Z" fill="none" stroke="var(--accent-ink)" stroke-width="2"/><path d="M14.5 19.5 L18 23 L24 15.5" fill="none" stroke="var(--accent-ink)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span><b>Francesco Foglio</b><small>AI Act e governance per la compliance</small></span>
+    </a>
     <nav aria-label="Menu principale">
       <ul class="site-menu">
         <li><a href="https://www.francescofoglio.com/corsi/">Corsi</a></li>
@@ -21,7 +24,7 @@
         <li><a href="https://www.francescofoglio.com/guida-caio/">Guida CAIO</a></li>
         <li><a href="./" aria-current="page">Osservatorio Compliance AI</a></li>
         <li><a href="https://www.francescofoglio.com/chi-sono/">Chi sono</a></li>
-        <li><a href="https://www.francescofoglio.com/corsi/introduzione-ai-act/#lista-attesa">Lista d’attesa</a></li>
+        <li><a class="site-menu-cta" href="https://www.francescofoglio.com/corsi/introduzione-ai-act/#lista-attesa">Lista d’attesa</a></li>
       </ul>
     </nav>
   </div>
