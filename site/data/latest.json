@@ -1,5 +1,5 @@
 {
-  "generato": "2026-12-06T11:38:17Z",
+  "generato": "2026-12-06T12:08:17Z",
   "prova": false,
   "notizie": [
     {
@@ -234,6 +234,48 @@
       "azione": {
         "testo": "Per i fornitori interessati, rendere i contenuti prodotti dal sistema riconoscibili come generati o manipolati dall’IA con una marcatura leggibile da macchine, nei casi previsti dall’articolo 50, paragrafo 2.",
         "scadenza": "2 dicembre 2026"
+      }
+    },
+    {
+      "id": "a0dbdaff4d9673aa",
+      "pubblicata": "2026-12-02T00:00:00Z",
+      "raccolta": "2026-12-06T11:38:17Z",
+      "titolo": "AI Act, si applica il divieto relativo ai sistemi per immagini intime non consensuali",
+      "sintesi": "Dal 2 dicembre si applicano i divieti UE per i sistemi di IA previsti dall’articolo 5 che generano o manipolano materiale intimo non consensuale o materiale di abuso sessuale su minori. La Commissione ha aperto una consultazione sulla bozza di orientamenti.",
+      "perche_conta": "Per chi governa lo sviluppo o l’uso dei sistemi interessati, la bozza illustra come la Commissione intende chiarire l’ambito dei divieti e le responsabilità dei diversi soggetti.",
+      "categoria": "regolazione",
+      "giurisdizioni": [
+        "UE"
+      ],
+      "tipo": "ufficiale",
+      "fonti": [
+        {
+          "nome": "Regolamento (UE) 2026/1744 e modifica dell’articolo 5 dell’AI Act",
+          "url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A32026R1744"
+        },
+        {
+          "nome": "Consultazione della Commissione sulla bozza di orientamenti",
+          "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate"
+        }
+      ],
+      "impatto": {
+        "criteri": {
+          "giuridico": 3,
+          "soggetti": 3,
+          "urgenza": 3,
+          "fonte": 3,
+          "novita": 2
+        },
+        "livello": 5,
+        "nota": "La modifica dell’AI Act introduce divieti applicabili dal 2 dicembre ai sistemi interessati."
+      },
+      "confidenza": "alta",
+      "correlate": [],
+      "stato": "verificata",
+      "evidenza": false,
+      "azione": {
+        "testo": "La Commissione raccoglie osservazioni facoltative sulla bozza di orientamenti.",
+        "scadenza": "08 January 2027"
       }
     },
     {
@@ -1001,6 +1043,45 @@
       ],
       "stato": "automatica",
       "evidenza": false
+    },
+    {
+      "id": "c6ae3a2374bd1620",
+      "pubblicata": "2026-11-11T00:00:00Z",
+      "raccolta": "2026-12-06T11:38:17Z",
+      "titolo": "AI Act, pubblicate le regole UE per gli spazi di sperimentazione normativa",
+      "sintesi": "Il regolamento di esecuzione (UE) 2026/2487 disciplina l’accesso e il funzionamento degli spazi di sperimentazione dell’IA. Il testo prevede un piano concordato per i progetti selezionati, con tempi e requisiti da esaminare durante la prova.",
+      "perche_conta": "Per chi valuta una candidatura, il regolamento aiuta a capire quali informazioni sul sistema preparare e quali aspetti di conformità pianificare con l’autorità.",
+      "categoria": "regolazione",
+      "giurisdizioni": [
+        "UE"
+      ],
+      "tipo": "ufficiale",
+      "fonti": [
+        {
+          "nome": "Regolamento di esecuzione (UE) 2026/2487",
+          "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/PDF/?uri=OJ%3AL_202602487"
+        }
+      ],
+      "impatto": {
+        "criteri": {
+          "giuridico": 3,
+          "soggetti": 3,
+          "urgenza": 0,
+          "fonte": 3,
+          "novita": 3
+        },
+        "livello": 5,
+        "nota": "Il regolamento fissa le regole comuni per l’accesso e la partecipazione agli spazi di sperimentazione."
+      },
+      "confidenza": "alta",
+      "correlate": [
+        "eed16efef20781d9"
+      ],
+      "stato": "verificata",
+      "evidenza": false,
+      "azione": {
+        "testo": "I partecipanti selezionati concordano con l’autorità un piano di sperimentazione."
+      }
     },
     {
       "id": "55fba6737800155a",

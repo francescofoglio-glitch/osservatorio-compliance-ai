@@ -372,7 +372,7 @@ Sintesi generata con AI, non ancora verificata.
 
 ## AI Act, pubblicate le regole UE per gli spazi di sperimentazione normativa
 
-11 novembre 2026 | Regolazione | UE | Fonte ufficiale | Da verificare prima della pubblicazione
+11 novembre 2026 | Regolazione | UE | Fonte ufficiale
 
 Il regolamento di esecuzione (UE) 2026/2487 disciplina l’accesso e il funzionamento degli spazi di sperimentazione dell’IA. Il testo prevede un piano concordato per i progetti selezionati, con tempi e requisiti da esaminare durante la prova.
 
@@ -380,13 +380,13 @@ Il regolamento di esecuzione (UE) 2026/2487 disciplina l’accesso e il funziona
 
 **Indicazione dalla fonte.** I partecipanti selezionati concordano con l’autorità un piano di sperimentazione.
 
-Sintesi generata con AI, non ancora verificata.
+Verificata sulla fonte.
 
 [Regolamento di esecuzione (UE) 2026/2487](https://eur-lex.europa.eu/legal-content/IT/TXT/PDF/?uri=OJ%3AL_202602487)
 
 ## AI Act, si applica il divieto relativo ai sistemi per immagini intime non consensuali
 
-2 dicembre 2026 | Regolazione | UE | Fonte ufficiale | Da verificare prima della pubblicazione
+2 dicembre 2026 | Regolazione | UE | Fonte ufficiale
 
 Dal 2 dicembre si applicano i divieti UE per i sistemi di IA previsti dall’articolo 5 che generano o manipolano materiale intimo non consensuale o materiale di abuso sessuale su minori. La Commissione ha aperto una consultazione sulla bozza di orientamenti.
 
@@ -394,6 +394,6 @@ Dal 2 dicembre si applicano i divieti UE per i sistemi di IA previsti dall’art
 
 **Indicazione dalla fonte.** La Commissione raccoglie osservazioni facoltative sulla bozza di orientamenti. Termine indicato dalla fonte: 8 gennaio 2027.
 
-Sintesi generata con AI, non ancora verificata.
+Verificata sulla fonte.
 
 [Regolamento (UE) 2026/1744 e modifica dell’articolo 5 dell’AI Act](https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A32026R1744) · [Consultazione della Commissione sulla bozza di orientamenti](https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate)
