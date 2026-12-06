@@ -13,4 +13,8 @@
 #     stato: verificata
 #     evidenza: true
 versione: 1
-notizie: {}
+notizie:
+  "7687f66bcf3b9fdc":
+    stato: verificata
+  "7d26e3244b0c5fcf":
+    stato: verificata

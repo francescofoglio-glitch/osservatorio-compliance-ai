@@ -92,7 +92,7 @@
       "pubblicata": "2026-12-02T00:00:00Z",
       "raccolta": "2026-12-05T14:22:39Z",
       "titolo": "Contenuti sintetici, scadenza UE per i sistemi già sul mercato",
-      "sintesi": "Il regime transitorio dell’AI Act fissa al 2 dicembre 2026 il termine per adeguare all’articolo 50, paragrafo 2, i sistemi che generano contenuti sintetici immessi sul mercato prima del 2 agosto 2026. La disposizione riguarda i fornitori di sistemi che generano audio, immagini, video o testo.",
+      "sintesi": "Il regime transitorio dell’AI Act fissava al 2 dicembre 2026 il termine per adeguare all’articolo 50, paragrafo 2, i sistemi che generano contenuti sintetici immessi sul mercato prima del 2 agosto 2026. La disposizione riguarda i fornitori di sistemi che generano audio, immagini, video o testo.",
       "perche_conta": "Per chi gestisce la conformità di un prodotto generativo, il termine riguarda anche i sistemi già commercializzati prima del 2 agosto e rende rilevante la data di immissione sul mercato.",
       "categoria": "regolazione",
       "giurisdizioni": [
@@ -101,8 +101,12 @@
       "tipo": "ufficiale",
       "fonti": [
         {
-          "nome": "Regolamento (UE) 2026/1744, modifica dell’articolo 111",
-          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R1744"
+          "nome": "Regolamento (UE) 2026/1744 e regime transitorio",
+          "url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A32026R1744"
+        },
+        {
+          "nome": "AI Act, articolo 50, paragrafo 2",
+          "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/PDF/?uri=CELEX%3A32024R1689#page=82"
         },
         {
           "nome": "Calendario di dicembre della Commissione europea",
@@ -126,8 +130,8 @@
       "evidenza": false,
       "da_verificare_prima": true,
       "azione": {
-        "testo": "Adeguare i sistemi interessati ai requisiti di marcatura e rilevabilità dell’articolo 50, paragrafo 2.",
-        "scadenza": "2 December 2026"
+        "testo": "Per i fornitori interessati, rendere i contenuti prodotti dal sistema riconoscibili come generati o manipolati dall’IA con una marcatura leggibile da macchine, nei casi previsti dall’articolo 50, paragrafo 2.",
+        "scadenza": "2 dicembre 2026"
       }
     },
     {

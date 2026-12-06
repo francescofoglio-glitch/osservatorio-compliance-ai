@@ -26,15 +26,15 @@ Sintesi generata con AI, non ancora verificata.
 
 ## AgID adotta le linee guida per l’IA nella pubblica amministrazione
 
-9 novembre 2026 | Regolazione | Italia | Fonte ufficiale | Da verificare prima della pubblicazione
+9 novembre 2026 | Regolazione | Italia | Fonte ufficiale
 
 La determinazione AgID n. 169 adotta le linee guida per l’IA nella PA. Il testo organizza l’adozione in un ciclo che parte dalla pianificazione e comprende attuazione, monitoraggio e miglioramento. Il comunicato di adozione è apparso in Gazzetta Ufficiale il 16 novembre.
 
 **Perché conta.** Per chi coordina progetti di IA nella PA, le linee guida collegano la strategia dell’ente alla gestione dei rischi, alle valutazioni d’impatto e alla documentazione dei sistemi.
 
-**Azione indicata dalla fonte.** Il paragrafo 4.1 prescrive alla PA di definire una strategia IA coerente con il proprio contesto e con la propria missione.
+**Azione indicata dalla fonte.** Definire una strategia IA coerente con il contesto e la missione della PA. Raccordarla al Piano integrato di attività e organizzazione (PIAO), alla strategia di gestione dei dati e al Piano triennale per l’informatica nella PA.
 
-Sintesi generata con AI, non ancora verificata.
+Verificata sulla fonte.
 
 [Linee guida AgID](https://www.agid.gov.it/sites/agid/files/2026-11/Linee_guida_Adozione_IA_nella_PA.pdf) · [Determinazione n. 169](https://trasparenza.agid.gov.it/download/10401.html) · [Avviso in Gazzetta Ufficiale](https://www.gazzettaufficiale.it/eli/id/2026/11/16/26A05983/sg)
 
@@ -78,17 +78,17 @@ Sintesi generata con AI, non ancora verificata.
 
 ## Contenuti sintetici, scadenza UE per i sistemi già sul mercato
 
-2 dicembre 2026 | Regolazione | UE | Fonte ufficiale | Da verificare prima della pubblicazione
+2 dicembre 2026 | Regolazione | UE | Fonte ufficiale
 
-Il regime transitorio dell’AI Act fissa al 2 dicembre 2026 il termine per adeguare all’articolo 50, paragrafo 2, i sistemi che generano contenuti sintetici immessi sul mercato prima del 2 agosto 2026. La disposizione riguarda i fornitori di sistemi che generano audio, immagini, video o testo.
+Il regime transitorio dell’AI Act fissava al 2 dicembre 2026 il termine per adeguare all’articolo 50, paragrafo 2, i sistemi che generano contenuti sintetici immessi sul mercato prima del 2 agosto 2026. La disposizione riguarda i fornitori di sistemi che generano audio, immagini, video o testo.
 
 **Perché conta.** Per chi gestisce la conformità di un prodotto generativo, il termine riguarda anche i sistemi già commercializzati prima del 2 agosto e rende rilevante la data di immissione sul mercato.
 
-**Azione indicata dalla fonte.** Adeguare i sistemi interessati ai requisiti di marcatura e rilevabilità dell’articolo 50, paragrafo 2. Termine indicato dalla fonte: 2 dicembre 2026.
+**Azione indicata dalla fonte.** Per i fornitori interessati, rendere i contenuti prodotti dal sistema riconoscibili come generati o manipolati dall’IA con una marcatura leggibile da macchine, nei casi previsti dall’articolo 50, paragrafo 2. Il termine indicato dalla fonte era il 2 dicembre 2026.
 
-Sintesi generata con AI, non ancora verificata.
+Verificata sulla fonte.
 
-[Regolamento (UE) 2026/1744, modifica dell’articolo 111](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R1744) · [Calendario di dicembre della Commissione europea](https://ec.europa.eu/commission/presscorner/api/files/attachment/883233/Entry%20into%20force%20or%20application%20of%20EU%20legislation%20-%20Key%20milestones%20%281%20-%2031%20December%29%20.pdf)
+[Regolamento (UE) 2026/1744 e regime transitorio](https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A32026R1744) · [AI Act, articolo 50, paragrafo 2](https://eur-lex.europa.eu/legal-content/IT/TXT/PDF/?uri=CELEX%3A32024R1689#page=82) · [Calendario di dicembre della Commissione europea](https://ec.europa.eu/commission/presscorner/api/files/attachment/883233/Entry%20into%20force%20or%20application%20of%20EU%20legislation%20-%20Key%20milestones%20%281%20-%2031%20December%29%20.pdf)
 
 ## AI Act, consultazione sul modello per valutare l’impatto sui diritti fondamentali
 
