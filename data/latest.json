@@ -1,5 +1,5 @@
 {
-  "generato": "2026-12-06T11:28:33Z",
+  "generato": "2026-12-06T11:38:17Z",
   "prova": false,
   "notizie": [
     {
@@ -41,8 +41,43 @@
       },
       "confidenza": "alta",
       "correlate": [
-        "9e0389fd5d625e03"
+        "9e0389fd5d625e03",
+        "a536ba8b3bd3af0a"
       ],
+      "stato": "automatica",
+      "evidenza": false
+    },
+    {
+      "id": "96a2d76bea6e9fcf",
+      "pubblicata": "2026-12-04T00:00:00Z",
+      "raccolta": "2026-12-06T11:38:17Z",
+      "titolo": "Europa digitale aggiorna il programma per sostenere strumenti di IA aperti",
+      "sintesi": "La Commissione ha aggiornato il programma Europa digitale. Tra le iniziative annunciate figurano il sostegno a una piattaforma europea di IA a codice sorgente aperto e nuove attività per sicurezza informatica e verifica dell’età.",
+      "perche_conta": "Per chi valuta infrastrutture e dipendenze da fornitori, il programma indica dove l’UE intende sostenere alternative aperte e capacità comuni di sicurezza.",
+      "categoria": "imprese",
+      "giurisdizioni": [
+        "UE"
+      ],
+      "tipo": "ufficiale",
+      "fonti": [
+        {
+          "nome": "Decisione e programma aggiornato della Commissione",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/digital-europe-programme-amended-support-deployment-innovative-digital-capacities-across-eu"
+        }
+      ],
+      "impatto": {
+        "criteri": {
+          "giuridico": 0,
+          "soggetti": 2,
+          "urgenza": 0,
+          "fonte": 3,
+          "novita": 2
+        },
+        "livello": 2,
+        "nota": "L’aggiornamento indirizza il finanziamento europeo per tecnologie aperte e sicurezza."
+      },
+      "confidenza": "alta",
+      "correlate": [],
       "stato": "automatica",
       "evidenza": false
     },
@@ -81,7 +116,8 @@
       },
       "confidenza": "alta",
       "correlate": [
-        "0235fed3ac396eff"
+        "0235fed3ac396eff",
+        "9fddb4353c5b81d9"
       ],
       "stato": "automatica",
       "evidenza": false
@@ -201,6 +237,178 @@
       }
     },
     {
+      "id": "56109c13e476b5b0",
+      "pubblicata": "2026-12-01T00:00:00Z",
+      "raccolta": "2026-12-06T11:38:17Z",
+      "titolo": "I ministri UE discutono sicurezza e resilienza dei sistemi di IA",
+      "sintesi": "Il Consiglio Telecomunicazioni ha discusso come rafforzare la sicurezza e la resilienza dell’IA in Europa. La presidenza ha riferito anche sullo stato della proposta per lo sviluppo delle capacità europee di cloud e IA.",
+      "perche_conta": "Per chi valuta la continuità di un servizio di IA, il resoconto mostra che il confronto europeo riguarda anche le dipendenze infrastrutturali e l’accesso alla capacità di calcolo.",
+      "categoria": "regolazione",
+      "giurisdizioni": [
+        "UE"
+      ],
+      "tipo": "ufficiale",
+      "fonti": [
+        {
+          "nome": "Resoconto della presidenza del Consiglio UE",
+          "url": "https://irish-presidency.consilium.europa.eu/en/news/results-of-the-transport-telecommunications-and-energy-council-telecoms-1-december-2026/"
+        }
+      ],
+      "impatto": {
+        "criteri": {
+          "giuridico": 0,
+          "soggetti": 2,
+          "urgenza": 0,
+          "fonte": 3,
+          "novita": 1
+        },
+        "livello": 2,
+        "nota": "Il confronto tra ministri delinea priorità europee di sicurezza e infrastruttura."
+      },
+      "confidenza": "alta",
+      "correlate": [],
+      "stato": "automatica",
+      "evidenza": false
+    },
+    {
+      "id": "523fff2e8e89a03a",
+      "pubblicata": "2026-11-30T00:00:00Z",
+      "raccolta": "2026-12-06T11:38:17Z",
+      "titolo": "AgID Academy, l’IA nell’istruttoria amministrativa",
+      "sintesi": "AgID Academy ha annunciato un incontro per il 14 dicembre sull’uso dell’IA nei procedimenti amministrativi. Il programma affronta il ruolo delle persone, la spiegabilità degli esiti e la raccolta delle informazioni durante l’istruttoria.",
+      "perche_conta": "Per chi coordina la formazione nella PA, l’incontro mette a fuoco dove serve il giudizio umano e come spiegare il contributo di un sistema a un procedimento.",
+      "categoria": "standard",
+      "giurisdizioni": [
+        "Italia"
+      ],
+      "tipo": "ufficiale",
+      "fonti": [
+        {
+          "nome": "Programma AgID Academy",
+          "url": "https://www.agid.gov.it/en/node/477"
+        }
+      ],
+      "impatto": {
+        "criteri": {
+          "giuridico": 0,
+          "soggetti": 2,
+          "urgenza": 0,
+          "fonte": 3,
+          "novita": 1
+        },
+        "livello": 2,
+        "nota": "Incontro formativo per chi gestisce procedimenti nella PA."
+      },
+      "confidenza": "alta",
+      "correlate": [
+        "7687f66bcf3b9fdc"
+      ],
+      "stato": "automatica",
+      "evidenza": false
+    },
+    {
+      "id": "75f3022e655845f5",
+      "pubblicata": "2026-11-30T00:00:00Z",
+      "raccolta": "2026-12-06T11:38:17Z",
+      "titolo": "AISI analizza i rischi dell’uso dell’IA per sviluppare nuovi modelli",
+      "sintesi": "L’istituto britannico esamina il crescente uso dell’IA nella ricerca e sviluppo di altri sistemi di IA. Il rapporto segnala che un’accelerazione del lavoro potrebbe mettere sotto pressione i tempi necessari per valutare capacità e misure di sicurezza.",
+      "perche_conta": "Per chi valuta un fornitore, il rapporto spiega perché servono evidenze sui controlli effettuati quando l’IA è coinvolta nello sviluppo di una nuova versione del modello.",
+      "categoria": "sicurezza",
+      "giurisdizioni": [
+        "Regno Unito"
+      ],
+      "tipo": "ricerca",
+      "fonti": [
+        {
+          "nome": "Analisi dell’istituto britannico per la sicurezza dell’IA",
+          "url": "https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai"
+        }
+      ],
+      "impatto": {
+        "criteri": {
+          "giuridico": 0,
+          "soggetti": 2,
+          "urgenza": 0,
+          "fonte": 2,
+          "novita": 2
+        },
+        "livello": 2,
+        "nota": "L’analisi evidenzia un possibile rischio per le valutazioni di sicurezza dei modelli."
+      },
+      "confidenza": "alta",
+      "correlate": [],
+      "stato": "automatica",
+      "evidenza": false
+    },
+    {
+      "id": "45aaecdbbbac0808",
+      "pubblicata": "2026-11-30T00:00:00Z",
+      "raccolta": "2026-12-06T11:38:17Z",
+      "titolo": "L’OCSE esamina come misurare gli effetti dell’IA nei servizi pubblici",
+      "sintesi": "L’OCSE rileva che le amministrazioni hanno sviluppato più strumenti per gestire i rischi che per misurare i benefici dell’IA. Il rapporto discute come osservare nel tempo risultati difficili da quantificare, come equità e fiducia.",
+      "perche_conta": "Per chi governa progetti di IA nella PA, il rapporto aiuta a impostare valutazioni che seguano gli effetti sui servizi e sulle persone oltre agli indicatori tecnici del sistema.",
+      "categoria": "regolazione",
+      "giurisdizioni": [
+        "Internazionale"
+      ],
+      "tipo": "ricerca",
+      "fonti": [
+        {
+          "nome": "Rapporto dell’OCSE",
+          "url": "https://www.oecd.org/en/publications/the-case-for-measuring-the-impact-of-artificial-intelligence-in-government_6d9fd0b9-en.html"
+        }
+      ],
+      "impatto": {
+        "criteri": {
+          "giuridico": 0,
+          "soggetti": 2,
+          "urgenza": 0,
+          "fonte": 2,
+          "novita": 2
+        },
+        "livello": 2,
+        "nota": "Lo studio confronta criteri di valutazione applicabili ai servizi pubblici."
+      },
+      "confidenza": "alta",
+      "correlate": [],
+      "stato": "automatica",
+      "evidenza": false
+    },
+    {
+      "id": "ff589ed6f177f13e",
+      "pubblicata": "2026-11-30T00:00:00Z",
+      "raccolta": "2026-12-06T11:38:17Z",
+      "titolo": "Presentato alla Commissione un piano per l’IA industriale europea",
+      "sintesi": "L’inviato speciale per l’IA industriale ha presentato alla Commissione un documento di raccomandazioni per accelerarne l’adozione. Il testo esamina modelli, governance, energia, capacità di calcolo e semiconduttori.",
+      "perche_conta": "Per chi valuta investimenti industriali, il documento collega le scelte sui modelli alla disponibilità delle infrastrutture e ai rischi di dipendenza dai fornitori.",
+      "categoria": "imprese",
+      "giurisdizioni": [
+        "UE"
+      ],
+      "tipo": "ufficiale",
+      "fonti": [
+        {
+          "nome": "Documento presentato alla Commissione europea",
+          "url": "https://commission.europa.eu/topics/artificial-intelligence/industrial-ai-blueprint_en"
+        }
+      ],
+      "impatto": {
+        "criteri": {
+          "giuridico": 0,
+          "soggetti": 2,
+          "urgenza": 0,
+          "fonte": 3,
+          "novita": 2
+        },
+        "livello": 2,
+        "nota": "Il documento presenta un indirizzo industriale per l’UE."
+      },
+      "confidenza": "alta",
+      "correlate": [],
+      "stato": "automatica",
+      "evidenza": false
+    },
+    {
       "id": "6c7d91c96aae2b4d",
       "pubblicata": "2026-11-27T00:00:00Z",
       "raccolta": "2026-12-05T14:22:39Z",
@@ -238,7 +446,9 @@
         "nota": "Guida ufficiale per strutture sanitarie e professionisti."
       },
       "confidenza": "alta",
-      "correlate": [],
+      "correlate": [
+        "35bc0beb968db6ea"
+      ],
       "stato": "automatica",
       "evidenza": false
     },
@@ -260,6 +470,10 @@
           "url": "https://globalprivacyassembly.com/wp-content/uploads/2026/12/DEWG-GPA-Re%CC%81solution-sur-lAI-dans-le-secteur-de-le%CC%81ducation-FRA.pdf"
         },
         {
+          "nome": "Risoluzione sulla protezione dei dati nell’IA agentica",
+          "url": "https://globalprivacyassembly.com/wp-content/uploads/2026/11/Resolution-on-Privacy-protective-Agentic-AI.pdf"
+        },
+        {
           "nome": "Resoconto del Garante, newsletter del 27 novembre 2026, consultata il 5 dicembre 2026",
           "url": "https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10324489"
         }
@@ -276,7 +490,81 @@
         "nota": "Risoluzione e resoconto di autorità per la tutela dei dati."
       },
       "confidenza": "media",
-      "correlate": [],
+      "correlate": [
+        "3422cbd56f9f6765"
+      ],
+      "stato": "automatica",
+      "evidenza": false
+    },
+    {
+      "id": "9fddb4353c5b81d9",
+      "pubblicata": "2026-11-25T00:00:00Z",
+      "raccolta": "2026-12-06T11:38:17Z",
+      "titolo": "Il gruppo scientifico dell’AI Act esamina il rischio di perdita di controllo",
+      "sintesi": "Nel resoconto della seconda riunione del gruppo scientifico, la Commissione riferisce che gli esperti hanno contribuito alle richieste di informazioni su incidenti recenti. Il gruppo ha discusso come impostare il lavoro su valutazioni, rischio informatico e perdita di controllo.",
+      "perche_conta": "Per chi gestisce i rischi dei modelli di IA per finalità generali, il resoconto mostra che il seguito di un incidente comprende anche le modifiche apportate alla valutazione dei rischi.",
+      "categoria": "sicurezza",
+      "giurisdizioni": [
+        "UE"
+      ],
+      "tipo": "ufficiale",
+      "fonti": [
+        {
+          "nome": "Resoconto del gruppo scientifico",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/ai-act-scientific-panel-holds-second-regular-meeting"
+        }
+      ],
+      "impatto": {
+        "criteri": {
+          "giuridico": 0,
+          "soggetti": 2,
+          "urgenza": 0,
+          "fonte": 3,
+          "novita": 2
+        },
+        "livello": 2,
+        "nota": "Il resoconto indica le priorità tecniche del gruppo scientifico."
+      },
+      "confidenza": "alta",
+      "correlate": [
+        "8091f67ef5bd96cb"
+      ],
+      "stato": "automatica",
+      "evidenza": false
+    },
+    {
+      "id": "3422cbd56f9f6765",
+      "pubblicata": "2026-11-24T00:00:00Z",
+      "raccolta": "2026-12-06T11:38:17Z",
+      "titolo": "L’autorità privacy britannica richiama le garanzie per gli agenti IA di consumo",
+      "sintesi": "L’autorità britannica per la protezione dei dati ha indicato le proprie aspettative per i servizi di IA che agiscono per conto degli utenti. Richiama protezione dei dati fin dalla progettazione, trasparenza sulle autorizzazioni e controllo da parte delle persone.",
+      "perche_conta": "Per chi progetta un servizio di questo tipo, contano anche i dati di terzi a cui l’agente può accedere e la possibilità di capire e modificare i permessi concessi.",
+      "categoria": "privacy",
+      "giurisdizioni": [
+        "Regno Unito"
+      ],
+      "tipo": "ufficiale",
+      "fonti": [
+        {
+          "nome": "Comunicato dell’autorità britannica per la protezione dei dati",
+          "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/11/developers-creating-agentic-ai-services-for-consumers-reminded-to-meet-their-data-protection-responsibilities/"
+        }
+      ],
+      "impatto": {
+        "criteri": {
+          "giuridico": 1,
+          "soggetti": 2,
+          "urgenza": 0,
+          "fonte": 3,
+          "novita": 2
+        },
+        "livello": 3,
+        "nota": "L’autorità indica le aspettative sui controlli nei servizi autonomi di consumo."
+      },
+      "confidenza": "alta",
+      "correlate": [
+        "a445efc34c815f8b"
+      ],
       "stato": "automatica",
       "evidenza": false
     },
@@ -355,6 +643,186 @@
       "evidenza": false
     },
     {
+      "id": "b37d1804e5a5c21e",
+      "pubblicata": "2026-11-19T00:00:00Z",
+      "raccolta": "2026-12-06T11:38:17Z",
+      "titolo": "Il Consiglio UE approva conclusioni sulle competenze per usare l’IA",
+      "sintesi": "Il Consiglio invita gli Stati membri a rafforzare le competenze sull’IA lungo tutto il percorso educativo e professionale. Le conclusioni includono la formazione di docenti e formatori e richiamano l’uso responsabile dei dati.",
+      "perche_conta": "Per chi progetta percorsi di alfabetizzazione all’IA, il documento indica come includere uso critico degli strumenti, trasparenza e protezione dei dati nei programmi formativi.",
+      "categoria": "etica",
+      "giurisdizioni": [
+        "UE"
+      ],
+      "tipo": "ufficiale",
+      "fonti": [
+        {
+          "nome": "Conclusioni del Consiglio dell’UE",
+          "url": "https://data.consilium.europa.eu/doc/document/ST-15402-2026-INIT/en/pdf"
+        },
+        {
+          "nome": "Annuncio del Consiglio dell’UE",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/19/equipping-europeans-for-the-age-of-ai-council-approves-conclusions/"
+        }
+      ],
+      "impatto": {
+        "criteri": {
+          "giuridico": 0,
+          "soggetti": 2,
+          "urgenza": 0,
+          "fonte": 3,
+          "novita": 2
+        },
+        "livello": 2,
+        "nota": "Il Consiglio orienta la formazione sull’IA negli Stati membri."
+      },
+      "confidenza": "alta",
+      "correlate": [],
+      "stato": "automatica",
+      "evidenza": false
+    },
+    {
+      "id": "6561167e026c64cb",
+      "pubblicata": "2026-11-17T00:00:00Z",
+      "raccolta": "2026-12-06T11:38:17Z",
+      "titolo": "Horizon Europe finanzia la ricerca sulla sicurezza dell’IA fin dalla progettazione",
+      "sintesi": "La Commissione ha aperto due bandi del filone digitale di Horizon Europe. Tra i temi figura lo sviluppo di sistemi avanzati di IA progettati con misure di sicurezza fin dall’inizio.",
+      "perche_conta": "Per chi prepara progetti di ricerca, la sicurezza in fase di progettazione è un tema esplicito del programma. Il testo del bando definisce cosa deve dimostrare la proposta.",
+      "categoria": "sicurezza",
+      "giurisdizioni": [
+        "UE"
+      ],
+      "tipo": "ufficiale",
+      "fonti": [
+        {
+          "nome": "Annuncio dei bandi della Commissione",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-launches-over-eu290-million-boost-eu-tech-sovereignty-and-beyond"
+        }
+      ],
+      "impatto": {
+        "criteri": {
+          "giuridico": 0,
+          "soggetti": 1,
+          "urgenza": 1,
+          "fonte": 3,
+          "novita": 2
+        },
+        "livello": 2,
+        "nota": "Il tema della sicurezza in fase di progettazione fa parte di un bando con un termine."
+      },
+      "confidenza": "alta",
+      "correlate": [],
+      "stato": "automatica",
+      "evidenza": false,
+      "azione": {
+        "testo": "La Commissione ha fissato il termine per presentare le proposte dei bandi.",
+        "scadenza": "18 March 2027"
+      }
+    },
+    {
+      "id": "14221ca60234880b",
+      "pubblicata": "2026-11-17T00:00:00Z",
+      "raccolta": "2026-12-06T11:38:17Z",
+      "titolo": "L’AI Office prepara un catalogo di soluzioni europee di IA per le PMI",
+      "sintesi": "L’AI Office ha avviato una manifestazione d’interesse per individuare soluzioni europee di IA pronte per l’impiego nelle PMI. Le proposte selezionate confluiranno in un catalogo destinato alla rete dei poli europei per l’innovazione digitale.",
+      "perche_conta": "Per le PMI che valutano l’adozione di un sistema, l’iniziativa chiarisce come i poli possano aiutarle a individuare e provare soluzioni prima di investire.",
+      "categoria": "imprese",
+      "giurisdizioni": [
+        "UE"
+      ],
+      "tipo": "ufficiale",
+      "fonti": [
+        {
+          "nome": "Avviso dell’AI Office",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/call-expression-interest-european-ai-providers"
+        }
+      ],
+      "impatto": {
+        "criteri": {
+          "giuridico": 0,
+          "soggetti": 2,
+          "urgenza": 0,
+          "fonte": 3,
+          "novita": 2
+        },
+        "livello": 2,
+        "nota": "Il progetto riguarda l’adozione nelle PMI tramite i poli per l’innovazione digitale."
+      },
+      "confidenza": "alta",
+      "correlate": [],
+      "stato": "automatica",
+      "evidenza": false
+    },
+    {
+      "id": "a536ba8b3bd3af0a",
+      "pubblicata": "2026-11-17T00:00:00Z",
+      "raccolta": "2026-12-06T11:38:17Z",
+      "titolo": "Eurofound studia l’esposizione all’IA e il cambiamento delle mansioni",
+      "sintesi": "Eurofound ha confrontato dati europei sulle competenze e sulle condizioni di lavoro. Nelle professioni più esposte all’IA, alcune attività di trattamento delle informazioni sono cresciute più rapidamente. Gli autori rilevano anche il ruolo della maggiore istruzione.",
+      "perche_conta": "Per chi misura gli effetti di un progetto di IA sul lavoro, l’analisi mostra perché sia utile osservare le singole mansioni e tenere conto delle competenze di partenza.",
+      "categoria": "lavoro",
+      "giurisdizioni": [
+        "UE"
+      ],
+      "tipo": "ricerca",
+      "fonti": [
+        {
+          "nome": "Studio Eurofound",
+          "url": "https://www.eurofound.europa.eu/en/publications/all/artificial-intelligence-and-work-organisation"
+        }
+      ],
+      "impatto": {
+        "criteri": {
+          "giuridico": 0,
+          "soggetti": 2,
+          "urgenza": 0,
+          "fonte": 2,
+          "novita": 2
+        },
+        "livello": 2,
+        "nota": "Lo studio osserva le mansioni in più paesi e il ruolo delle competenze."
+      },
+      "confidenza": "alta",
+      "correlate": [
+        "201ec500a3020d5e"
+      ],
+      "stato": "automatica",
+      "evidenza": false
+    },
+    {
+      "id": "7f7ad8ba23e45876",
+      "pubblicata": "2026-11-17T00:00:00Z",
+      "raccolta": "2026-12-06T11:38:17Z",
+      "titolo": "Incidenti legati all’IA, l’OCSE confronta la copertura mediatica per lingua",
+      "sintesi": "L’OCSE confronta le segnalazioni di incidenti e rischi nella stampa in lingua tedesca con quelle del suo osservatorio globale. Nel campione tedesco, contenuti sintetici e frodi ricevono meno attenzione relativa.",
+      "perche_conta": "Per chi usa la stampa per intercettare rischi, lo studio mostra quanto la scelta di lingue e fonti cambi i segnali rilevati. Il campione misura la copertura giornalistica.",
+      "categoria": "sicurezza",
+      "giurisdizioni": [
+        "Internazionale"
+      ],
+      "tipo": "ricerca",
+      "fonti": [
+        {
+          "nome": "Studio OCSE sugli incidenti riportati dai media",
+          "url": "https://www.oecd.org/en/publications/ai-incidents-and-hazards-in-the-media_43ef1528-en.html"
+        }
+      ],
+      "impatto": {
+        "criteri": {
+          "giuridico": 0,
+          "soggetti": 2,
+          "urgenza": 0,
+          "fonte": 2,
+          "novita": 2
+        },
+        "livello": 2,
+        "nota": "Il campione confronta i segnali di rischio raccolti nella stampa."
+      },
+      "confidenza": "alta",
+      "correlate": [],
+      "stato": "automatica",
+      "evidenza": false
+    },
+    {
       "id": "067b9c017b980a78",
       "pubblicata": "2026-11-16T00:00:00Z",
       "raccolta": "2026-12-05T14:22:39Z",
@@ -393,6 +861,110 @@
         "testo": "La Commissione europea invita chi è interessato a inviare osservazioni sulla bozza di questionario. La partecipazione è facoltativa.",
         "scadenza": "15 January 2027"
       }
+    },
+    {
+      "id": "35bc0beb968db6ea",
+      "pubblicata": "2026-11-13T00:00:00Z",
+      "raccolta": "2026-12-06T11:38:17Z",
+      "titolo": "IA nello screening clinico, una rete europea apre un filone sulla governance",
+      "sintesi": "La Commissione ha pubblicato il resoconto della rete europea di strutture sanitarie che valutano strumenti di IA per lo screening. Ai filoni su oncologia e malattie cardiovascolari si affianca quello su regolazione, governance ed etica.",
+      "perche_conta": "Per responsabili clinici e compliance, il lavoro della rete collega la validazione iniziale a formazione, inserimento nei processi e monitoraggio dopo l’avvio.",
+      "categoria": "regolazione",
+      "giurisdizioni": [
+        "UE"
+      ],
+      "tipo": "ufficiale",
+      "fonti": [
+        {
+          "nome": "Resoconto della rete europea",
+          "url": "https://digital-strategy.ec.europa.eu/en/library/second-meeting-european-network-ai-powered-advanced-screening-centres"
+        }
+      ],
+      "impatto": {
+        "criteri": {
+          "giuridico": 0,
+          "soggetti": 2,
+          "urgenza": 0,
+          "fonte": 3,
+          "novita": 2
+        },
+        "livello": 2,
+        "nota": "La rete individua temi di governance comuni per le strutture sanitarie."
+      },
+      "confidenza": "alta",
+      "correlate": [
+        "6c7d91c96aae2b4d"
+      ],
+      "stato": "automatica",
+      "evidenza": false
+    },
+    {
+      "id": "22e685bce8c90c7e",
+      "pubblicata": "2026-11-13T00:00:00Z",
+      "raccolta": "2026-12-06T11:38:17Z",
+      "titolo": "Il rapporto Piccola Industria 2026 analizza IA e competenze nelle PMI",
+      "sintesi": "Confindustria include l’intelligenza artificiale e la robotica tra i cambiamenti che influenzano le scelte delle PMI. Il rapporto esamina anche disponibilità di competenze e vulnerabilità delle filiere.",
+      "perche_conta": "Per chi definisce un progetto di adozione in una PMI, il rapporto inquadra l’investimento tecnologico insieme alle risorse e alle competenze necessarie per sostenerlo.",
+      "categoria": "imprese",
+      "giurisdizioni": [
+        "Italia"
+      ],
+      "tipo": "ricerca",
+      "fonti": [
+        {
+          "nome": "Rapporto Piccola Industria 2026",
+          "url": "https://www.confindustria.it/documenti/rapporto-piccola-industria-2026-imprese-che-fanno-crescere-litalia"
+        }
+      ],
+      "impatto": {
+        "criteri": {
+          "giuridico": 0,
+          "soggetti": 2,
+          "urgenza": 0,
+          "fonte": 2,
+          "novita": 2
+        },
+        "livello": 2,
+        "nota": "Il rapporto colloca l’adozione dell’IA tra le priorità strategiche delle PMI."
+      },
+      "confidenza": "alta",
+      "correlate": [],
+      "stato": "automatica",
+      "evidenza": false
+    },
+    {
+      "id": "8ef6899c564dfbeb",
+      "pubblicata": "2026-11-13T00:00:00Z",
+      "raccolta": "2026-12-06T11:38:17Z",
+      "titolo": "Pubblicità online, l’autorità britannica esamina gli effetti degli agenti IA",
+      "sintesi": "Il rapporto dell’autorità britannica descrive come modelli linguistici e agenti IA possono cambiare la gestione delle campagne e la selezione del pubblico. Esamina inoltre come trasmettere e rispettare le preferenze delle persone lungo la filiera pubblicitaria.",
+      "perche_conta": "Per chi coordina fornitori pubblicitari e tutela dei dati, il rapporto mette a fuoco dove verificare che una revoca del consenso sia recepita anche nei passaggi automatizzati.",
+      "categoria": "privacy",
+      "giurisdizioni": [
+        "Regno Unito"
+      ],
+      "tipo": "ufficiale",
+      "fonti": [
+        {
+          "nome": "Rapporto dell’autorità britannica sulla pubblicità online",
+          "url": "https://ico.org.uk/media2/nt4jmexg/adtech-3-0-202611.pdf"
+        }
+      ],
+      "impatto": {
+        "criteri": {
+          "giuridico": 1,
+          "soggetti": 2,
+          "urgenza": 0,
+          "fonte": 3,
+          "novita": 2
+        },
+        "livello": 3,
+        "nota": "Il rapporto esamina consenso e responsabilità nella filiera pubblicitaria."
+      },
+      "confidenza": "alta",
+      "correlate": [],
+      "stato": "automatica",
+      "evidenza": false
     },
     {
       "id": "9e0389fd5d625e03",
@@ -465,6 +1037,40 @@
       "evidenza": false
     },
     {
+      "id": "67ca9ce0a2f68649",
+      "pubblicata": "2026-11-10T00:00:00Z",
+      "raccolta": "2026-12-06T11:38:17Z",
+      "titolo": "Elezioni e IA generativa, la Commissione consulta le piattaforme sulle tutele",
+      "sintesi": "La Commissione ha consultato i portatori di interesse sulla revisione delle linee guida elettorali del regolamento sui servizi digitali. La bozza affronta la marcatura dei contenuti manipolati con IA e le verifiche sui sistemi di raccomandazione.",
+      "perche_conta": "Per i soggetti che gestiscono piattaforme di grandi dimensioni, la bozza indica quali prove potrebbero diventare rilevanti nella gestione dei rischi elettorali.",
+      "categoria": "regolazione",
+      "giurisdizioni": [
+        "UE"
+      ],
+      "tipo": "ufficiale",
+      "fonti": [
+        {
+          "nome": "Consultazione e bozza della Commissione",
+          "url": "https://digital-strategy.ec.europa.eu/en/consultations/targeted-consultation-draft-revised-election-guidelines-under-digital-services-act-dsa"
+        }
+      ],
+      "impatto": {
+        "criteri": {
+          "giuridico": 1,
+          "soggetti": 2,
+          "urgenza": 0,
+          "fonte": 3,
+          "novita": 2
+        },
+        "livello": 3,
+        "nota": "La bozza riguarda la mitigazione dei rischi elettorali nelle piattaforme più grandi."
+      },
+      "confidenza": "alta",
+      "correlate": [],
+      "stato": "automatica",
+      "evidenza": false
+    },
+    {
       "id": "7687f66bcf3b9fdc",
       "pubblicata": "2026-11-09T00:00:00Z",
       "raccolta": "2026-12-05T14:22:39Z",
@@ -503,7 +1109,8 @@
       },
       "confidenza": "alta",
       "correlate": [
-        "067b9c017b980a78"
+        "067b9c017b980a78",
+        "523fff2e8e89a03a"
       ],
       "stato": "verificata",
       "evidenza": false,

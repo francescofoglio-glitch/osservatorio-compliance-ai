@@ -1,4 +1,4 @@
-# Prima edizione, schede in preparazione
+# Prima edizione dell’Osservatorio
 
 ## Francia, una guida per l’uso dell’IA nelle strutture sanitarie
 
@@ -60,7 +60,7 @@ A novembre la Global Privacy Assembly ha adottato risoluzioni sull’IA agentica
 
 Sintesi generata con AI, non ancora verificata.
 
-[Risoluzione sull’IA nell’istruzione](https://globalprivacyassembly.com/wp-content/uploads/2026/12/DEWG-GPA-Re%CC%81solution-sur-lAI-dans-le-secteur-de-le%CC%81ducation-FRA.pdf) · [Resoconto del Garante, newsletter del 27 novembre 2026, consultata il 5 dicembre 2026](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10324489)
+[Risoluzione sull’IA nell’istruzione](https://globalprivacyassembly.com/wp-content/uploads/2026/12/DEWG-GPA-Re%CC%81solution-sur-lAI-dans-le-secteur-de-le%CC%81ducation-FRA.pdf) · [Risoluzione sulla protezione dei dati nell’IA agentica](https://globalprivacyassembly.com/wp-content/uploads/2026/11/Resolution-on-Privacy-protective-Agentic-AI.pdf) · [Resoconto del Garante, newsletter del 27 novembre 2026, consultata il 5 dicembre 2026](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10324489)
 
 ## AISI, il monitoraggio degli agenti è solo una parte della supervisione
 
@@ -163,3 +163,237 @@ AgID ha annunciato per il 9 dicembre un webinar su opportunità, limiti e confor
 Sintesi generata con AI, non ancora verificata.
 
 [Programma e iscrizione AgID](https://www.agid.gov.it/it/notizie/intelligenza-artificiale-e-accessibilita-digitale-il-nuovo-webinar-agid-il-9-dicembre)
+
+## AgID Academy, l’IA nell’istruttoria amministrativa
+
+30 novembre 2026 | Standard | Italia | Fonte ufficiale
+
+AgID Academy ha annunciato un incontro per il 14 dicembre sull’uso dell’IA nei procedimenti amministrativi. Il programma affronta il ruolo delle persone, la spiegabilità degli esiti e la raccolta delle informazioni durante l’istruttoria.
+
+**Perché conta.** Per chi coordina la formazione nella PA, l’incontro mette a fuoco dove serve il giudizio umano e come spiegare il contributo di un sistema a un procedimento.
+
+Sintesi generata con AI, non ancora verificata.
+
+[Programma AgID Academy](https://www.agid.gov.it/en/node/477)
+
+## Il gruppo scientifico dell’AI Act esamina il rischio di perdita di controllo
+
+25 novembre 2026 | Sicurezza | UE | Fonte ufficiale
+
+Nel resoconto della seconda riunione del gruppo scientifico, la Commissione riferisce che gli esperti hanno contribuito alle richieste di informazioni su incidenti recenti. Il gruppo ha discusso come impostare il lavoro su valutazioni, rischio informatico e perdita di controllo.
+
+**Perché conta.** Per chi gestisce i rischi dei modelli di IA per finalità generali, il resoconto mostra che il seguito di un incidente comprende anche le modifiche apportate alla valutazione dei rischi.
+
+Sintesi generata con AI, non ancora verificata.
+
+[Resoconto del gruppo scientifico](https://digital-strategy.ec.europa.eu/en/news/ai-act-scientific-panel-holds-second-regular-meeting)
+
+## Horizon Europe finanzia la ricerca sulla sicurezza dell’IA fin dalla progettazione
+
+17 novembre 2026 | Sicurezza | UE | Fonte ufficiale
+
+La Commissione ha aperto due bandi del filone digitale di Horizon Europe. Tra i temi figura lo sviluppo di sistemi avanzati di IA progettati con misure di sicurezza fin dall’inizio.
+
+**Perché conta.** Per chi prepara progetti di ricerca, la sicurezza in fase di progettazione è un tema esplicito del programma. Il testo del bando definisce cosa deve dimostrare la proposta.
+
+**Indicazione dalla fonte.** La Commissione ha fissato il termine per presentare le proposte dei bandi. Termine indicato dalla fonte: 18 marzo 2027.
+
+Sintesi generata con AI, non ancora verificata.
+
+[Annuncio dei bandi della Commissione](https://digital-strategy.ec.europa.eu/en/news/commission-launches-over-eu290-million-boost-eu-tech-sovereignty-and-beyond)
+
+## L’AI Office prepara un catalogo di soluzioni europee di IA per le PMI
+
+17 novembre 2026 | Imprese | UE | Fonte ufficiale
+
+L’AI Office ha avviato una manifestazione d’interesse per individuare soluzioni europee di IA pronte per l’impiego nelle PMI. Le proposte selezionate confluiranno in un catalogo destinato alla rete dei poli europei per l’innovazione digitale.
+
+**Perché conta.** Per le PMI che valutano l’adozione di un sistema, l’iniziativa chiarisce come i poli possano aiutarle a individuare e provare soluzioni prima di investire.
+
+Sintesi generata con AI, non ancora verificata.
+
+[Avviso dell’AI Office](https://digital-strategy.ec.europa.eu/en/news/call-expression-interest-european-ai-providers)
+
+## Eurofound studia l’esposizione all’IA e il cambiamento delle mansioni
+
+17 novembre 2026 | Lavoro | UE | Ricerca
+
+Eurofound ha confrontato dati europei sulle competenze e sulle condizioni di lavoro. Nelle professioni più esposte all’IA, alcune attività di trattamento delle informazioni sono cresciute più rapidamente. Gli autori rilevano anche il ruolo della maggiore istruzione.
+
+**Perché conta.** Per chi misura gli effetti di un progetto di IA sul lavoro, l’analisi mostra perché sia utile osservare le singole mansioni e tenere conto delle competenze di partenza.
+
+Sintesi generata con AI, non ancora verificata.
+
+[Studio Eurofound](https://www.eurofound.europa.eu/en/publications/all/artificial-intelligence-and-work-organisation)
+
+## IA nello screening clinico, una rete europea apre un filone sulla governance
+
+13 novembre 2026 | Regolazione | UE | Fonte ufficiale
+
+La Commissione ha pubblicato il resoconto della rete europea di strutture sanitarie che valutano strumenti di IA per lo screening. Ai filoni su oncologia e malattie cardiovascolari si affianca quello su regolazione, governance ed etica.
+
+**Perché conta.** Per responsabili clinici e compliance, il lavoro della rete collega la validazione iniziale a formazione, inserimento nei processi e monitoraggio dopo l’avvio.
+
+Sintesi generata con AI, non ancora verificata.
+
+[Resoconto della rete europea](https://digital-strategy.ec.europa.eu/en/library/second-meeting-european-network-ai-powered-advanced-screening-centres)
+
+## AISI analizza i rischi dell’uso dell’IA per sviluppare nuovi modelli
+
+30 novembre 2026 | Sicurezza | Regno Unito | Ricerca
+
+L’istituto britannico esamina il crescente uso dell’IA nella ricerca e sviluppo di altri sistemi di IA. Il rapporto segnala che un’accelerazione del lavoro potrebbe mettere sotto pressione i tempi necessari per valutare capacità e misure di sicurezza.
+
+**Perché conta.** Per chi valuta un fornitore, il rapporto spiega perché servono evidenze sui controlli effettuati quando l’IA è coinvolta nello sviluppo di una nuova versione del modello.
+
+Sintesi generata con AI, non ancora verificata.
+
+[Analisi dell’istituto britannico per la sicurezza dell’IA](https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai)
+
+## Il Consiglio UE approva conclusioni sulle competenze per usare l’IA
+
+19 novembre 2026 | Etica | UE | Fonte ufficiale
+
+Il Consiglio invita gli Stati membri a rafforzare le competenze sull’IA lungo tutto il percorso educativo e professionale. Le conclusioni includono la formazione di docenti e formatori e richiamano l’uso responsabile dei dati.
+
+**Perché conta.** Per chi progetta percorsi di alfabetizzazione all’IA, il documento indica come includere uso critico degli strumenti, trasparenza e protezione dei dati nei programmi formativi.
+
+Sintesi generata con AI, non ancora verificata.
+
+[Conclusioni del Consiglio dell’UE](https://data.consilium.europa.eu/doc/document/ST-15402-2026-INIT/en/pdf) · [Annuncio del Consiglio dell’UE](https://www.consilium.europa.eu/en/press/press-releases/2026/11/19/equipping-europeans-for-the-age-of-ai-council-approves-conclusions/)
+
+## L’OCSE esamina come misurare gli effetti dell’IA nei servizi pubblici
+
+30 novembre 2026 | Regolazione | Internazionale | Ricerca
+
+L’OCSE rileva che le amministrazioni hanno sviluppato più strumenti per gestire i rischi che per misurare i benefici dell’IA. Il rapporto discute come osservare nel tempo risultati difficili da quantificare, come equità e fiducia.
+
+**Perché conta.** Per chi governa progetti di IA nella PA, il rapporto aiuta a impostare valutazioni che seguano gli effetti sui servizi e sulle persone oltre agli indicatori tecnici del sistema.
+
+Sintesi generata con AI, non ancora verificata.
+
+[Rapporto dell’OCSE](https://www.oecd.org/en/publications/the-case-for-measuring-the-impact-of-artificial-intelligence-in-government_6d9fd0b9-en.html)
+
+## Incidenti legati all’IA, l’OCSE confronta la copertura mediatica per lingua
+
+17 novembre 2026 | Sicurezza | Internazionale | Ricerca
+
+L’OCSE confronta le segnalazioni di incidenti e rischi nella stampa in lingua tedesca con quelle del suo osservatorio globale. Nel campione tedesco, contenuti sintetici e frodi ricevono meno attenzione relativa.
+
+**Perché conta.** Per chi usa la stampa per intercettare rischi, lo studio mostra quanto la scelta di lingue e fonti cambi i segnali rilevati. Il campione misura la copertura giornalistica.
+
+Sintesi generata con AI, non ancora verificata.
+
+[Studio OCSE sugli incidenti riportati dai media](https://www.oecd.org/en/publications/ai-incidents-and-hazards-in-the-media_43ef1528-en.html)
+
+## Elezioni e IA generativa, la Commissione consulta le piattaforme sulle tutele
+
+10 novembre 2026 | Regolazione | UE | Fonte ufficiale
+
+La Commissione ha consultato i portatori di interesse sulla revisione delle linee guida elettorali del regolamento sui servizi digitali. La bozza affronta la marcatura dei contenuti manipolati con IA e le verifiche sui sistemi di raccomandazione.
+
+**Perché conta.** Per i soggetti che gestiscono piattaforme di grandi dimensioni, la bozza indica quali prove potrebbero diventare rilevanti nella gestione dei rischi elettorali.
+
+Sintesi generata con AI, non ancora verificata.
+
+[Consultazione e bozza della Commissione](https://digital-strategy.ec.europa.eu/en/consultations/targeted-consultation-draft-revised-election-guidelines-under-digital-services-act-dsa)
+
+## Europa digitale aggiorna il programma per sostenere strumenti di IA aperti
+
+4 dicembre 2026 | Imprese | UE | Fonte ufficiale
+
+La Commissione ha aggiornato il programma Europa digitale. Tra le iniziative annunciate figurano il sostegno a una piattaforma europea di IA a codice sorgente aperto e nuove attività per sicurezza informatica e verifica dell’età.
+
+**Perché conta.** Per chi valuta infrastrutture e dipendenze da fornitori, il programma indica dove l’UE intende sostenere alternative aperte e capacità comuni di sicurezza.
+
+Sintesi generata con AI, non ancora verificata.
+
+[Decisione e programma aggiornato della Commissione](https://digital-strategy.ec.europa.eu/en/news/digital-europe-programme-amended-support-deployment-innovative-digital-capacities-across-eu)
+
+## Il rapporto Piccola Industria 2026 analizza IA e competenze nelle PMI
+
+13 novembre 2026 | Imprese | Italia | Ricerca
+
+Confindustria include l’intelligenza artificiale e la robotica tra i cambiamenti che influenzano le scelte delle PMI. Il rapporto esamina anche disponibilità di competenze e vulnerabilità delle filiere.
+
+**Perché conta.** Per chi definisce un progetto di adozione in una PMI, il rapporto inquadra l’investimento tecnologico insieme alle risorse e alle competenze necessarie per sostenerlo.
+
+Sintesi generata con AI, non ancora verificata.
+
+[Rapporto Piccola Industria 2026](https://www.confindustria.it/documenti/rapporto-piccola-industria-2026-imprese-che-fanno-crescere-litalia)
+
+## L’autorità privacy britannica richiama le garanzie per gli agenti IA di consumo
+
+24 novembre 2026 | Privacy | Regno Unito | Fonte ufficiale
+
+L’autorità britannica per la protezione dei dati ha indicato le proprie aspettative per i servizi di IA che agiscono per conto degli utenti. Richiama protezione dei dati fin dalla progettazione, trasparenza sulle autorizzazioni e controllo da parte delle persone.
+
+**Perché conta.** Per chi progetta un servizio di questo tipo, contano anche i dati di terzi a cui l’agente può accedere e la possibilità di capire e modificare i permessi concessi.
+
+Sintesi generata con AI, non ancora verificata.
+
+[Comunicato dell’autorità britannica per la protezione dei dati](https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/11/developers-creating-agentic-ai-services-for-consumers-reminded-to-meet-their-data-protection-responsibilities/)
+
+## Pubblicità online, l’autorità britannica esamina gli effetti degli agenti IA
+
+13 novembre 2026 | Privacy | Regno Unito | Fonte ufficiale
+
+Il rapporto dell’autorità britannica descrive come modelli linguistici e agenti IA possono cambiare la gestione delle campagne e la selezione del pubblico. Esamina inoltre come trasmettere e rispettare le preferenze delle persone lungo la filiera pubblicitaria.
+
+**Perché conta.** Per chi coordina fornitori pubblicitari e tutela dei dati, il rapporto mette a fuoco dove verificare che una revoca del consenso sia recepita anche nei passaggi automatizzati.
+
+Sintesi generata con AI, non ancora verificata.
+
+[Rapporto dell’autorità britannica sulla pubblicità online](https://ico.org.uk/media2/nt4jmexg/adtech-3-0-202611.pdf)
+
+## I ministri UE discutono sicurezza e resilienza dei sistemi di IA
+
+1 dicembre 2026 | Regolazione | UE | Fonte ufficiale
+
+Il Consiglio Telecomunicazioni ha discusso come rafforzare la sicurezza e la resilienza dell’IA in Europa. La presidenza ha riferito anche sullo stato della proposta per lo sviluppo delle capacità europee di cloud e IA.
+
+**Perché conta.** Per chi valuta la continuità di un servizio di IA, il resoconto mostra che il confronto europeo riguarda anche le dipendenze infrastrutturali e l’accesso alla capacità di calcolo.
+
+Sintesi generata con AI, non ancora verificata.
+
+[Resoconto della presidenza del Consiglio UE](https://irish-presidency.consilium.europa.eu/en/news/results-of-the-transport-telecommunications-and-energy-council-telecoms-1-december-2026/)
+
+## Presentato alla Commissione un piano per l’IA industriale europea
+
+30 novembre 2026 | Imprese | UE | Fonte ufficiale
+
+L’inviato speciale per l’IA industriale ha presentato alla Commissione un documento di raccomandazioni per accelerarne l’adozione. Il testo esamina modelli, governance, energia, capacità di calcolo e semiconduttori.
+
+**Perché conta.** Per chi valuta investimenti industriali, il documento collega le scelte sui modelli alla disponibilità delle infrastrutture e ai rischi di dipendenza dai fornitori.
+
+Sintesi generata con AI, non ancora verificata.
+
+[Documento presentato alla Commissione europea](https://commission.europa.eu/topics/artificial-intelligence/industrial-ai-blueprint_en)
+
+## AI Act, pubblicate le regole UE per gli spazi di sperimentazione normativa
+
+11 novembre 2026 | Regolazione | UE | Fonte ufficiale | Da verificare prima della pubblicazione
+
+Il regolamento di esecuzione (UE) 2026/2487 disciplina l’accesso e il funzionamento degli spazi di sperimentazione dell’IA. Il testo prevede un piano concordato per i progetti selezionati, con tempi e requisiti da esaminare durante la prova.
+
+**Perché conta.** Per chi valuta una candidatura, il regolamento aiuta a capire quali informazioni sul sistema preparare e quali aspetti di conformità pianificare con l’autorità.
+
+**Indicazione dalla fonte.** I partecipanti selezionati concordano con l’autorità un piano di sperimentazione.
+
+Sintesi generata con AI, non ancora verificata.
+
+[Regolamento di esecuzione (UE) 2026/2487](https://eur-lex.europa.eu/legal-content/IT/TXT/PDF/?uri=OJ%3AL_202602487)
+
+## AI Act, si applica il divieto relativo ai sistemi per immagini intime non consensuali
+
+2 dicembre 2026 | Regolazione | UE | Fonte ufficiale | Da verificare prima della pubblicazione
+
+Dal 2 dicembre si applicano i divieti UE per i sistemi di IA previsti dall’articolo 5 che generano o manipolano materiale intimo non consensuale o materiale di abuso sessuale su minori. La Commissione ha aperto una consultazione sulla bozza di orientamenti.
+
+**Perché conta.** Per chi governa lo sviluppo o l’uso dei sistemi interessati, la bozza illustra come la Commissione intende chiarire l’ambito dei divieti e le responsabilità dei diversi soggetti.
+
+**Indicazione dalla fonte.** La Commissione raccoglie osservazioni facoltative sulla bozza di orientamenti. Termine indicato dalla fonte: 8 gennaio 2027.
+
+Sintesi generata con AI, non ancora verificata.
+
+[Regolamento (UE) 2026/1744 e modifica dell’articolo 5 dell’AI Act](https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A32026R1744) · [Consultazione della Commissione sulla bozza di orientamenti](https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate)
