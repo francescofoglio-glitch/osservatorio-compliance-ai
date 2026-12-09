@@ -1,8 +1,114 @@
 {
   "mese": "2026-12",
-  "generato": "2026-12-06T11:38:17Z",
+  "generato": "2026-12-09T10:04:03Z",
   "prova": false,
   "notizie": [
+    {
+      "id": "f9841a308799429b",
+      "pubblicata": "2026-12-09T00:00:00Z",
+      "raccolta": "2026-12-09T10:04:03Z",
+      "titolo": "Prodotti difettosi, dal 9 dicembre le nuove regole includono il software",
+      "sintesi": "Le modifiche al Codice del consumo del D.Lgs. 211/2026 si applicano ai prodotti immessi sul mercato o messi in servizio dal 9 dicembre 2026. La definizione di prodotto include il software; resta escluso quello libero e open source sviluppato o fornito fuori da un’attività commerciale.",
+      "perche_conta": "Per chi sviluppa o integra software, compresi i sistemi di IA, questo regime di responsabilità per danni va distinto dagli obblighi di conformità dell’AI Act.",
+      "categoria": "regolazione",
+      "giurisdizioni": [
+        "Italia"
+      ],
+      "tipo": "ufficiale",
+      "fonti": [
+        {
+          "nome": "Gazzetta Ufficiale: D.Lgs. 211/2026 (pubblicato il 21 novembre)",
+          "url": "https://www.gazzettaufficiale.it/eli/id/2026/11/21/26G00231/SG"
+        }
+      ],
+      "impatto": {
+        "criteri": {
+          "giuridico": 3,
+          "soggetti": 3,
+          "urgenza": 2,
+          "fonte": 3,
+          "novita": 2
+        },
+        "livello": 5,
+        "nota": "Cambia il perimetro della responsabilità per danno da prodotto difettoso."
+      },
+      "confidenza": "alta",
+      "correlate": [],
+      "stato": "verificata",
+      "evidenza": false
+    },
+    {
+      "id": "99fa985a2ad130d2",
+      "pubblicata": "2026-12-08T00:00:00Z",
+      "raccolta": "2026-12-09T10:04:03Z",
+      "titolo": "Regno Unito, mandato della task force sui contenuti generati con IA",
+      "sintesi": "Il governo britannico ha pubblicato il mandato del gruppo consultivo che studierà etichette, filigrane digitali e tracciabilità dei contenuti generati o modificati con IA. Sono previsti un rapporto intermedio a gennaio 2027 e uno finale a marzo.",
+      "perche_conta": "Il gruppo valuterà quando rendere riconoscibili questi contenuti e chi debba preservare l’indicazione lungo la filiera. Il mandato non introduce nuovi obblighi.",
+      "categoria": "regolazione",
+      "giurisdizioni": [
+        "Regno Unito"
+      ],
+      "tipo": "ufficiale",
+      "fonti": [
+        {
+          "nome": "Governo britannico: mandato della AI Labelling Taskforce",
+          "url": "https://www.gov.uk/government/publications/ai-labelling-taskforce-terms-of-reference/ai-labelling-taskforce-terms-of-reference"
+        }
+      ],
+      "impatto": {
+        "criteri": {
+          "giuridico": 0,
+          "soggetti": 2,
+          "urgenza": 0,
+          "fonte": 3,
+          "novita": 2
+        },
+        "livello": 2,
+        "nota": "Nuovo lavoro consultivo britannico sulla riconoscibilità dei contenuti."
+      },
+      "confidenza": "alta",
+      "correlate": [],
+      "stato": "verificata",
+      "evidenza": false
+    },
+    {
+      "id": "9ff1d525dcb8af3b",
+      "pubblicata": "2026-12-08T00:00:00Z",
+      "raccolta": "2026-12-09T10:04:03Z",
+      "titolo": "OCSE, gli agenti di IA alla prova della concorrenza",
+      "sintesi": "Il Comitato concorrenza dell’OCSE ha dedicato una tavola rotonda a come gli agenti di IA possono cambiare le scelte dei consumatori, l’intermediazione e la delega degli acquisti. La nota di lavoro esamina anche l’adeguatezza degli strumenti antitrust esistenti.",
+      "perche_conta": "La nota aiuta chi progetta agenti commerciali a esaminare come selezionano le offerte e da quali intermediari dipendono. Non è una regola vincolante.",
+      "categoria": "imprese",
+      "giurisdizioni": [
+        "Internazionale"
+      ],
+      "tipo": "ricerca",
+      "fonti": [
+        {
+          "nome": "OCSE: tavola rotonda su concorrenza e IA agentica",
+          "url": "https://www.oecd.org/en/events/2026/12/competition-and-agentic-ai.html"
+        },
+        {
+          "nome": "OCSE: nota di lavoro",
+          "url": "https://one.oecd.org/document/DAF/COMP%282026%2911/en/pdf"
+        }
+      ],
+      "impatto": {
+        "criteri": {
+          "giuridico": 0,
+          "soggetti": 2,
+          "urgenza": 0,
+          "fonte": 3,
+          "novita": 2
+        },
+        "livello": 2,
+        "nota": "Analisi istituzionale dei possibili effetti concorrenziali degli agenti."
+      },
+      "confidenza": "alta",
+      "correlate": [],
+      "stato": "verificata",
+      "evidenza": false
+    },
     {
       "id": "201ec500a3020d5e",
       "pubblicata": "2026-12-04T00:00:00Z",
