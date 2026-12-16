@@ -1,8 +1,76 @@
 {
   "mese": "2026-12",
-  "generato": "2026-12-09T10:04:03Z",
+  "generato": "2026-12-16T09:03:23Z",
   "prova": false,
   "notizie": [
+    {
+      "id": "41b77c44db9aeaff",
+      "pubblicata": "2026-12-11T00:00:00Z",
+      "raccolta": "2026-12-16T09:03:23Z",
+      "titolo": "Cibersicurezza, la Commissione lancia una sfida europea per correggere vulnerabilità con l’IA",
+      "sintesi": "La Commissione ha annunciato una competizione per imprese, ricercatori e organizzazioni che sviluppano soluzioni di IA per la cibersicurezza. Il programma Europa digitale prevede 15 milioni di euro per sostenere la gara.",
+      "perche_conta": "Per chi valuta questi strumenti, la gara mette al centro la capacità di passare dalle esercitazioni tecniche all’impiego in contesti operativi.",
+      "categoria": "sicurezza",
+      "giurisdizioni": [
+        "UE"
+      ],
+      "tipo": "ufficiale",
+      "fonti": [
+        {
+          "nome": "Commissione europea",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity"
+        }
+      ],
+      "impatto": {
+        "criteri": {
+          "giuridico": 0,
+          "soggetti": 1,
+          "urgenza": 0,
+          "fonte": 3,
+          "novita": 1
+        },
+        "livello": 2,
+        "nota": "Iniziativa di sperimentazione con fondi previsti per la competizione."
+      },
+      "confidenza": "alta",
+      "correlate": [],
+      "stato": "automatica",
+      "evidenza": false
+    },
+    {
+      "id": "16c9df4cadc8f765",
+      "pubblicata": "2026-12-10T00:00:00Z",
+      "raccolta": "2026-12-16T09:03:23Z",
+      "titolo": "Giocattoli con IA, il Garante richiama l’attenzione sui dati dei bambini",
+      "sintesi": "Il riconoscimento vocale e la personalizzazione del gioco possono comportare una raccolta continua di dati sulle abitudini dei bambini. Prima di cedere il giocattolo, il Garante consiglia di disattivare gli account e cancellare i dati dal dispositivo e dalla sua app.",
+      "perche_conta": "Per chi progetta il servizio, il passaggio a un’altra famiglia è un caso concreto in cui verificare se le istruzioni coprono dispositivo, app e account.",
+      "categoria": "privacy",
+      "giurisdizioni": [
+        "Italia"
+      ],
+      "tipo": "ufficiale",
+      "fonti": [
+        {
+          "nome": "Garante per la protezione dei dati personali",
+          "url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10328484"
+        }
+      ],
+      "impatto": {
+        "criteri": {
+          "giuridico": 0,
+          "soggetti": 1,
+          "urgenza": 0,
+          "fonte": 3,
+          "novita": 1
+        },
+        "livello": 2,
+        "nota": "Indicazioni pratiche per le famiglie sui rischi per la privacy dei minori."
+      },
+      "confidenza": "alta",
+      "correlate": [],
+      "stato": "automatica",
+      "evidenza": false
+    },
     {
       "id": "f9841a308799429b",
       "pubblicata": "2026-12-09T00:00:00Z",
