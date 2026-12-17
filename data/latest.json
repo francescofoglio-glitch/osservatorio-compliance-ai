@@ -1,7 +1,45 @@
 {
-  "generato": "2026-12-16T09:03:23Z",
+  "generato": "2026-12-17T08:39:05Z",
   "prova": false,
   "notizie": [
+    {
+      "id": "f105f9d0454c5c6c",
+      "pubblicata": "2026-12-16T00:00:00Z",
+      "raccolta": "2026-12-17T08:39:05Z",
+      "titolo": "GDPR, l’EDPB approva il sigillo europeo «GDPR Processor»",
+      "sintesi": "Nel parere 39/2026, adottato il 15 dicembre e annunciato il 16, l’EDPB ha approvato i criteri proposti dalla CNIL per certificare specifici trattamenti svolti da responsabili nell’UE e nello SEE. La certificazione è volontaria e non introduce nuovi obblighi.",
+      "perche_conta": "Può aiutare a valutare un fornitore per i trattamenti coperti dal certificato. Non sostituisce il contratto ex art. 28 GDPR, non vale come garanzia ex art. 46(2)(f) e non attesta la conformità all’AI Act.",
+      "categoria": "privacy",
+      "giurisdizioni": [
+        "UE"
+      ],
+      "tipo": "ufficiale",
+      "fonti": [
+        {
+          "nome": "EDPB, parere 39/2026",
+          "url": "https://www.edpb.europa.eu/system/files/2026-12/edpb_opinion_202639_fr-sa-for-processors_eu_seal_en.pdf"
+        },
+        {
+          "nome": "EDPB, annuncio del 16 dicembre",
+          "url": "https://www.edpb.europa.eu/news/edpb-adopts-opinion-on-processing-of-personal-data-about-criminal-offences-and-approves-french_en"
+        }
+      ],
+      "impatto": {
+        "criteri": {
+          "giuridico": 1,
+          "soggetti": 2,
+          "urgenza": 0,
+          "fonte": 3,
+          "novita": 2
+        },
+        "livello": 3,
+        "nota": "Schema volontario utile per la valutazione dei responsabili, senza nuovi obblighi o scadenze."
+      },
+      "confidenza": "alta",
+      "correlate": [],
+      "stato": "verificata",
+      "evidenza": false
+    },
     {
       "id": "41b77c44db9aeaff",
       "pubblicata": "2026-12-11T00:00:00Z",
