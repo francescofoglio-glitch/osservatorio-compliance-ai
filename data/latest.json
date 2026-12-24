@@ -1,7 +1,83 @@
 {
-  "generato": "2026-12-17T08:39:05Z",
+  "generato": "2026-12-24T09:25:53Z",
   "prova": false,
   "notizie": [
+    {
+      "id": "517c7fd2f8f40cee",
+      "pubblicata": "2026-12-22T00:00:00Z",
+      "raccolta": "2026-12-24T08:42:27Z",
+      "titolo": "IA nel notariato: nuove regole deontologiche dal 1° gennaio 2027",
+      "sintesi": "Il Consiglio nazionale del notariato introduce gli artt. 62-66: l’IA può supportare lo studio, mentre le funzioni riservate al notaio restano di sua competenza. Sono previsti verifica preventiva, controllo umano documentabile, tutela dei dati, informativa e formazione.",
+      "perche_conta": "Gli studi notarili devono poter documentare la valutazione degli strumenti e il controllo sui risultati dell’IA. La disciplina riguarda la professione notarile, non indistintamente tutte le imprese.",
+      "categoria": "regolazione",
+      "giurisdizioni": [
+        "Italia"
+      ],
+      "tipo": "ufficiale",
+      "fonti": [
+        {
+          "nome": "Gazzetta Ufficiale n. 297, 22 dicembre 2026",
+          "url": "https://www.gazzettaufficiale.it/atto/vediMenuHTML?atto.codiceRedazionale=26A06672&atto.dataPubblicazioneGazzetta=2026-12-22&tipoSerie=serie_generale&tipoVigenza=originario"
+        }
+      ],
+      "impatto": {
+        "criteri": {
+          "giuridico": 3,
+          "soggetti": 1,
+          "urgenza": 3,
+          "fonte": 3,
+          "novita": 3
+        },
+        "livello": 5,
+        "nota": "Nuove disposizioni deontologiche con applicazione imminente, circoscritte alla professione notarile."
+      },
+      "confidenza": "alta",
+      "correlate": [],
+      "stato": "verificata",
+      "evidenza": false,
+      "azione": {
+        "testo": "Per il notaio che utilizza IA, documentare i controlli previsti, informare la clientela e curare l’adeguata formazione propria e dello staff.",
+        "scadenza": "1° gennaio 2027"
+      }
+    },
+    {
+      "id": "0c97edcc8d09c0d5",
+      "pubblicata": "2026-12-17T00:00:00Z",
+      "raccolta": "2026-12-24T08:42:27Z",
+      "titolo": "Il panel scientifico UE pubblica il parere sui rischi dell’auto-miglioramento dell’IA",
+      "sintesi": "Il gruppo di esperti indipendenti esamina i rischi dell’automazione della ricerca sui modelli e del loro auto-miglioramento ricorsivo. Raccomanda cooperazione internazionale e strumenti per limitare la crescita delle capacità, se necessario, finché la sicurezza non sia dimostrata.",
+      "perche_conta": "Il parere riguarda i rischi sistemici dei modelli di frontiera e la salvaguardia della supervisione umana. Non è una decisione della Commissione né un nuovo obbligo.",
+      "categoria": "sicurezza",
+      "giurisdizioni": [
+        "UE",
+        "Internazionale"
+      ],
+      "tipo": "ufficiale",
+      "fonti": [
+        {
+          "nome": "Commissione europea, parere del Scientific Panel",
+          "url": "https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement"
+        }
+      ],
+      "impatto": {
+        "criteri": {
+          "giuridico": 1,
+          "soggetti": 2,
+          "urgenza": 0,
+          "fonte": 3,
+          "novita": 3
+        },
+        "livello": 3,
+        "nota": "Parere consultivo ufficiale rilevante per i rischi sistemici, senza nuovi obblighi o termini."
+      },
+      "confidenza": "alta",
+      "correlate": [
+        "9fddb4353c5b81d9",
+        "75f3022e655845f5"
+      ],
+      "stato": "automatica",
+      "evidenza": false
+    },
     {
       "id": "f105f9d0454c5c6c",
       "pubblicata": "2026-12-16T00:00:00Z",
@@ -140,6 +216,80 @@
       "confidenza": "alta",
       "correlate": [],
       "stato": "verificata",
+      "evidenza": false
+    },
+    {
+      "id": "3fde2db1b6f4d8ea",
+      "pubblicata": "2026-12-09T00:00:00Z",
+      "raccolta": "2026-12-24T08:42:27Z",
+      "titolo": "PANAME, rilasciato uno strumento aperto per l’audit privacy dei modelli di IA",
+      "sintesi": "CNIL, Inria, PEReN e ANSSI pubblicano PANAME, una libreria open source per valutare i rischi di memorizzazione di dati personali nei modelli. Il progetto standardizza le valutazioni e la produzione di report.",
+      "perche_conta": "Offre un riferimento tecnico per chi valuta la riservatezza dei modelli, anche locali. I promotori precisano che un esito negativo del test non esclude ogni rischio futuro.",
+      "categoria": "privacy",
+      "giurisdizioni": [
+        "UE"
+      ],
+      "tipo": "ufficiale",
+      "fonti": [
+        {
+          "nome": "CNIL, comunicato PANAME del 9 dicembre",
+          "url": "https://www.cnil.fr/en/paname"
+        }
+      ],
+      "impatto": {
+        "criteri": {
+          "giuridico": 0,
+          "soggetti": 2,
+          "urgenza": 0,
+          "fonte": 3,
+          "novita": 3
+        },
+        "livello": 3,
+        "nota": "Strumento tecnico disponibile per l'audit dei modelli, non una nuova prescrizione normativa."
+      },
+      "confidenza": "alta",
+      "correlate": [
+        "f105f9d0454c5c6c",
+        "55fba6737800155a"
+      ],
+      "stato": "automatica",
+      "evidenza": false
+    },
+    {
+      "id": "7ea288033923c834",
+      "pubblicata": "2026-12-09T00:00:00Z",
+      "raccolta": "2026-12-24T08:42:27Z",
+      "titolo": "Regno Unito: l’ICO pubblica le linee guida definitive sulle decisioni automatizzate",
+      "sintesi": "L’ICO annuncia le indicazioni definitive sull’ADM, inclusa la profilazione, aggiornate al Data (Use and Access) Act 2025. Richiama l’attenzione sulle decisioni significative sulle persone prese senza un effettivo intervento umano e sulle relative garanzie.",
+      "perche_conta": "La guida è pertinente a chi gestisce sistemi di scoring, selezione o accesso ai servizi nel Regno Unito. L’autorità prepara anche un codice di condotta da consultare nel 2027.",
+      "categoria": "privacy",
+      "giurisdizioni": [
+        "Regno Unito"
+      ],
+      "tipo": "ufficiale",
+      "fonti": [
+        {
+          "nome": "ICO, annuncio del 9 dicembre 2026",
+          "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/12/organisations-urged-to-check-whether-they-are-making-automated-decisions"
+        }
+      ],
+      "impatto": {
+        "criteri": {
+          "giuridico": 2,
+          "soggetti": 2,
+          "urgenza": 0,
+          "fonte": 3,
+          "novita": 2
+        },
+        "livello": 3,
+        "nota": "Indicazioni definitive dell’autorità britannica a supporto dell’applicazione della normativa locale."
+      },
+      "confidenza": "alta",
+      "correlate": [
+        "9e0389fd5d625e03",
+        "3422cbd56f9f6765"
+      ],
+      "stato": "automatica",
       "evidenza": false
     },
     {
